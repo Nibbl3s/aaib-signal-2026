@@ -144,7 +144,7 @@ Partly. The tool handled the tested cases consistently, but the challenge cases 
 | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | Machine(s) I expect to use, and why                                   | CNC wood cutter, because the sign is a flat wooden piece that can be cut from 2D drawing, so it can be made in fablab. |
 | The artifact I'm aiming for                                           |A small wooden desk sign reading "AI suggests. You decide.", placed on a consultant's desk next to the screen where the Risk Detector is used.  |
-| Which weekly session or OPEN block I'll visit for file-prep, and when | Laser-cut files are ready (SVG), I will visit on Monday 30th November      |
+| Which weekly session or OPEN block I'll visit for file-prep, and when | My drawing file (SVG) is ready. I will visit on Monday 30 November, during the fablab's open hours |
 
 **When the artifact exists — the deployment observation:**
 
@@ -172,4 +172,4 @@ Complete these at the relevant checkpoints.
 
 **The failure that would matter most:** An incorrect or incomplete classification that causes a consultant to overlook a significant risk.
 
-**What I'd change first:** Consider how the tool could flag inputs containing multiple risks instead of representing them with only one category and test a revised prompt that identifies all relevant risk categories, then compare its classifications against predefined expected answer
+**What I'd change first:** Consider how the tool could flag inputs containing multiple risks instead of representing them with only one category and test a revised prompt that identifies all relevant risk categories, then compare its classifications against predefined expected answers.
