@@ -24,29 +24,30 @@ Yes. The prompt defines five categories, and expected categories were establishe
 
 **Where the inputs came from:**
 
-I created realistic international market-entry scenarios with the help of AI.
+- **Set A (Week 2):** 18 realistic international market-entry scenarios (15 standard and 3 challenge cases), written by me with the help of AI.
+- **Set B (Week 4):** 15 real snippets (R01–R15) copied from published sources: Credendo country-risk and sector notes, a CNN article, a Government of the Netherlands page, and a press release on Scoop. The source, date and link for each snippet are in `test-set.md`.
 
 **Real, or written by me?**
 
-Written specifically for the experiment, with AI assistance. These are simulated scenarios rather than inputs collected directly from public sources.
+Set A was written specifically for the experiment, with AI assistance, so it consists of simulated scenarios. Set B is real text from published sources, copied as written.
 
 **Anonymised?**
 
-Yes. The scenarios contain no personal information or identifiable individuals.
+Set A contains no personal information or identifiable individuals. Set B is published news and report text about countries and companies. It names some public figures and organisations because the original text does, and it contains no information about private individuals.
 
 **Awkward cases deliberately included — tick what you covered:**
 
 - [ ] Ambiguous — a human would have to ask a follow-up
 - [ ] Another language
-- [ ] Very short input
+- [x] Very short input — R10 and R15 are a single sentence each
 - [ ] Very long input
 - [ ] One where the correct answer is "I don't know"
-- [x] One near the boundary between two categories — the challenge cases contain overlapping risks
+- [x] One near the boundary between two categories — the Set A challenge cases and Set B snippets such as R02, R05, R12 and R14 contain overlapping risks
 - [ ] One with a typo, or written badly
 
-The challenge cases test overlapping risk categories, incomplete regulatory information, and competing operational and regulatory signals.
+The challenge cases in Set A test overlapping risk categories, incomplete regulatory information, and competing operational and regulatory signals. Set B tests real text, where several risks often appear in the same passage. Not covered: ambiguous inputs, other languages, very long inputs, "I don't know" cases and typos.
 
-The test set contains 15 standard cases and 3 additional challenge cases. Expected categories were established before testing. The inputs and expected categories are documented in `test-set.md`.
+Set A contains 15 standard cases and 3 additional challenge cases. Set B contains 15 real snippets, each with an expected main risk and an expected second risk (or None). Expected categories were established before testing, and the Set B expected answers were committed before any run. The inputs and expected categories are documented in `test-set.md`.
 
 ---
 
@@ -143,13 +144,13 @@ The results demonstrate consistency on this test set, not guaranteed accuracy on
 | F1 Wrong | 2 | R04 in both runs. Model chose Political, expected Economic. The expected answer was debatable (boundary case) but was committed before running and was not changed. |
 | F2 Fabricated | 0 | R13 Run B added "legally binding" and "stricter", borderline, not counted |
 | F3 Missed | 9 | Second risk missing: R01, R02, R05, R12 (both runs), R14 (Run B) |
-| F4 Format | 0 | All answers followed Category / Reason (Run 2 added bold) |
+| F4 Format | 0 | All answers followed Category / Reason (Run B added bold formatting) |
 | F5 Refused | 0 | |
 | F6 Inconsistent | 0 | Both runs gave the same category every time |
 
 **What surprised me:**
 
-I expected that on real articles the tool would sometimes choose a different category from my expected main risk, because real text mixes several risks. But it matched my expected main risk on 14 of 15 snippets in both runs, and both runs were identical. The only difference was R04, where it chose Political and I had expected Economic.
+I expected that on real articles the tool would sometimes choose a different category from my expected main risk, because real text mixes several risks. But it matched my expected main risk on 14 of 15 snippets in both runs, and both runs were identical. The only snippet where it differed from my expected main risk was R04, where it chose Political and I had expected Economic.
 
 **The failure that would have mattered most in real use, and why:**
 
@@ -209,14 +210,14 @@ Partly. The tool handled the tested cases consistently, but the challenge cases 
 
 Complete these at the relevant checkpoints.
 
-### Checkpoint 1 — Week 4
+### Checkpoint 1 — Week 4 (updated 29 November 2026 after teacher feedback)
 
 **What it does:** First-pass classification of market-entry information into one of five risk categories.
 
-**Measured:** 100% on 18 recorded test cases; each case was run twice.
+**Measured:** Set A (18 cases written by me, each run twice): 100% on the main category. Set B (15 real snippets from published sources, each run twice): the main category matched my expected answer on 14 of 15 snippets in both runs (93%), and both runs were identical.
 
-**Dominant failure type:** No F1–F6 failures recorded in the current test set and oversimplification of information containing multiple risks because the tool must select one primary category.
+**Dominant failure type:** F3 Missed. Where I expected a second risk, the tool dropped it in 9 runs (R01, R02, R05 and R12 in both runs, R14 in Run B), because Prompt v1 tells it to choose exactly one category. There was also one F1 Wrong (R04, both runs).
 
-**The failure that would matter most:** An incorrect or incomplete classification that causes a consultant to overlook a significant risk.
+**The failure that would matter most:** A second risk silently dropped while the answer still looks correct, so a consultant has no reason to check it and a client recommendation could leave out a risk.
 
-**What I'd change first:** Consider how the tool could flag inputs containing multiple risks instead of representing them with only one category and test a revised prompt that identifies all relevant risk categories, then compare its classifications against predefined expected answers.
+**What I'd change first:** Write Prompt v2 so the tool gives a main risk and a second risk (or "none"), then run it on the same 15 real snippets twice and compare its answers against my committed expected answers.
