@@ -1,4 +1,5 @@
-Skills Passport — Janis Krainis
+# Skills Passport — Janis Krainis
+
 Thirteen skills. Three checkpoints: end of Weeks 4, 8 and 12.
 Rating: 🟢 Confident / 🟡 Getting there / 🔴 Need practice — plus one sentence of evidence
 (something you did, not how you feel).
@@ -6,12 +7,14 @@ This is not a grade. Nobody marks it. Your teacher reads it and tells you where 
 differently — the disagreement is the entire point. Commit it on its own, not bundled
 with a post. In Week 12 you will open this file's history and see three versions of yourself.
 
-Checkpoint 1 — end of Week 4
+## Checkpoint 1 — end of Week 4
 
-Retrospective evidence correction (29 November 2026):
+### Retrospective evidence correction (29 November 2026):
+
 - My tool extracts origin, destination, weight and cargo type from freight requests.
 - It cannot yet reliably handle ambiguous weights or preserve every multi-leg detail; live deployment has not been validated.
 - Evidence: 17/20 outputs correct (85%) and 8/10 cases correct in both runs (80%) on 10 synthetic inputs, as recorded in [the Build log](build/log.md).
+
 | # | Skill | Rating | Evidence |
 |:---:|---|:---:|---|
 | 1 | Cost literacy | 🟢 | My corrected Week 1 EuroShop model separates input and output pricing, converts dollars to euros and includes human rework; the corrected Week 4 model separates token and implementation costs. |
@@ -21,9 +24,9 @@ Retrospective evidence correction (29 November 2026):
 
 **Reflection prompt (click):** The corrected value model shows that human rework, not token pricing, drives the investment decision. This is a proposed reflection for personal confirmation, not a new experiment or a self-rating change.
 
-AI use: ChatGPT assisted with restructuring the checkpoint evidence and checking the numerical corrections. The original project and recorded results are retained.
+**AI use:** ChatGPT assisted with restructuring the checkpoint evidence and checking the numerical corrections. The original project and recorded results are retained.
 
-Checkpoint 2 — end of Week 8
+## Checkpoint 2 — end of Week 8
 
 - What can my tool do now? It can extract four important shipment details from freight emails using both local and cloud AI models.
 - What can't it do yet? It cannot reliably process every email without human supervision or guarantee that the AI service will always be available.
@@ -41,7 +44,7 @@ Checkpoint 2 — end of Week 8
 | 8 | Integration & architecture design | 🟡 | I developed a five-layer design around my Build with AI assistance, but have not deployed it. |
 | 9 | Attack surface thinking | — | Not yet assessed; reserved for the next relevant course activity. |
 
-My reflection
+### My reflection
 
 At the beginning of this course, I mainly looked at what AI could automate. Now I pay more attention to whether it actually makes sense for the business.
 
@@ -49,11 +52,14 @@ Testing local and cloud models myself helped me understand that cheaper AI is no
 
 I think my biggest improvement is that I now look at AI as one part of a business system rather than a solution to everything.
 
-My capstone direction: 🟡 Continue with freight email automation, but validate further. My results show potential, but I need more testing with new emails before recommending real implementation.
+**My capstone direction:** 🟡 Continue with freight email automation, but validate further. My results show potential, but I need more testing with new emails before recommending real implementation.
 
-AI use: I ran the benchmarks myself and collected the results. I used ChatGPT to help revise the prompt, analyse the results, develop the architecture and structure and formulate this self-assessment. I approved the ratings before committing.
+**AI use:** I ran the benchmarks myself and collected the results. I used ChatGPT to help revise the prompt, analyse the results, develop the architecture and structure and formulate this self-assessment. I approved the ratings before committing.
 
-Checkpoint 3 — end of Week 12
+## Checkpoint 3 — end of Week 12
+
+| # | Skill | Rating | Evidence |
+|:---:|---|:---:|---|
 | 10 | Regulatory reasoning | — | |
 | 11 | Cross-domain transfer | — | |
 | 12 | Synthesis | — | |
