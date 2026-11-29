@@ -249,11 +249,11 @@ I expect Prompt v2 to name a second risk in most of the 8 snippets where I expec
 
 **What actually happened:**
 
-[To fill in after running Prompt v2 twice on the same 15 snippets]
+Prompt v2 named a second risk in all 8 snippets where I expected one, in both runs. It matched my expected second risk exactly in 5 of them, named both risks in the opposite order to mine in 2 (R02, R04), and named a different second risk in 1 (R09). Missed second risks (F3) fell from 9 runs in Run 2 to 2 runs. The main category matched my expected answer on 13 of 15 snippets (87%), compared with 14 of 15 (93%) with Prompt v1. 14 of the 15 main categories were unchanged from v1, and only R02 changed, from Legal/Regulatory to Economic. Prompt v2 also introduced a new failure: in R08 it added an Economic second risk where I expected none, in both runs. Both runs were identical every time.
 
 **Was I right?**
 
-[To fill in]
+Mostly. I predicted that Prompt v2 would name a second risk in most of the 8 snippets where I expected one, and it did in all 8, in both runs. I predicted that the main category would mostly stay the same, and 14 of 15 did. I did not predict that the model would swap the order of the two risks in R02 and R04, or that it would add an unnecessary second risk in R08. So the change fixed the silent dropping of second risks, but it also made new kinds of mistakes possible, and a consultant would still need to check which risk is main and whether the second risk is really there.
 
 ---
 
