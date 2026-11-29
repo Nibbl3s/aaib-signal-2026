@@ -74,3 +74,26 @@ The most consequential observed failure was F3 on input 9: losing the Valencia s
 | Fablab session | Intended week of 30 November–6 December 2026; booking pending. |
 
 AI use: Gemini assisted with the original coursework. ChatGPT helped structure this retrospective clarification, calculate the rates from the existing log and propose the deployment probe. The project topic and original recorded benchmark are retained. No fresh model test or completed probe is claimed.
+
+
+## Week 6 — measured API call, 29 November 2026
+
+- Student ran one POST request in Hoppscotch using the V2 instructions (Markdown emphasis removed) and original test input 8. Model: `gemini-3.1-flash-lite`; HTTP 200; request time 885 ms; response ID `FRgMa8LILayd3boP0t_KyQI`.
+- Actual output (verbatim):
+
+```text
+- Origin: Rotterdam
+- Destination: Antwerp
+- Weight: 2,000 kg
+- Cargo Type: chemical additives
+```
+
+```json
+{"promptTokenCount":441,"candidatesTokenCount":27,"totalTokenCount":468,"promptTokensDetails":[{"modality":"TEXT","tokenCount":441}],"serviceTier":"standard"}
+```
+
+- Expected: Rotterdam terminal | Antwerp plant | 2,000 kg | Chemical additives. Weight normalization succeeded; origin/destination facility details omitted (F3, strict case fail). This is one targeted run, not a V2 benchmark or proof of consistency.
+- Course pricing snapshot 7 September 2026, consulted 29 November: $0.25/1M input and $1.50/1M output. Estimated paid-rate cost = (441 × 0.25 + 27 × 1.50)/1,000,000 = $0.00015075 = €0.00013869 at course FX 0.92. Actual charge not established.
+- Historical V1 output failure rate remains 3/20 (15%); do not pool this V2 run into that rate.
+
+AI use: I executed the API request in Hoppscotch and captured the response and usage evidence. ChatGPT helped prepare the request from my existing prompt and test set, classify the result, check the calculation and structure this log entry.
