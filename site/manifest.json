@@ -1838,6 +1838,15 @@
  },
  {
   "week": 8,
+  "title": "A \u20ac50K Architecture for Customer-Review Intelligence: Design Before Automation",
+  "author": "Ksenija Maruscaka",
+  "beat": "AI in Marketing and Consumer Personalization",
+  "skill": "Integration and architecture design",
+  "date": "2026-11-29",
+  "url": "posts/ksenija-maruscaka-week-08.html"
+ },
+ {
+  "week": 8,
   "title": "Replacing a \u20ac12,600 Restaurant Agency: A 5-Layer Hybrid AI Architecture",
   "author": "Levente Sinka",
   "beat": "",
