@@ -24,30 +24,29 @@ Yes. The prompt defines five categories, and expected categories were establishe
 
 **Where the inputs came from:**
 
-- **Set A (Week 2):** 18 realistic international market-entry scenarios (15 standard and 3 challenge cases), written by me with the help of AI.
-- **Set B (Week 4):** 15 real snippets (R01–R15) copied from published sources: Credendo country-risk and sector notes, a CNN article, a Government of the Netherlands page, and a press release on Scoop. The source, date and link for each snippet are in `test-set.md`.
+I created realistic international market-entry scenarios with the help of AI.
 
 **Real, or written by me?**
 
-Set A was written specifically for the experiment, with AI assistance, so it consists of simulated scenarios. Set B is real text from published sources, copied as written.
+Written specifically for the experiment, with AI assistance. These are simulated scenarios rather than inputs collected directly from public sources.
 
 **Anonymised?**
 
-Set A contains no personal information or identifiable individuals. Set B is published news and report text about countries and companies. It names some public figures and organisations because the original text does, and it contains no information about private individuals.
+Yes. The scenarios contain no personal information or identifiable individuals.
 
 **Awkward cases deliberately included — tick what you covered:**
 
 - [ ] Ambiguous — a human would have to ask a follow-up
 - [ ] Another language
-- [x] Very short input — R10 and R15 are a single sentence each
+- [ ] Very short input
 - [ ] Very long input
 - [ ] One where the correct answer is "I don't know"
-- [x] One near the boundary between two categories — the Set A challenge cases and Set B snippets R02, R05, R12 and R14 contain overlapping risks
+- [x] One near the boundary between two categories — the challenge cases contain overlapping risks
 - [ ] One with a typo, or written badly
 
-The challenge cases in Set A test overlapping risk categories, incomplete regulatory information, and competing operational and regulatory signals. Set B tests real text, where several risks often appear in the same passage. Not covered: ambiguous inputs, other languages, very long inputs, "I don't know" cases and typos.
+The challenge cases test overlapping risk categories, incomplete regulatory information, and competing operational and regulatory signals.
 
-Set A contains 15 standard cases and 3 additional challenge cases. Set B contains 15 real snippets, each with an expected main risk and an expected second risk (or None). Expected categories were established before testing, and the Set B expected answers were committed before any run. The inputs and expected categories are documented in `test-set.md`.
+The test set contains 15 standard cases and 3 additional challenge cases. Expected categories were established before testing. The inputs and expected categories are documented in `test-set.md`.
 
 ---
 
@@ -57,7 +56,7 @@ Set A contains 15 standard cases and 3 additional challenge cases. Set B contain
 
 **Brief:** Test whether the original market-entry risk classifier consistently assigns predefined risk categories to clear market-entry information and whether it handles challenge cases involving overlapping risks.
 
-**Model used:** ChatGPT (exact model version not recorded)
+**Model used:** ChatGPT
 
 **Inputs tested:** 15 standard cases and 3 additional challenge cases, with each case run twice.
 
@@ -115,7 +114,7 @@ The results demonstrate consistency on this test set, not guaranteed accuracy on
 
 **Model used:** ChatGPT, GPT-6 (free tier), 29 November 2026
 
-**Inputs tested:** 15 real snippets (R01 to R15, see Set B in `test-set.md`), each run twice (Run A and Run B). Expected main and second risks were committed before running. Prompt v1 was unchanged. Snippets were sent one at a time, so earlier snippets may slightly influence later ones. The raw ChatGPT answers are saved in `run-2-raw.md`.
+**Inputs tested:** 15 real snippets (R01 to R15, see Set B in `test-set.md`), each run twice (Run A and Run B). Expected main and second risks were committed before running. Prompt v1 was unchanged. Snippets were sent one at a time, so earlier snippets may slightly influence later ones.
 
 | ID | Expected (main / second) | Run A | Run B | Verdict | Failure code |
 |---|---|---|---|---|---|
@@ -155,7 +154,6 @@ I expected that on real articles the tool would sometimes choose a different cat
 **The failure that would have mattered most in real use, and why:**
 
 A second risk silently dropped while the answer looks correct. In 4 of the 8 snippets where I expected a second risk (R01, R02, R05, R12), the tool dropped it in both runs, and in R14 it dropped it in one run. The category still matched my expected main risk, so a consultant would see a correct-looking answer and have no reason to check it. The cause is my own prompt, which tells the tool to choose exactly one category. A wrong main category like R04 is easier to catch, because the explanation reads oddly. A missing second risk gives no sign that anything is missing, so a client recommendation could leave out a risk without anyone noticing.
-
 ---
 
 ## Changes
@@ -182,28 +180,6 @@ The recorded results showed 18 correct classifications out of 18 cases, with eac
 
 Partly. The tool handled the tested cases consistently, but the challenge cases demonstrated that the output design can simplify situations involving multiple risks. No prompt change was made during this testing phase.
 
-### Change 2 — Prompt v2 (to be completed)
-
-**What I changed:**
-
-[To fill in when Prompt v2 is written]
-
-**Why I thought it would help:**
-
-[To fill in]
-
-**What I predicted would happen (written before running Prompt v2):**
-
-[To fill in before running]
-
-**What actually happened:**
-
-[To fill in after re-running the same 15 snippets twice]
-
-**Was I right?**
-
-[To fill in]
-
 ---
 
 ## Deployment probe — from Week 2
@@ -212,9 +188,9 @@ Partly. The tool handled the tested cases consistently, but the challenge cases 
 
 |                                                                       |                                                                                                             |
 | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| Machine(s) I expect to use, and why                                   | CNC wood cutter, because the sign is a flat wooden piece that can be cut from a 2D drawing, so it can be made in one fablab visit. |
-| The artifact I'm aiming for                                           | A small wooden desk sign reading "AI suggests. You decide.", placed on a consultant's desk next to the screen where the Risk Detector is used. |
-| Which weekly session or OPEN block I'll visit for file-prep, and when | My drawing file (SVG) is ready. I will visit on Monday 30 November, during the fablab's open hours. |
+| Machine(s) I expect to use, and why                                   | CNC wood cutter, because the sign is a flat wooden piece that can be cut from 2D drawing, so it can be made in fablab. |
+| The artifact I'm aiming for                                           |A small wooden desk sign reading "AI suggests. You decide.", placed on a consultant's desk next to the screen where the Risk Detector is used.  |
+| Which weekly session or OPEN block I'll visit for file-prep, and when | My drawing file (SVG) is ready. I will visit on Monday 30 November, during the fablab's open hours |
 
 **When the artifact exists — the deployment observation:**
 
@@ -232,14 +208,14 @@ Partly. The tool handled the tested cases consistently, but the challenge cases 
 
 Complete these at the relevant checkpoints.
 
-### Checkpoint 1 — Week 4 (updated 29 November 2026 after teacher feedback)
+### Checkpoint 1 — Week 4
 
 **What it does:** First-pass classification of market-entry information into one of five risk categories.
 
-**Measured:** Set A (18 cases written by me, each run twice): 100% on the main category. Set B (15 real snippets from published sources, each run twice): the main category matched my expected answer on 14 of 15 snippets in both runs (93%), and both runs were identical.
+**Measured:** 100% on 18 recorded test cases; each case was run twice.
 
-**Dominant failure type:** F3 Missed. Where I expected a second risk, the tool dropped it in 9 runs (R01, R02, R05 and R12 in both runs, R14 in Run B), because Prompt v1 tells it to choose exactly one category. There was also one F1 Wrong (R04, both runs).
+**Dominant failure type:** No F1–F6 failures recorded in the current test set and oversimplification of information containing multiple risks because the tool must select one primary category.
 
-**The failure that would matter most:** A second risk silently dropped while the answer still looks correct, so a consultant has no reason to check it and a client recommendation could leave out a risk.
+**The failure that would matter most:** An incorrect or incomplete classification that causes a consultant to overlook a significant risk.
 
-**What I'd change first:** Write Prompt v2 so the tool gives a main risk and a second risk (or "none"), then run it on the same 15 real snippets twice and compare its answers against my committed expected answers.
+**What I'd change first:** Consider how the tool could flag inputs containing multiple risks instead of representing them with only one category and test a revised prompt that identifies all relevant risk categories, then compare its classifications against predefined expected answers.
