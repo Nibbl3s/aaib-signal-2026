@@ -28,8 +28,8 @@ with a post. In Week 12 you will open this file's history and see three versions
 This checkpoint revisits **all eight skills from Weeks 1–8**, rather than simply carrying forward my Week 4 ratings. The ratings below are my provisional self-assessment based on the submitted work; I will adjust them if I cannot independently defend the evidence.
 
 - **What can my tool do now?** My prompt-based Build classifies written customer reviews as `Product Quality`, `Shipping` or `Neutral/Other`. In Week 7 I also ran the same 12-case benchmark against local Llama 3.2 and Google Gemini 3.1 Flash-Lite, two attempts per case, and saved the raw results as CSV.
-- **What can't it do yet?** It is not a production-ready multilingual system: ambiguous reviews can receive convincing wrong labels, two runs can disagree, and the cloud API can be rate-limited. I have not yet demonstrated a v2 prompt improvement against a newly precommitted set of real public reviews, nor measured actual human correction time.
-- **Which number proves it?** My original Week 2 Build passed **8/12** two-run cases (**66.7%**). In the separate Week 7 model comparison, Llama passed **9/12** two-run cases and returned **19/24** correct individual labels; Gemini passed **5/12** two-run cases, with **12/16** correct completed calls and **8 HTTP 429** failures in its 24 attempts. These are small, specific test results, **not** a validated before/after v1-to-v2 improvement.
+- **What can't it do yet?** It is not a production-ready multilingual system: ambiguous reviews can receive convincing wrong labels, two runs can disagree, and the cloud API can be rate-limited. The v2 prompt fixed known errors on a precommitted public-review set, but I have not yet tested it on independent unseen reviews or measured actual human correction time.
+- **Which number proves it?** My original Week 2 Build passed **8/12** two-run cases (**66.7%**). In the separate Week 7 model comparison, Llama passed **9/12** two-run cases and returned **19/24** correct individual labels; Gemini passed **5/12** two-run cases, with **12/16** correct completed calls and **8 HTTP 429** failures in its 24 attempts. These are separate small-sample results. In a newer controlled Checkpoint 2 experiment on **12 precommitted public reviews**, v1 passed **10/12** twice and the revised v2 prompt passed **12/12** twice (**+16.7 percentage points**); because v2 targets observed v1 mistakes, this is an **in-sample** improvement, not an independent generalization test.
 
 | # | Skill | Current rating | One sentence of evidence |
 |---|-------|--------|----------|
@@ -46,7 +46,7 @@ This checkpoint revisits **all eight skills from Weeks 1–8**, rather than simp
 
 **Reflection (Week 8):** In Week 1 I mainly asked what AI tokens cost; I now ask where the data goes, who catches wrong answers, how work continues during outages and whether human rework makes the entire project uneconomical. I have learned to separate **measured results**, **scenario assumptions** and **still-unverified promises**, and to defend a limited pilot rather than promise automatic ROI.
 
-**Build Checkpoint 2 status (29 November 2026):** **Not yet completed.** The Week 7 multi-provider comparison is valuable evidence, but it does not replace a new v1/v2 prompt test with a prediction written and committed before the revised run.
+**Build Checkpoint 2 status (later on 29 November 2026):** **Completed as a documented v1/v2 controlled re-test.** The raw results, pre-run labels and prediction, error analysis, cost assumptions and exact delta are archived in [build-cp2-comparison.md](build/build-cp2-comparison.md). Independent holdout and multilingual verification remain future work.
 
 ## Checkpoint 3 — end of Week 12
 
@@ -62,3 +62,4 @@ This checkpoint revisits **all eight skills from Weeks 1–8**, rather than simp
 
 **Checkpoint 2 drafting disclosure (29 November 2026):** ChatGPT helped compile this self-assessment from my published Weeks 1–8 work and peer feedback. The ratings are provisional and must reflect my own confidence; no new model experiment or live deployment is claimed.
 
+**Later checkpoint addendum (29 November 2026):** After the first Checkpoint 2 self-assessment draft, I ran the controlled v1 and v2 tests locally and supplied both original CSVs. ChatGPT helped verify the results and update this status; this note does not backdate the original self-assessment or claim that v2 generalizes to new reviews.
