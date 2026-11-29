@@ -44,4 +44,4 @@ Dignify is less vulnerable than a recipe blog whose revenue depends directly on 
 
 How should an agency measure whether AI recommendations bring qualified leads, rather than merely tracking mentions?
 
-*Research: 23 October 2026. AI replies and page-source checks recorded by the student; public sources linked above. AI use: assistance with structuring and editing this post; observed test outputs were supplied by the student.*
+*Research: 23 October 2026. I recorded the AI responses and my browser checks at the time; the public sources are linked above. AI use: ChatGPT helped structure and edit this post. I personally ran the stated recommendation queries and checked the two Dignify page sources. This note clarifies how AI assistance was used; it does not claim that I independently verified every external result.*
