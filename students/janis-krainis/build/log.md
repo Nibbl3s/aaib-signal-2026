@@ -137,3 +137,366 @@ I used the Week 6 course price snapshot of 7 September 2026: $0.25 per million i
 My local test shows that I can switch the model endpoint, but not that I can safely replace the hosted model in production. Qwen omitted kg on 13 outputs and twice selected the wrong pickup city. Gemini preserved kg on all returned weight-bearing outputs but omitted facilities and had two timeouts. I would keep the prompt, test set, output schema and validation outside the vendor, use deterministic weight validation, and require human review for ambiguous routing and missing details. I would not use either model for autonomous bookings. The older 85% V1 result is historical and not directly comparable because the earlier model identity was not recorded and the prompt differs.
 
 AI use: I installed and ran Ollama, executed both Python scripts on my MacBook and saved and supplied the raw result files. ChatGPT prepared the scripts using my existing prompt and test emails, helped score the outputs, calculate costs and write this log entry. The 40 attempts are actual runs, not simulated results.
+
+
+### Week 7 raw model outputs
+
+I retained the exact returned text below, including missing units, capitalization and bullet formatting. Timeout entries show the recorded exception rather than an invented output. Full response metadata remains in the original JSON evidence.
+
+#### Qwen2.5 3B
+
+Input 1, run 1
+
+```text
+- Origin: Antwerp port
+- Destination: Vienna
+- Weight: 1200
+- Cargo Type: auto spare parts
+```
+
+Input 1, run 2
+
+```text
+- Origin: Antwerp port
+- Destination: Vienna
+- Weight: 1200
+- Cargo Type: auto spare parts
+```
+
+Input 2, run 1
+
+```text
+- Origin: Rotterdam
+- Destination: Milan
+- Weight: 450.0
+- Cargo Type: electronics
+```
+
+Input 2, run 2
+
+```text
+- Origin: Rotterdam
+- Destination: Milan
+- Weight: 450.0
+- Cargo Type: electronics
+```
+
+Input 3, run 1
+
+```text
+- Origin: Marseille
+- Destination: Hambourg
+- Weight: 3200 kg
+- Cargo Type: textiles
+```
+
+Input 3, run 2
+
+```text
+- Origin: Marseille
+- Destination: Hambourg
+- Weight: 3200 kg
+- Cargo Type: textiles
+```
+
+Input 4, run 1
+
+```text
+- Origin: factory in Bilbao
+- Destination: distribution center in Prague
+- Weight: 850
+- Cargo Type: medical diagnostics equipment
+```
+
+Input 4, run 2
+
+```text
+- Origin: Bilbao
+- Destination: Prague
+- Weight: 850
+- Cargo Type: medical diagnostics equipment
+```
+
+Input 5, run 1
+
+```text
+- Origin: Frankfurt airport
+- Destination: Budapest
+- Weight: Not specified
+- Cargo Type: fresh pharmaceuticals
+```
+
+Input 5, run 2
+
+```text
+- Origin: Frankfurt airport
+- Destination: Budapest
+- Weight: Not specified
+- Cargo Type: fresh pharmaceuticals
+```
+
+Input 6, run 1
+
+```text
+- Origin: Warehouse Poznan
+- Destination: Logistics Hub Leipzig
+- Weight: 5400
+- Cargo Type: Industrial steel valves
+```
+
+Input 6, run 2
+
+```text
+- Origin: Warehouse Poznan
+- Destination: Logistics Hub Leipzig
+- Weight: 5,400 kg
+- Cargo Type: Industrial steel valves
+```
+
+Input 7, run 1
+
+```text
+- Origin: Gothenburg mill
+- Destination: Lyon
+- Weight: 24000
+- Cargo Type: packaged paper rolls
+```
+
+Input 7, run 2
+
+```text
+- Origin: Gothenburg mill
+- Destination: Lyon
+- Weight: 24000
+- Cargo Type: packaged paper rolls
+```
+
+Input 8, run 1
+
+```text
+- Origin: Rotterdam terminal
+- Destination: Antwerp plant
+- Weight: 2000
+- Cargo Type: chemical additives
+```
+
+Input 8, run 2
+
+```text
+- Origin: Rotterdam
+- Destination: Antwerp
+- Weight: 2000
+- Cargo Type: chemical additives batch
+```
+
+Input 9, run 1
+
+```text
+- Origin: Valencia
+- Destination: Bucharest
+- Weight: 1500
+- Cargo Type: ceramic tiles
+```
+
+Input 9, run 2
+
+```text
+- Origin: Valencia
+- Destination: Bucharest
+- Weight: 1500
+- Cargo Type: ceramic tiles
+```
+
+Input 10, run 1
+
+```text
+- Origin: Not specified
+- Destination: Not specified
+- Weight: Not specified
+- Cargo Type: Not specified
+```
+
+Input 10, run 2
+
+```text
+- Origin: Not specified
+- Destination: Not specified
+- Weight: Not specified
+- Cargo Type: Not specified
+```
+
+#### Gemini 3.1 Flash-Lite
+
+Input 1, run 1
+
+```text
+- Origin: Antwerp port
+- Destination: Vienna
+- Weight: 1,200 kg
+- Cargo Type: auto spare parts
+```
+
+Input 1, run 2
+
+```text
+- Origin: Antwerp port
+- Destination: Vienna
+- Weight: 1,200 kg
+- Cargo Type: auto spare parts
+```
+
+Input 2, run 1
+
+```text
+- Origin: Rotterdam
+- Destination: Milan
+- Weight: 450 kg
+- Cargo Type: electronics
+```
+
+Input 2, run 2
+
+```text
+- Origin: Rotterdam
+- Destination: Milan
+- Weight: 450 kg
+- Cargo Type: electronics
+```
+
+Input 3, run 1
+
+```text
+- Origin: Marseille
+- Destination: Hambourg
+- Weight: 3200 kg
+- Cargo Type: textiles
+```
+
+Input 3, run 2
+
+```text
+- Origin: Marseille
+- Destination: Hambourg
+- Weight: 3,200 kg
+- Cargo Type: textiles
+```
+
+Input 4, run 1
+
+```text
+- Origin: Factory in Bilbao
+- Destination: Distribution center in Prague
+- Weight: 850 kg
+- Cargo Type: Medical diagnostics equipment
+```
+
+Input 4, run 2
+
+```text
+- Origin: Bilbao
+- Destination: Prague
+- Weight: 850 kg
+- Cargo Type: Medical diagnostics equipment
+```
+
+Input 5, run 1
+
+```text
+- Origin: Frankfurt airport
+- Destination: Budapest
+- Weight: Not specified
+- Cargo Type: Fresh pharmaceuticals
+```
+
+Input 5, run 2
+
+```text
+- Origin: Frankfurt airport
+- Destination: Budapest
+- Weight: Not specified
+- Cargo Type: Fresh pharmaceuticals
+```
+
+Input 6, run 1
+
+```text
+Origin: Warehouse Poznan
+Destination: Logistics Hub Leipzig
+Weight: 5,400kg
+Cargo Type: Industrial steel valves
+```
+
+Input 6, run 2
+
+```text
+The read operation timed out
+```
+
+Input 7, run 1
+
+```text
+- Origin: Gothenburg mill
+- Destination: Lyon
+- Weight: 24,000 kg
+- Cargo Type: packaged paper rolls
+```
+
+Input 7, run 2
+
+```text
+The read operation timed out
+```
+
+Input 8, run 1
+
+```text
+- Origin: Rotterdam
+- Destination: Antwerp
+- Weight: 2,000 kg
+- Cargo Type: chemical additives
+```
+
+Input 8, run 2
+
+```text
+- Origin: Terminal in Rotterdam
+- Destination: Plant in Antwerp
+- Weight: 2,000 kg
+- Cargo Type: Chemical additives batch
+```
+
+Input 9, run 1
+
+```text
+- Origin: Madrid
+- Destination: Bucharest
+- Weight: 1,500 kg
+- Cargo Type: ceramic tiles
+```
+
+Input 9, run 2
+
+```text
+- Origin: Madrid
+- Destination: Bucharest
+- Weight: 1,500 kg
+- Cargo Type: ceramic tiles
+```
+
+Input 10, run 1
+
+```text
+- Origin: Not specified
+- Destination: Not specified
+- Weight: Not specified
+- Cargo Type: Containerized machine parts
+```
+
+Input 10, run 2
+
+```text
+Origin: Not specified
+Destination: Not specified
+Weight: Not specified
+Cargo Type: Containerized machine parts
+```
