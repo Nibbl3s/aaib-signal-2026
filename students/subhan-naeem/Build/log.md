@@ -182,6 +182,28 @@ The recorded results showed 18 correct classifications out of 18 cases, with eac
 
 Partly. The tool handled the tested cases consistently, but the challenge cases demonstrated that the output design can simplify situations involving multiple risks. No prompt change was made during this testing phase.
 
+### Change 2 — Prompt v2 — Week 4
+
+**What I changed:**
+
+I wrote Prompt v2. The five categories and their definitions are identical to Prompt v1. The only change is the output: the tool now gives a main risk and a secondary risk (or None), a reason for each, and a one-sentence explanation of why one risk is main and the other secondary.
+
+**Why I thought it would help:**
+
+In Run 2, Prompt v1 silently dropped the second risk in 9 runs (R01, R02, R05 and R12 in both runs, R14 in Run B), because it had to choose exactly one category. A secondary risk with its own reason should stop a risk from being lost without anyone noticing, and the reasons make each answer easier for a consultant to check.
+
+**What I predicted would happen (written before running Prompt v2):**
+
+I expect Prompt v2 to name a second risk in most of the 8 snippets where I expected one (R01, R02, R04, R05, R07, R09, R12, R14), in both runs. I expect the main category to stay mostly the same as in Run 2.
+
+**What actually happened:**
+
+[To fill in after running Prompt v2 twice on the same 15 snippets]
+
+**Was I right?**
+
+[To fill in]
+
 ---
 
 ## Deployment probe — from Week 2
