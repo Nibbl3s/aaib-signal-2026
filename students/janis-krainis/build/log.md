@@ -500,3 +500,14 @@ Destination: Not specified
 Weight: Not specified
 Cargo Type: Containerized machine parts
 ```
+
+
+## Week 8 — Checkpoint 2 revision and prediction, before testing
+
+Based on my Week 7 measured results, I am testing a V3 prompt revision. My baseline is 9/20 strict passes for Gemini and 5/20 for Qwen. I expect at least 15/20 (75%) for Gemini and 10/20 (50%) for Qwen on the original test set. I expect explicit facility preservation, current-pickup selection, required kg units and independent field extraction to reduce F3 and F4 errors. I do not expect prompt wording to prevent network timeouts.
+
+I will use the same ten original emails, two independent attempts per model, the same model identifiers and the same strict scoring rules. I will count timeouts as unsuccessful attempts and separately report returned-output accuracy. I will compare token usage and projected paid-rate costs. No V3 results exist at the time of this entry. This is a proposed prediction for the experiment, not a result.
+
+The revision is tailored to errors observed on the existing test set; performance on unseen emails will require separate testing. I will not change the original expected answers. My existing deployment probe remains unperformed unless I record a real observation.
+
+AI use: I supplied and ran the Week 7 experiments and provided the raw evidence. ChatGPT proposed the V3 wording, prediction and test procedure after reviewing those results, under my instruction to choose the next steps. I will execute the new benchmark myself and retain its evidence.
