@@ -64,92 +64,111 @@
 <p><strong>Author:</strong> Ksenija Maruscaka<br />
 <strong>Beat:</strong> AI in Marketing and Consumer Personalization<br />
 <strong>Week:</strong> 4 — Value Quantification  </p>
-<hr />
-<p>In marketing, nobody buys an AI tool because they calculated the cost of fixing its mistakes. Having worked in marketing, I have watched teams sign €30,000 annual contracts for "AI hyper-personalization engines" based on a vendor slide promising a 20% conversion lift—without ever calculating loaded staff rates, token volume, or how many hours copywriters spend rewriting robotic drafts. If we apply Week 4’s value audit framework to consumer personalization, the gap between vendor FOMO and real unit economics becomes starkly visible.</p>
-<h2>The Candidate: Dynamic Lifecycle Email &amp; Paid-Social Personalization</h2>
-<p>Take a realistic mid-market Ghent e-commerce brand, <strong>Maison Nord</strong> (280 employees, €32M annual revenue, 14-person marketing team selling premium homeware across Belgium, France, Germany, and the Netherlands). </p>
-<p>In Maison Nord’s <strong>Primary Value Chain (Marketing &amp; Sales)</strong>, six lifecycle marketers spend their Mondays manually adapting product-launch briefs into localized email segments and Meta ad variants across four languages. This process passes all five candidate criteria:</p>
-<ul>
-<li><strong>Repetitive:</strong> Happens weekly across 4,000 asset variants/month.</li>
-<li><strong>Pattern-based:</strong> Maps structured SKU attributes to established brand templates.</li>
-<li><strong>Error-tolerant:</strong> Drafts sit in Klaviyo staging for marketer approval before dispatch.</li>
-<li><strong>Cost-justifiable:</strong> Consumes high loaded labor plus external translation fees.</li>
-<li><strong>Verifiable:</strong> Output quality is auditable against character limits and campaign click-through logs.</li>
-</ul>
-<h2>The Numbers: Full Value Audit</h2>
-<p>Using the Belgian loaded cost reference (<strong>Marketing Specialist: €48,000 salary × 1.4 ÷ 1,600 hrs = €42/hr</strong>), here is the auditable business case across all four benefit categories:</p>
-<ol>
-<li><strong>Time Saved:</strong> Six marketers currently spend 7 hours/week each manually drafting and localizing campaign variants (<code>42 hrs/week</code>). An LLM pipeline connected to the product feed cuts drafting time to 2 hours/week per marketer (<code>12 hrs/week</code>), saving <strong>30 hours/week</strong>.  </li>
-</ol>
-<ul>
-<li>
-<p><em>Formula:</em> <code>30 hrs/week × 52 weeks × €42/hr loaded rate = €65,520/year</code><br />
-2. <strong>Revenue Increase:</strong> Martech vendors pitch a 10–15% revenue jump from AI personalization. Applying Week 3 skepticism, we reject that and model a conservative <strong>0.4% incremental conversion lift</strong> across 45,000 monthly segmented checkouts (<code>180 extra orders/month = 2,160 orders/year</code>) at a €38 net contribution margin per order.  </p>
-</li>
-<li>
-<p><em>Formula:</em> <code>2,160 additional orders/year × €38 margin/order = €82,080/year</code><br />
-3. <strong>Cost Reduction:</strong> Maison Nord currently pays an external translation agency <strong>€2,800/month</strong> (<code>€33,600/year</code>) for routine seasonal promo adaptations. Moving first-draft localization in-house reduces external agency spend to <strong>€600/month</strong> (<code>€7,200/year</code>) for flagship brand campaigns only.  </p>
-</li>
-<li>
-<p><em>Formula:</em> <code>€33,600/year (current agency spend) − €7,200/year (new agency spend) = €26,400/year</code><br />
-4. <strong>Risk Mitigation:</strong> Under the EU Omnibus Directive, advertising a discount without displaying the lowest prior 30-day price triggers Belgian Economic Inspection fines averaging €120,000. Adding an automated pre-send compliance check reduces an estimated 5% annual violation probability by 50%.  </p>
-</li>
-<li>
-<p><em>Formula:</em> <code>5% probability × €120,000 fine × 50% reduction factor = €3,000/year</code></p>
-</li>
-</ul>
-<p><strong>Gross Annual Benefit:</strong> <code>€65,520 + €82,080 + €26,400 + €3,000 = €177,000/year</code> <em>(or </em><em>€94,920/year</em><em> in hard savings if Revenue Increase is €0)</em>.</p>
-<h3>Subtracting the Cost Side (Week 1 Cost Literacy + Build Error Rate)</h3>
-<ul>
-<li><strong>Token Cost (Standard Tier: $2.00/1M in, $12.00/1M out):</strong> 4,000 runs/month (<code>48,000/year</code>), averaging 1,200 input tokens and 600 output tokens.</li>
-<li><em>Input:</em> <code>(4,000 × 1,200 ÷ 1,000,000) × $2.00 = $9.60/month</code></li>
-<li><em>Output:</em> <code>(4,000 × 600 ÷ 1,000,000) × $12.00 = $28.80/month</code></li>
-<li><em>Annual EUR Token Cost:</em> <code>$38.40 × 0.92 (EUR/USD) × 12 = €424/year</code></li>
-<li><strong>Implementation &amp; Maintenance:</strong> <code>€16,000</code> one-time Shopify/Klaviyo integration + <code>€4,000/year</code> maintenance (25%) = <strong>€20,000 in Year 1</strong> (<code>€4,000/year</code> in Year 2+).</li>
-<li><strong>Error Rework Cost:</strong> In my own Build testing, <strong>22% of generated variants failed</strong> (14% F3 format/tone omissions, 8% F2 fabricated promo terms). Across 48,000 outputs/year, <code>10,560 failed drafts</code> require a 3-minute manual fix by a marketer (<code>0.05 hrs × €42/hr = €2.10/error</code>).  </li>
-<li><em>Formula:</em> <code>10,560 errors/year × €2.10 = €22,176/year</code></li>
-</ul>
+<blockquote>
+<p><strong>Correction added 29 November 2026.</strong> This is a retrospective, transparent revision of my original Week 4 analysis. My original post called a <strong>22% failure rate for generated copy</strong> a result of “my own Build testing”. That measurement was not in my Build log and should not have been presented as measured. The only original logged Build test was a <strong>customer-review classifier: 8/12 passed, 4/12 failed</strong>. Below I use <strong>4/12 only as an illustrative stress-test assumption</strong> for the <em>different</em> task of marketing-copy generation. This does not measure copy-generation reliability.</p>
+</blockquote>
+<h2>The use case</h2>
+<p>Marketing teams can use AI to draft localized promotional email and advertising variants. To examine the economics, I use <strong>Maison Nord</strong>, an <strong>invented mid-sized Belgian e-commerce company</strong>, not a verified business. Its staffing, annual revenue, marketing volumes, conversion assumptions and agency bills in this example are hypothetical. A real investment decision would require the company's own records.</p>
+<p>The proposed process is: a marketer supplies approved product facts and customer segments; AI drafts NL/FR/EN/DE variants; a person verifies price, claims, language and brand tone before sending. The value comes from saving repetitive drafting and agency work, not from assuming any guaranteed conversion increase.</p>
+<h2>Four categories of potential annual benefit</h2>
+<p>Using the course's example loaded marketing-specialist rate, <code>€48,000 salary × 1.4 ÷ 1,600 hours = €42/hour</code>, I model:</p>
 <table>
 <thead>
 <tr>
-<th style="text-align: left;">Summary Metric</th>
-<th style="text-align: left;">Year 1 (€)</th>
-<th style="text-align: left;">Year 2+ Steady State (€)</th>
-<th style="text-align: left;">Formula / Basis</th>
+<th>Benefit</th>
+<th>Working</th>
+<th style="text-align: right;">Hypothetical value</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>Gross Benefit</strong></td>
-<td style="text-align: left;">€177,000</td>
-<td style="text-align: left;">€177,000</td>
-<td style="text-align: left;">Sum of 4 benefit categories (<code>€94,920</code> hard savings only)</td>
+<td>Time saved</td>
+<td><code>(42 − 12) hours/week × 52 × €42/hour</code></td>
+<td style="text-align: right;">€65,520</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Less: Total AI &amp; Error Cost</strong></td>
-<td style="text-align: left;">−€42,600</td>
-<td style="text-align: left;">−€26,600</td>
-<td style="text-align: left;"><code>€424 tokens + €16k setup (Y1) + €4k maint + €22,176 error rework</code></td>
+<td>Revenue contribution</td>
+<td><code>45,000 checkouts/month × 0.4% × 12 × €38/order</code></td>
+<td style="text-align: right;">€82,080</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Net Benefit (All Categories)</strong></td>
-<td style="text-align: left;"><strong>€134,400</strong></td>
-<td style="text-align: left;"><strong>€150,400</strong></td>
-<td style="text-align: left;">Payback: <code>€16,000 ÷ (€150,400 / 12) = 1.28 months</code></td>
+<td>External translation cost avoided</td>
+<td><code>(€2,800 − €600)/month × 12</code></td>
+<td style="text-align: right;">€26,400</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Net Benefit (€0 Revenue Lift)</strong></td>
-<td style="text-align: left;"><strong>€52,320</strong></td>
-<td style="text-align: left;"><strong>€68,320</strong></td>
-<td style="text-align: left;">Payback: <code>€16,000 ÷ (€68,320 / 12) = 2.81 months</code></td>
+<td>Expected compliance-risk reduction</td>
+<td><code>5% assumed event probability × €120,000 assumed impact × 50% reduction</code></td>
+<td style="text-align: right;">€3,000</td>
+</tr>
+<tr>
+<td><strong>Total modeled benefit</strong></td>
+<td>Sum</td>
+<td style="text-align: right;"><strong>€177,000</strong></td>
 </tr>
 </tbody>
 </table>
-<h2>The Pressure Test: What If We Are 50% Wrong?</h2>
-<p>If our benefit assumptions are <strong>50% too optimistic across the board</strong> (Gross Benefit drops from €177,000 to <strong>€88,500</strong>) while implementation, maintenance, and error rework costs remain fixed at <strong>€42,600</strong>, Year 1 Net Benefit still lands at <strong>€45,900</strong> (<code>€61,900/year</code> in Year 2+, paying back in <strong>3.1 months</strong>). </p>
-<p>More importantly, what if the vendor’s "conversion lift" is pure FOMO (<strong>Revenue Increase = €0</strong>) <em>and</em> we only capture <strong>50% of our projected time and agency savings</strong> (<code>€94,920 × 50% = €47,460 gross</code>)? Even in that harsh scenario, Year 1 Net Benefit is <strong>+€4,860</strong> and Year 2+ nets <strong>+€20,860/year</strong> (payback in <strong>9.2 months</strong>).</p>
-<h2>The Insight for Marketing</h2>
-<p>The real ROI in AI marketing is never the unprovable conversion lift on a vendor’s pitch deck—that is pure FOMO. The defensible ROI sits in compressing repetitive localization hours (<code>€65,520</code>) and trimming external agency overflow (<code>€26,400</code>). And as the math proves, API tokens (<code>€424/year</code>) are a rounding error; the real cost that makes or breaks a marketing AI deployment is the human rework required to catch the 22% of drafts where the model quietly invents a discount code you never authorized.</p>
+<p>Every quantity above is a <strong>scenario assumption</strong>, not a measured result for Maison Nord. In particular, <strong>€120,000 is a hypothetical loss for this model, NOT a reported average Belgian regulatory fine</strong>. The €82,080 revenue contribution is the least certain category. Excluding it leaves <strong>€94,920/year</strong> of modeled time, cost and risk benefits, which are still assumptions until validated.</p>
+<h2>Cost side — what the real Build does and does not prove</h2>
+<p>With 4,000 draft generations per month, assuming 1,200 input and 600 output tokens per request at example rates of $2 and $12 per million, the monthly token cost is:</p>
+<p><code>(4,000 × 1,200 ÷ 1,000,000 × $2) + (4,000 × 600 ÷ 1,000,000 × $12) = $38.40</code>.</p>
+<p>At an <strong>assumed</strong> conversion of €0.92 per $1, this is <code>€423.94 ≈ €424/year</code>.</p>
+<p>I also assume €16,000 for integration and €4,000 for annual maintenance (Year 1: €20,000; later: €4,000).</p>
+<p><strong>My actual Week 2 Build</strong> classifies written customer reviews as Product Quality, Shipping or Neutral/Other. On <strong>12 written tests run twice</strong>, <strong>8 passed and 4 failed</strong> (F1 wrong label, F4 format, F5 refusal, F6 inconsistent). <strong>This is not a copywriter evaluation.</strong> Nevertheless, to show how fragile a financial model can be, I use the classifier's <code>4/12</code> share as a <strong>stress-test proxy</strong>, not a forecast of the copywriter's real error rate.</p>
+<p>At 48,000 marketing drafts/year and an assumed three-minute correction costing <code>0.05 hour × €42 = €2.10</code>, the stress scenario gives:</p>
+<p><code>48,000 × (4 ÷ 12) × €2.10 = €33,600/year</code> of rework.</p>
+<h2>Revised business case</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th style="text-align: right;">Year 1</th>
+<th style="text-align: right;">Year 2 onward</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hypothetical gross annual benefit</td>
+<td style="text-align: right;">€177,000</td>
+<td style="text-align: right;">€177,000</td>
+</tr>
+<tr>
+<td>Tokens (rounded)</td>
+<td style="text-align: right;">−€424</td>
+<td style="text-align: right;">−€424</td>
+</tr>
+<tr>
+<td>Integration</td>
+<td style="text-align: right;">−€16,000</td>
+<td style="text-align: right;">€0</td>
+</tr>
+<tr>
+<td>Maintenance</td>
+<td style="text-align: right;">−€4,000</td>
+<td style="text-align: right;">−€4,000</td>
+</tr>
+<tr>
+<td>Rework stress scenario</td>
+<td style="text-align: right;">−€33,600</td>
+<td style="text-align: right;">−€33,600</td>
+</tr>
+<tr>
+<td><strong>Net, all four benefit categories</strong></td>
+<td style="text-align: right;"><strong>€122,976</strong></td>
+<td style="text-align: right;"><strong>€138,976</strong></td>
+</tr>
+<tr>
+<td><strong>Net, with revenue uplift set to €0</strong></td>
+<td style="text-align: right;"><strong>€40,896</strong></td>
+<td style="text-align: right;"><strong>€56,896</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Using the steady-state modeled non-revenue benefit figure, an illustrative setup payback is <code>€16,000 ÷ (€56,896 ÷ 12) ≈ 3.37 months</code>. This is a rough comparison, <strong>not an observed payback period</strong>.</p>
+<p><strong>Pressure test:</strong> If all gross benefits are 50% too optimistic, Year 1 net becomes <code>€88,500 − €54,024 = €34,476</code>. If revenue uplift is zero <strong>and</strong> the other benefits are halved, Year 1 is <strong>negative</strong>: <code>€47,460 − €54,024 = −€6,564</code>. This is a more cautious conclusion than in my original post: the investment does <strong>not</strong> survive every downside scenario.</p>
+<h2>What I would recommend</h2>
+<p><strong>Pilot, not buy.</strong> Before spending money on a marketing-copy system, I would obtain real campaign volumes, timed editing data, actual agency invoices and product-claim error counts. I would write expected answers before testing and evaluate generated copy on its <strong>own</strong> dataset. The 12-case classifier cannot demonstrate a copywriter's accuracy. The key skill this week is not making a spreadsheet look profitable; it is showing exactly which numbers are measurements, which are assumptions and which could reverse the decision.</p>
+<p><strong>AI use (retrospective revision, 29 November 2026):</strong> ChatGPT assisted with restructuring this post and checking arithmetic. I checked the original GitHub Build log, the distinction between two different tasks and the formulas above. The original unsupported accuracy claim is preserved in Git history, not repeated as fact here.</p>
 <a class="back" href="/">← All posts</a>
 </article>
 <footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
