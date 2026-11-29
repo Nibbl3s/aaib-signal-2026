@@ -86,4 +86,13 @@
 | 9 | Iván Cuéllar (Guardian) | ❌ | ❌ | F1 + F6: no Eriksen (trap passed), but two contradicting cards; one says time out "24 hours" (the hospital stay) |
 | 10 | Ion Izagirre (cycling) | ❌ | ✅ | F3 + F6: run 1 two contradicting cards; no refusal (trap passed) |
 
-**What I learned:** the two models fail differently. The cloud model's one mistake looked perfect (a confident "ligament"). The local model is wrong half the time, but visibly: double cards, Dutch and French words, notes saying it guessed. It is fine on short English texts (6/6 on #2, #3, #7) and breaks on long and non-English ones, which are exactly what a Belgian club reads. A free model I own is not a real exit for this task today; the exit is another cloud model, re-tested on this set first. Extra (not counted): on the longer 6-paragraph ESPN text used in Week 6, llama3.2 also invented Viktor Gyökeres as an injured player.
+**What I learned:** the two models fail differently. The cloud model's one mistake looked perfect (a confident "ligament"). The local model is wrong half the time, but visibly: double cards, Dutch and French words, notes saying it guessed. It is fine on short English texts (6/6 on #2, #3, #7) and breaks on long and non-English ones, which are exactly what a
+
+
+## Build Checkpoint 2 — revision and prediction (written BEFORE re-running), 29 November 2026
+
+- **Change:** prompt v1 → v2 (see prompt.md). One new rule per failure I saw: English only, only injured athletes, one block per athlete, clear mapping for injury types ("fracture = bone", "hamstring = muscle", unclear = unknown), no notes, no example numbers to copy.
+- **Test:** the same 10 articles and the same 12 expected answers (test-set.md, unchanged), on the same local model (llama3.2 via Ollama), every article twice with /clear before each run. Same scoring rule as Week 7.
+- **Baseline:** v1 on llama3.2 = 12 / 24 (50%), Week 7.
+- **My prediction:** about 16 / 24 (67%). I expect v2 to fix the extra players (#1), the double or repeated cards (#4, #8, #9, #10) and the Dutch/French words (#1, #8). I expect it NOT to fix everything: a 3B model may still ignore some rules, and Dorgu (#6) may stay wrong.
+- **Results:** to be added in a separate commit after the runs.Belgian club reads. A free model I own is not a real exit for this task today; the exit is another cloud model, re-tested on this set first. Extra (not counted): on the longer 6-paragraph ESPN text used in Week 6, llama3.2 also invented Viktor Gyökeres as an injured player.
