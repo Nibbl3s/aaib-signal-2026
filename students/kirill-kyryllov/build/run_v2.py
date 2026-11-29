@@ -2,7 +2,7 @@
 every claim twice per prompt, through the Gemini API. Records the model version the API reports,
 the usage object of every call, and the cost. Price: AI Pricing Reference, snapshot 7 Sep 2026.
 The API key is read from the GEMINI_API_KEY environment variable, never stored."""
-import csv, json, os, sys, time, urllib.error, urllib.request
+import csv, json, os, socket, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -16,14 +16,18 @@ def call(body):
     req = urllib.request.Request(f"{BASE}/models/{MODEL}:generateContent",
         data=json.dumps(body).encode(),
         headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
-    for attempt in range(5):
+    for attempt in range(12):
         try:
-            with urllib.request.urlopen(req, timeout=90) as r:
+            with urllib.request.urlopen(req, timeout=60) as r:
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 503) and attempt < 4:
-                print(f"  HTTP {e.code}, waiting 40 s and retrying..."); time.sleep(40); continue
+            if e.code in (429, 500, 503) and attempt < 11:
+                print(f"  HTTP {e.code}, waiting 45 s and retrying..."); time.sleep(45); continue
             sys.exit(f"HTTP {e.code}: {e.read().decode()[:400]}")
+        except (socket.timeout, TimeoutError, urllib.error.URLError) as e:
+            if attempt < 11:
+                print(f"  no answer from Google ({e}), waiting 20 s and retrying..."); time.sleep(20); continue
+            sys.exit("Google did not answer 12 times in a row. Run the script again later: it resumes where it stopped.")
 
 def template(fname):
     text = (HERE / fname).read_text(encoding="utf-8")
@@ -39,10 +43,27 @@ with open(HERE / "test-set-v2.csv", encoding="utf-8") as f:
     CLAIMS = list(csv.DictReader(f))
 print(f"Model requested: {MODEL} | claims: {len(CLAIMS)} | calls planned: {len(CLAIMS) * 4}")
 
-rows, versions = [], set()
+FIELDS = ["prompt", "claim_no", "source", "run", "expected", "got", "correct", "model_version",
+          "input_tokens", "output_tokens", "thinking_tokens", "cost_usd", "reply"]
+OUT = HERE / "week-08-results.csv"
+rows = []
+if OUT.exists():  # resume: keep every row already saved, run only what is missing
+    with open(OUT, encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            r["correct"] = r["correct"] == "True"
+            for k in ("input_tokens", "output_tokens", "thinking_tokens"): r[k] = int(r[k])
+            r["cost_usd"] = float(r["cost_usd"]); rows.append(r)
+    print(f"Resuming: {len(rows)} calls already saved in {OUT.name}")
+else:
+    with open(OUT, "w", newline="", encoding="utf-8") as f:
+        csv.DictWriter(f, fieldnames=FIELDS).writeheader()
+done = {(r["prompt"], str(r["claim_no"]), str(r["run"])) for r in rows}
+versions = {r["model_version"] for r in rows if not r["model_version"].startswith("not captured")}
 for version, tmpl in PROMPTS.items():
     for c in CLAIMS:
         for run in (1, 2):
+            if (version, c["id"], str(run)) in done:
+                continue
             resp = call({"contents": [{"parts": [{"text": tmpl.replace("{input}", c["claim"])}]}]})
             parts = resp.get("candidates", [{}])[0].get("content", {}).get("parts", [])
             reply = "".join(p.get("text", "") for p in parts).strip()
@@ -51,16 +72,17 @@ for version, tmpl in PROMPTS.items():
             cost = tin / 1e6 * PRICE_IN + (tout + tthink) / 1e6 * PRICE_OUT
             mv = resp.get("modelVersion", MODEL); versions.add(mv)
             got = label(reply)
-            rows.append(dict(prompt=version, claim_no=c["id"], source=c["source"], run=run,
-                             expected=c["expected"], got=got, correct=got == c["expected"],
-                             model_version=mv, input_tokens=tin, output_tokens=tout,
-                             thinking_tokens=tthink, cost_usd=round(cost, 8),
-                             reply=reply.replace("\n", " ")))
+            row = dict(prompt=version, claim_no=c["id"], source=c["source"], run=run,
+                       expected=c["expected"], got=got, correct=got == c["expected"],
+                       model_version=mv, input_tokens=tin, output_tokens=tout,
+                       thinking_tokens=tthink, cost_usd=round(cost, 8),
+                       reply=reply.replace("\n", " "))
+            rows.append(row)
+            with open(OUT, "a", newline="", encoding="utf-8") as f:  # saved after every call
+                csv.DictWriter(f, fieldnames=FIELDS).writerow(row)
             print(f"{version} #{c['id']:>2} run {run}: {got:<20} in={tin:<4} out={tout:<4} ${cost:.7f}")
             time.sleep(7)  # stay under the free-tier rate limit
 
-with open(HERE / "week-08-results.csv", "w", newline="", encoding="utf-8") as f:
-    w = csv.DictWriter(f, fieldnames=rows[0].keys()); w.writeheader(); w.writerows(rows)
 
 print("\n===== SUMMARY =====")
 print(f"Model version(s) reported by the API: {', '.join(sorted(versions))} | date: {time.strftime('%Y-%m-%d %H:%M')}")
@@ -68,7 +90,7 @@ for version in PROMPTS:
     for group, test in [("all", lambda c: True), ("own (1-15)", lambda c: c["source"] == "own"),
                         ("real AI output", lambda c: c["source"] != "own")]:
         ids = [c["id"] for c in CLAIMS if test(c)]
-        by = {i: [r for r in rows if r["prompt"] == version and r["claim_no"] == i] for i in ids}
+        by = {i: [r for r in rows if r["prompt"] == version and str(r["claim_no"]) == i] for i in ids}
         ok = sum(all(r["correct"] for r in rs) for rs in by.values())
         f6 = sum(rs[0]["got"] != rs[1]["got"] for rs in by.values())
         danger = sum(any(r["expected"] == "Needs verification" and r["got"] == "Safe to trust" for r in rs) for rs in by.values())
@@ -77,5 +99,5 @@ for version in PROMPTS:
     avg = sum(r["cost_usd"] for r in vr) / len(vr)
     print(f"{version} | avg input tokens {sum(r['input_tokens'] for r in vr)/len(vr):.1f} | "
           f"avg cost per call ${avg:.8f} = EUR {avg*USD_EUR:.8f}")
-    wrong = [c["id"] for c in CLAIMS if not all(r["correct"] for r in rows if r["prompt"] == version and r["claim_no"] == c["id"])]
+    wrong = [c["id"] for c in CLAIMS if not all(r["correct"] for r in rows if r["prompt"] == version and str(r["claim_no"]) == c["id"])]
     print(f"{version} | wrong claims: {wrong}")

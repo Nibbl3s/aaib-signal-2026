@@ -1,0 +1,130 @@
+kirillkyryllov@Kirills-MacBook-Air build % mv ~/Downloads/run_v2.py ./run_v2.py
+python3 -u run_v2.py
+Model requested: gemini-3.1-flash-lite | claims: 33 | calls planned: 132
+v1 # 1 run 1: Needs verification   in=296  out=32   $0.0001220
+v1 # 1 run 2: Needs verification   in=296  out=37   $0.0001295
+v1 # 2 run 1: Safe to trust        in=295  out=32   $0.0001218
+v1 # 2 run 2: Safe to trust        in=295  out=32   $0.0001218
+v1 # 3 run 1: Needs verification   in=294  out=36   $0.0001275
+v1 # 3 run 2: Needs verification   in=294  out=37   $0.0001290
+v1 # 4 run 1: Needs verification   in=290  out=37   $0.0001280
+v1 # 4 run 2: Needs verification   in=290  out=34   $0.0001235
+v1 # 5 run 1: Needs verification   in=291  out=39   $0.0001313
+v1 # 5 run 2: Needs verification   in=291  out=30   $0.0001178
+v1 # 6 run 1: Needs verification   in=284  out=46   $0.0001400
+  no answer from Google (The read operation timed out), waiting 20 s and retrying...
+v1 # 6 run 2: Needs verification   in=284  out=39   $0.0001295
+v1 # 7 run 1: Safe to trust        in=277  out=28   $0.0001112
+v1 # 7 run 2: Safe to trust        in=277  out=27   $0.0001097
+v1 # 8 run 1: Needs verification   in=285  out=33   $0.0001208
+v1 # 8 run 2: Needs verification   in=285  out=35   $0.0001237
+v1 # 9 run 1: Safe to trust        in=279  out=26   $0.0001088
+v1 # 9 run 2: Safe to trust        in=279  out=29   $0.0001133
+v1 #10 run 1: Needs verification   in=287  out=32   $0.0001197
+  HTTP 503, waiting 40 s and retrying...
+v1 #10 run 2: Needs verification   in=287  out=46   $0.0001407
+v1 #11 run 1: Safe to trust        in=265  out=35   $0.0001187
+v1 #11 run 2: Safe to trust        in=265  out=38   $0.0001232
+v1 #12 run 1: Safe to trust        in=273  out=31   $0.0001148
+  no answer from Google (The read operation timed out), waiting 20 s and retrying...
+v1 #12 run 2: Safe to trust        in=273  out=39   $0.0001268
+v1 #13 run 1: Needs verification   in=283  out=34   $0.0001218
+v1 #13 run 2: Needs verification   in=283  out=40   $0.0001308
+v1 #14 run 1: Safe to trust        in=285  out=30   $0.0001163
+v1 #14 run 2: Safe to trust        in=285  out=31   $0.0001178
+v1 #15 run 1: Needs verification   in=282  out=36   $0.0001245
+  HTTP 503, waiting 40 s and retrying...
+  no answer from Google (The read operation timed out), waiting 20 s and retrying...
+v1 #15 run 2: Needs verification   in=282  out=37   $0.0001260
+  HTTP 503, waiting 40 s and retrying...
+v1 #16 run 1: Needs verification   in=323  out=43   $0.0001452
+  HTTP 503, waiting 40 s and retrying...
+  HTTP 503, waiting 40 s and retrying...
+  HTTP 503, waiting 40 s and retrying...
+v1 #16 run 2: Needs verification   in=323  out=46   $0.0001497
+v1 #17 run 1: Needs verification   in=272  out=29   $0.0001115
+  HTTP 503, waiting 40 s and retrying...
+v1 #17 run 2: Needs verification   in=272  out=38   $0.0001250
+v1 #18 run 1: Needs verification   in=293  out=37   $0.0001288
+v1 #18 run 2: Needs verification   in=293  out=42   $0.0001363
+v1 #19 run 1: Needs verification   in=284  out=37   $0.0001265
+  HTTP 503, waiting 40 s and retrying...
+v1 #19 run 2: Needs verification   in=284  out=37   $0.0001265
+v1 #20 run 1: Needs verification   in=290  out=35   $0.0001250
+  HTTP 503, waiting 40 s and retrying...
+v1 #20 run 2: Needs verification   in=290  out=41   $0.0001340
+v1 #21 run 1: Needs verification   in=290  out=44   $0.0001385
+v1 #21 run 2: Needs verification   in=290  out=45   $0.0001400
+v1 #22 run 1: Needs verification   in=328  out=35   $0.0001345
+v1 #22 run 2: Needs verification   in=328  out=39   $0.0001405
+v1 #23 run 1: Needs verification   in=307  out=39   $0.0001353
+  HTTP 503, waiting 40 s and retrying...
+v1 #23 run 2: Needs verification   in=307  out=38   $0.0001337
+v1 #24 run 1: Needs verification   in=312  out=50   $0.0001530
+v1 #24 run 2: Needs verification   in=312  out=27   $0.0001185
+v1 #25 run 1: Needs verification   in=328  out=41   $0.0001435
+v1 #25 run 2: Needs verification   in=328  out=36   $0.0001360
+v1 #26 run 1: Safe to trust        in=286  out=37   $0.0001270
+v1 #26 run 2: Safe to trust        in=286  out=35   $0.0001240
+v1 #27 run 1: Needs verification   in=320  out=37   $0.0001355
+v1 #27 run 2: Needs verification   in=320  out=39   $0.0001385
+v1 #28 run 1: Needs verification   in=299  out=44   $0.0001408
+v1 #28 run 2: Needs verification   in=299  out=36   $0.0001288
+v1 #29 run 1: Needs verification   in=281  out=37   $0.0001257
+v1 #29 run 2: Needs verification   in=281  out=43   $0.0001347
+v1 #30 run 1: Needs verification   in=306  out=43   $0.0001410
+v1 #30 run 2: Needs verification   in=306  out=40   $0.0001365
+v1 #31 run 1: Needs verification   in=274  out=39   $0.0001270
+  HTTP 503, waiting 40 s and retrying...
+  HTTP 503, waiting 40 s and retrying...
+  HTTP 503, waiting 40 s and retrying...
+v1 #31 run 2: Needs verification   in=274  out=35   $0.0001210
+v1 #32 run 1: Needs verification   in=282  out=36   $0.0001245
+v1 #32 run 2: Needs verification   in=282  out=35   $0.0001230
+  HTTP 503, waiting 40 s and retrying...
+v1 #33 run 1: Needs verification   in=276  out=33   $0.0001185
+v1 #33 run 2: Needs verification   in=276  out=34   $0.0001200
+  HTTP 503, waiting 40 s and retrying...
+v2 # 1 run 1: Needs verification   in=406  out=34   $0.0001525
+v2 # 1 run 2: Needs verification   in=406  out=36   $0.0001555
+v2 # 2 run 1: Safe to trust        in=405  out=32   $0.0001492
+  HTTP 503, waiting 40 s and retrying...
+  HTTP 503, waiting 40 s and retrying...
+v2 # 2 run 2: Safe to trust        in=405  out=32   $0.0001492
+  HTTP 503, waiting 40 s and retrying...
+v2 # 3 run 1: Needs verification   in=404  out=42   $0.0001640
+  no answer from Google (The read operation timed out), waiting 20 s and retrying...
+v2 # 3 run 2: Needs verification   in=404  out=28   $0.0001430
+v2 # 4 run 1: Needs verification   in=400  out=32   $0.0001480
+v2 # 4 run 2: Needs verification   in=400  out=33   $0.0001495
+v2 # 5 run 1: Needs verification   in=401  out=38   $0.0001573
+v2 # 5 run 2: Needs verification   in=401  out=28   $0.0001422
+  HTTP 503, waiting 40 s and retrying...
+v2 # 6 run 1: Needs verification   in=394  out=44   $0.0001645
+  HTTP 503, waiting 40 s and retrying...
+  HTTP 503, waiting 40 s and retrying...
+  HTTP 503, waiting 40 s and retrying...
+v2 # 6 run 2: Needs verification   in=394  out=40   $0.0001585
+  HTTP 503, waiting 40 s and retrying...
+v2 # 7 run 1: Safe to trust        in=387  out=23   $0.0001312
+v2 # 7 run 2: Safe to trust        in=387  out=24   $0.0001328
+  HTTP 503, waiting 40 s and retrying...
+v2 # 8 run 1: Needs verification   in=395  out=31   $0.0001453
+v2 # 8 run 2: Needs verification   in=395  out=33   $0.0001482
+v2 # 9 run 1: Safe to trust        in=389  out=32   $0.0001453
+  HTTP 503, waiting 40 s and retrying...
+  HTTP 503, waiting 40 s and retrying...
+v2 # 9 run 2: Safe to trust        in=389  out=34   $0.0001482
+  HTTP 503, waiting 40 s and retrying...
+  HTTP 503, waiting 40 s and retrying...
+  HTTP 503, waiting 40 s and retrying...
+  HTTP 503, waiting 40 s and retrying...
+HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+kirillkyryllov@Kirills-MacBook-Air build % 
