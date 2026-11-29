@@ -63,3 +63,22 @@ Rate-limit errors are availability failures, not incorrect classification answer
 **Full raw results:** [Week 7 test results CSV](week7-real-test-results.csv)
 
 **AI use:** ChatGPT helped me organize the comparison. I ran both models on my computer and recorded the actual outputs.
+
+
+---
+
+## Build Checkpoint 2 — precommitted real-review v1/v2 re-test (29 November 2026)
+
+**What changed and why:** The v1 original Week 2 prompt did not specify how to classify a **positive delivery statement** or a review that mentions **on-time arrival AND a broken product**. I predicted that v2's explicit topic-priority rules would fix both failures (R03 and R05) on the *same* twelve precommitted public Amazon review sentences.
+
+**Proof of run order:** [12 source-anchored reviews + locked expected labels](test-set-v2.md) were committed in `5175a4b` **before** the local baseline; raw [v1 CSV](build-cp2-v1-results.csv) was committed in `4c6c388`; [v1 error analysis](build-cp2-v1-analysis.md) in `5bdc2f5`; the [revised v2 prompt and prediction](prompt-v2.md) in `e884ff6` **before** the v2 run; raw [v2 CSV](build-cp2-v2-results.csv) in `946dd3d`. See [complete comparison](build-cp2-comparison.md) for all committed evidence.
+
+**Same-source, same-model re-measurement:** local Ollama `llama3.2`, temperature 0, twelve identical Amazon source sentences (`602efb8...` pinned source revision), two calls per review per prompt. v1 **10/12 (83.3%)** cases correct *twice* (**20/24** exact outputs); v2 **12/12 (100%)** cases correct twice (**24/24** exact outputs). Improvement **+16.7 percentage points** on the strict two-run score. No v2 API errors or non-category outputs recorded.
+
+**Worst error and observed change:** R05 was a broken charger incorrectly labeled `Shipping` in both v1 runs, which could misroute a quality/returns complaint even though the output looked syntactically valid; v2 labeled it `Product Quality` twice. R03 (“The delivery was on time.”) changed from incorrect `Neutral/Other` twice to correct `Shipping` twice. No tested case regressed, including price/free-shipping R12. The prediction matched these observed results on this **non-blind** set; it may overfit those known failures.
+
+**Cost and limitations:** Both versions used locally run Llama with **€0 usage-based API fees**, but actual electricity, hardware and staff costs were not measured. Measured input tokens rose from **2,434 to 7,594** for 24 calls (**3.12×**). Under *hypothetical* Gemini-style prices and an assumed USD/EUR conversion, those exact token counts would imply about **€0.000659** (v1) vs **€0.001843** (v2) across 24 calls; Llama token counts are **not a verified Gemini billing forecast**. Under a hypothetical €30/hour reviewer and 30-second corrections, the two missed first-run reviews would entail €0.50 extra correction time in v1 versus €0 on these exact v2 samples, **not an observed labor saving**. See comparison for assumptions and arithmetic.
+
+**Decision:** v2 is the candidate for a supervised pilot with human approval and manual fallback. **Not production-proven**: re-test with a separate holdout containing unseen NL/FR/DE/EN reviews and measure human correction time before claiming savings.
+
+**AI use:** ChatGPT helped interpret my uploaded **original** run logs, compare them, and prepare the written audit. I ran the tests locally and supplied both raw CSV files; ChatGPT did not fabricate model calls or output labels.
