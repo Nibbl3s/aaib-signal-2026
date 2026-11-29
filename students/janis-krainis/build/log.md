@@ -78,7 +78,7 @@ AI use: Gemini assisted with the original coursework. ChatGPT helped structure t
 
 ## Week 6 — measured API call, 29 November 2026
 
-- Student ran one POST request in Hoppscotch using the V2 instructions (Markdown emphasis removed) and original test input 8. Model: `gemini-3.1-flash-lite`; HTTP 200; request time 885 ms; response ID `FRgMa8LILayd3boP0t_KyQI`.
+- I ran one POST request in Hoppscotch using my V2 instructions with Markdown emphasis removed and my original test input 8. Model: `gemini-3.1-flash-lite`; HTTP 200; request time 885 ms; response ID `FRgMa8LILayd3boP0t_KyQI`.
 - Actual output (verbatim):
 
 ```text
@@ -92,8 +92,8 @@ AI use: Gemini assisted with the original coursework. ChatGPT helped structure t
 {"promptTokenCount":441,"candidatesTokenCount":27,"totalTokenCount":468,"promptTokensDetails":[{"modality":"TEXT","tokenCount":441}],"serviceTier":"standard"}
 ```
 
-- Expected: Rotterdam terminal | Antwerp plant | 2,000 kg | Chemical additives. Weight normalization succeeded; origin/destination facility details omitted (F3, strict case fail). This is one targeted run, not a V2 benchmark or proof of consistency.
-- Course pricing snapshot 7 September 2026, consulted 29 November: $0.25/1M input and $1.50/1M output. Estimated paid-rate cost = (441 × 0.25 + 27 × 1.50)/1,000,000 = $0.00015075 = €0.00013869 at course FX 0.92. Actual charge not established.
-- Historical V1 output failure rate remains 3/20 (15%); do not pool this V2 run into that rate.
+- Expected: Rotterdam terminal | Antwerp plant | 2,000 kg | Chemical additives. I found that weight normalization succeeded, but the model omitted the origin and destination facility details. I classified this as F3 and marked the case as failed under strict matching. This single run does not establish V2 consistency.
+- Course pricing snapshot 7 September 2026, consulted 29 November: $0.25/1M input and $1.50/1M output. Estimated paid-rate cost = (441 × 0.25 + 27 × 1.50)/1,000,000 = $0.00015075 = €0.00013869 at course FX 0.92. I calculated the projected paid-rate cost, not an actual charge.
+- I retained my historical V1 failure rate of 3 out of 20 outputs, or 15%, separately from this V2 run.
 
 AI use: I executed the API request in Hoppscotch and captured the response and usage evidence. ChatGPT helped prepare the request from my existing prompt and test set, classify the result, check the calculation and structure this log entry.
