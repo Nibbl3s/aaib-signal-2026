@@ -3,88 +3,55 @@
 Thirteen skills. Three checkpoints: end of Weeks 4, 8 and 12.
 Rating: 🟢 Confident / 🟡 Getting there / 🔴 Need practice — plus **one sentence of evidence**
 (something you did, not how you feel).
+---
 
-This is not a grade. Nobody marks it. Your teacher reads it and tells you where they see it
-differently — the disagreement is the entire point. Commit it **on its own**, not bundled
-with a post. In Week 12 you will open this file's history and see three versions of yourself.
+## Checkpoint 1: Week 4
 
+**My Build in three lines**
+- **What it can do:** turn the semester worklist and the process documents into a coordination hub, status overviews, email drafts and personalised BAP rubrics.
+- **What it can't do yet:** prove how often its drafts are right. Run 1 (10 inputs Ã— 2 runs) isn't scored.
+- **The measured number that proves it:** none yet. Run 0 logged 6 failures in 10 build requests, almost all in the plumbing (Excel, cached values), not the language.
 
-> Copy this file to `students/your-name/passport.md` in the Signal repository in Week 1.
-> Update it at three checkpoints — end of Week 4, Week 8 and Week 12 — and commit each time.
-> **Commit it separately each checkpoint.**
-> The Git history is the point: it shows what you thought you knew in Week 4 next to what you actually knew by Week 12.
-> Nobody can reconstruct that afterwards.
+| Skill | Rating | Evidence |
+|---|---|---|
+| Cost literacy (W1) | ðŸŸ¢ | In Signal post 1 I caught my own 5Ã— error: the course "budget tier" price matched no real model, and the real one put the email at â‚¬0.0023, not five times less. |
+| Capability skepticism (W2) | ðŸŸ¡ | I can apply the No-AI framework and log failure types (Run 0), but I haven't yet measured a success rate on expected answers written beforehand. |
+| Vendor claim detection (W3) | ðŸŸ¢ | I tagged NexusAI's 20 claims as Fact/Aspiration/Avoidance and deconstructed Anthropic's own education claims for my hub. |
+| Value quantification (W4) | ðŸŸ¡ | The Coach Hub value audit nets â‚¬66,557 in Year 1, but it rests on an unmeasured 80% success rate; I can only defend the 37% break-even. |
 
 ---
 
-## How to Rate Yourself
+## Checkpoint 2 â€” Week 8
 
-| Level | Meaning | The honest test |
-|-------|---------|-----------------|
-| 🟢 **Confident** | I can do this without help | *Could I explain it to a colleague and answer their follow-up?* |
-| 🟡 **Getting there** | I can do this with the framework in front of me | *I need to look things up, but I get it.* |
-| 🔴 **Need practice** | Not there yet | *I would struggle if asked to do this cold.* |
+**My Build in three lines, again**
+- **What it can do:** turn the worklist into one brief per coach with reminder drafts, write `[MISSING]` instead of guessing, and check its own student count against the worklist.
+- **What it can't do yet:** handle ambiguity (a student with two possible mentors) without a human, and show a measured success rate. [ ] update after the Change 1 re-run
+- **The number that proves it:** [ ] Change 1 success rate on the 10 Run 1 inputs, twice each.
 
-🟡 is the most common honest rating and the most useful one. A passport that is all 🟢 tells your instructor nothing except that you have not calibrated yet.
+**Compared with Week 4:** in Week 4 my Build was "a hub that works". Now it's one component with a defined input, two human checkpoints and a fallback, and its plumbing failures have moved the arithmetic out of the model and into Excel.
 
-## Evidence: One Sentence, Something You Actually Did
+| Skill | Rating | Evidence (from this week) |
+|---|---|---|
+| Cost literacy (W1) | ðŸŸ¢ | I calculate API cost from tokens Ã— price Ã— 250 days without help (Northwind: USD 0.011 per POD, â‰ˆ â‚¬1,000 a year). |
+| Capability skepticism (W2) | ðŸŸ¡ | I set a capability gate for Northwind (â‰¥ 90%, zero fabricated remarks), but my own Build still has no scored run. |
+| Vendor claim detection (W3) | ðŸŸ¢ | I tested "why not Copilot?" against Microsoft's own pricing and found Copilot Studio *can* do the POD job, so it became plan B rather than a dismissed option. |
+| Value quantification (W4) | ðŸŸ¢ | I corrected the Northwind ROI from â‰ˆ 200% to 97% once the â‚¬11,000 error cost was counted. |
+| Market mechanism thinking (W5) | ðŸŸ¡ | My GEO audit put Artevelde IBM at 9/18 with evidence, but two scores are provisional until I run the live query. |
+| Cost projection (W6) | ðŸŸ¢ | I showed that errors cost 11Ã— the tokens at Northwind and â‰ˆ 78Ã— in the Coach Hub, and found the seats-vs-API break point (38 calls per coach per day). |
+| Lock-in detection (W7) | ðŸŸ¢ | Coach Hub 8/15 with a costed exit (115 h, â‰ˆ â‚¬7,100); Northwind designed to 5/15 with prompt and test set in their own repo. |
+| Design defense (W8) | ðŸŸ¡ | Every board answer has a figure, but our first draft claimed "worst case breaks even", which was false; the skills check caught it, not me. |
 
-| Good | Not good |
-|------|----------|
-| "I caught 4 of 5 hallucinations in the Week 2 lab" | "I think I'm good at this" |
-| "My Week 4 memo priced all three candidates with formulas" | "I understand ROI" |
-| "I found 3 attack surfaces in my own Week 8 design" | "I got a good mark" |
+**Checkpoint 1, re-rated**
 
-Evidence anchors the rating in something real. It is also what your instructor validates or challenges — and that conversation is the point of the passport.
+| Skill | Week 4 | Now | Why it changed |
+|---|---|---|---|
+| Cost literacy | ðŸŸ¢ | ðŸŸ¢ | â€” |
+| Capability skepticism | ðŸŸ¡ | ðŸŸ¡ | Still no measured run of my own. Honest, not regression. |
+| Vendor claim detection | ðŸŸ¢ | ðŸŸ¢ | â€” |
+| Value quantification | ðŸŸ¡ | ðŸŸ¢ | I now count error cost by default, and it changed a verdict (Northwind). |
 
----
-
-## Checkpoint 1 — End of Week 4
-
-| Skill | Week | Rating | Evidence (one sentence) |
-|-------|:----:|:------:|-------------------------|
-| Cost literacy: You can read an AI pricing page, estimate token costs, and build a cost projection | 1 | 🟡 | Many variables to take into account. |
-| Capability skepticism: You can spot hallucinations, assess AI fit, and decide when AI is the wrong tool | 2 | 🟡 | So many options to choose from for the test set. I could launch a test set every day for every phase. |
-| Vendor claim detection: You can deconstruct a vendor proposal, separate facts from aspirations, and identify FOMO | 3 | 🔴 | I think I will have to study this list to be aware of the avoidance. Very tricky to miss some. |
-| Value quantification: You can map a value chain, quantify benefits, and build a defensible business case | 4 | 🔴 | Too little time to prepare and revise. |
-
-**6 ECTS — extended evidence:** *(reference your extension work — the second vendor deconstruction, the extended cost model, the sensitivity analysis)*
-
-**Your click:** One sentence — what did you believe in Week 1 that you no longer believe, and what replaced it? That change is the click: it's the proof the cycle moved you. No click = swinging, not thinking.
-In week 1 I thought this course would be way to hard for me: GitHub? MarkDown? Posting every week? All these technical details and thinking? 
-Now I found a way to ask AI to assist me in every step I take in this course:
-I build an interactive quiz and flashcards to learn the technical jargon and deatils, but also the strategical thinking and frameworks.
-I build a skill to assist me in the prep phase: do I really need AI or should I go for a simpler solution? 
-My mindset has changed a lot. 
-
-**Instructor check:** ☐ Validated ☐ Adjusted — Notes:
-
----
-
-## Checkpoint 2 — End of Week 8
-
-| Skill | Week | Rating | Evidence (one sentence) |
-|-------|:----:|:------:|-------------------------|
-| Market mechanism thinking | 5 | 🟢 / 🟡 / 🔴 | |
-| Cost projection | 6 | 🟢 / 🟡 / 🔴 | |
-| Lock-in detection | 7 | 🟢 / 🟡 / 🔴 | |
-| Design defense | 8 | 🟢 / 🟡 / 🔴 | |
-
-**Re-rate Checkpoint 1.** Do not copy your Week 4 answers down. Four weeks of compounding changes them — sometimes upward, sometimes not, because Week 8 shows you what you did not know you did not know in Week 4.
-
-| Skill | Week 4 rating | Week 8 rating | What changed |
-|-------|:-------------:|:-------------:|--------------|
-| Cost literacy | | | |
-| Capability skepticism | | | |
-| Vendor claim detection | | | |
-| Value quantification | | | |
-
-**6 ECTS — extended evidence:**
-
-**Your click:** What did you believe at Checkpoint 1 that you've since replaced? Four weeks of compounding should have produced at least one.
-
-**Instructor check:** ☐ Validated ☐ Adjusted — Notes:
-
+**Reflection** [ ] rewrite in your own words
+> In Week 1 I asked "what does a call cost?"; now I ask "what does a mistake cost, and who pays it?". Every case this term was decided by error rate, data and people, never by the token price. The biggest change is that I now design the smallest version that can prove itself, instead of the version I'd like to have.
 ---
 
 ## Checkpoint 3 — End of Week 12
