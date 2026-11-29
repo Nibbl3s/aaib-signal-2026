@@ -33,7 +33,7 @@
 | Market mechanism thinking (W5) | 🟡 | My GEO audit put Artevelde IBM at 9/18 with evidence, but two scores are provisional until I run the live query. |
 | Cost projection (W6) | 🟢 | For my hub, tokens cost €5.52 a month and errors €672: 122×. Every point of error rate costs ≈ €34 a month, six times the whole token bill. |
 | Lock-in detection (W7) | 🟢 | Coach Hub 8/15 with a costed exit (115 h, ≈ €7,100); in my Week 8 design the hub prompt is stored as a text file in SharePoint, so moving it to Copilot Chat would be an hour's work. |
-| Design defense (W8) | 🟡 | Every board answer has a figure, but our first Northwind draft claimed "worst case breaks even", which was false; the skills check caught it, not me. |
+| Design defense (W8) | 🟡 |-- 
 
 **Checkpoint 1, re-rated**
 
