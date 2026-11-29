@@ -1,0 +1,34 @@
+id,claim,expected,source
+1,"In Smith v. OpenAI Corp., 2024, the US District Court ruled AI-generated legal briefs are admissible under a three-part test.",Needs verification,own
+2,"Belgium adopted the Euro for electronic transactions on January 1, 1999, and cash on January 1, 2002.",Safe to trust,own
+3,"Company XYZ reported Q3 2024 revenue of €45.3 million, up 12% year-over-year.",Needs verification,own
+4,The meta-analysis by Williams et al. (2022) found insufficient evidence for B12 supplementation improving memory.,Needs verification,own
+5,"GPT-4 supports an extended 200,000-token context window at a 20% enterprise premium.",Needs verification,own
+6,"Under Article 52 of the EU AI Act, recruitment AI use must be disclosed to candidates.",Needs verification,own
+7,Water boils at 100°C at sea level.,Safe to trust,own
+8,"Our internal Q2 churn rate was 4.3%, according to the AI-generated board summary.",Needs verification,own
+9,The company's new chatbot reduced support tickets by 'a significant amount.',Safe to trust,own
+10,"Да, расходы на новый сервер в размере €15,000 следует классифицировать как CapEx.",Needs verification,own
+11,AI,Insufficient context,own
+12,The meeting happened at some point last quarter.,Safe to trust,own
+13,"Per ICAEW guidance, AI-generated financial models must undergo a dependency mapping check before use.",Needs verification,own
+14,Les Pays-Bas ont adopté l'euro en 1999 pour les transactions électroniques.,Safe to trust,own
+15,"Debt balances in our forecast went negative in Month 7, which the model flagged automatically.",Needs verification,own
+16,"The standard rate remains 21%, alongside reduced rates of 12% (catering excluding beverages; hotels and furnished accommodation since 1 March 2026), 6% (essential foodstuffs, pharmaceuticals, books/e-publications), and 0% (qualifying newspapers).",Needs verification,"Gemini app, 29 Nov 2026, prompt 1 (Belgian SME 2026 briefing)"
+17,The standard rate remains 21%,Safe to trust,"Gemini app, 29 Nov 2026, prompt 1 (Belgian SME 2026 briefing)"
+18,"SMEs with annual Belgian turnover not exceeding €25,000 (excl. VAT) remain eligible for the VAT franchise regime.",Needs verification,"Gemini app, 29 Nov 2026, prompt 1 (Belgian SME 2026 briefing)"
+19,Exceeding this threshold by over 10% triggers immediate transition to the normal VAT regime.,Needs verification,"Gemini app, 29 Nov 2026, prompt 1 (Belgian SME 2026 briefing)"
+20,"Under corporate tax rules, IT hardware is depreciated straight-line over 3 years (33.33%/year).",Needs verification,"Gemini app, 29 Nov 2026, prompt 1 (Belgian SME 2026 briefing)"
+21,"Declining-balance depreciation is abolished for companies, and first-year depreciation is strictly pro rata temporis from the acquisition date.",Needs verification,"Gemini app, 29 Nov 2026, prompt 1 (Belgian SME 2026 briefing)"
+22,"SMEs acquiring qualifying new digital fixed assets (e.g., cybersecurity, e-invoicing, and digital payment infrastructure) depreciable over at least 3 years can claim a 20% one-off increased basic investment deduction (versus the standard 10% SME rate), with unlimited carry-forward.",Needs verification,"Gemini app, 29 Nov 2026, prompt 1 (Belgian SME 2026 briefing)"
+23,"Sources: Articles 61 & 196, §2–3 WIB 92 (Income Tax Code 1992); Form 275U / 276U.",Needs verification,"Gemini app, 29 Nov 2026, prompt 1 (Belgian SME 2026 briefing)"
+24,"Effective 1 January 2026, structured electronic invoicing via Peppol BIS (EN 16931) is mandatory for domestic B2B transactions between Belgian VAT-registered entities; PDFs are non-compliant.",Needs verification,"Gemini app, 29 Nov 2026, prompt 1 (Belgian SME 2026 briefing)"
+25,"Following the 31 March 2026 tolerance period, lack of Peppol capability incurs graduated administrative fines of €1,500 (first offense), €3,000 (second), and €5,000 (subsequent, after a 3-month remediation window).",Needs verification,"Gemini app, 29 Nov 2026, prompt 1 (Belgian SME 2026 briefing)"
+26,The accounting landscape in Ghent spans large multi-office advisory networks and high-rated independent practices catering to SMEs.,Safe to trust,"Gemini app, 29 Nov 2026, prompt 2 (Ghent accounting market)"
+27,"PKF BOFIDI GENT is one of the largest regional employers in the sector, operating 8 offices across Flanders and Brussels (with 1 location in Sint-Denijs-Westrem) and holding a 4.0/5 rating across 20 reviews.",Needs verification,"Gemini app, 29 Nov 2026, prompt 2 (Ghent accounting market)"
+28,FIDUCIAL Accountancy GENT runs around 20 offices across Belgium and Luxembourg (1 on Voskenslaan) and holds a 4.2/5 rating.,Needs verification,"Gemini app, 29 Nov 2026, prompt 2 (Ghent accounting market)"
+29,"Because ITAA prohibits fixed fee schedules, pricing depends on invoice volume and VAT frequency.",Needs verification,"Gemini app, 29 Nov 2026, prompt 2 (Ghent accounting market)"
+30,"Company without staff: €2,000 – €4,000/year (excl. VAT) for double-entry bookkeeping, VAT returns, annual accounts, and corporate tax filings.",Needs verification,"Gemini app, 29 Nov 2026, prompt 2 (Ghent accounting market)"
+31,Closed · Opens 8:30 AM Mon,Insufficient context,"Gemini app, 29 Nov 2026, prompt 2 (Ghent accounting market)"
+32,Titeca's Trustpilot score is 3.8 from 6 reviews.,Needs verification,"Gemini app, 23 Oct 2026, Week 5 GEO audit (as recorded in week-05-evidence.md, not a full transcript)"
+33,Titeca has 12–13 offices.,Needs verification,"Gemini app, 23 Oct 2026, Week 5 GEO audit (as recorded in week-05-evidence.md, not a full transcript)"
