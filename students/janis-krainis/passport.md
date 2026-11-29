@@ -24,11 +24,34 @@ Retrospective evidence correction (29 November 2026):
 AI use: ChatGPT assisted with restructuring the checkpoint evidence and checking the numerical corrections. The original project and recorded results are retained.
 
 Checkpoint 2 — end of Week 8
-| 5 | Market mechanism thinking | — | |
-| 6 | Cost projection | — | |
-| 7 | Lock-in detection | — | |
-| 8 | Integration & architecture design | — | |
-| 9 | Attack surface thinking | — | |
+
+- What can my tool do now? It can extract four important shipment details from freight emails using both local and cloud AI models.
+- What can't it do yet? It cannot reliably process every email without human supervision or guarantee that the AI service will always be available.
+- What number proves it? After revising the prompt, my Gemini success rate increased from 45% to 90%, and Qwen increased from 25% to 70% on the same ten synthetic emails, each tested twice. See [my Build log](build/log.md). These are not production accuracy figures.
+
+| # | Skill | Rating | Evidence |
+|:---:|---|:---:|---|
+| 1 | Cost literacy | 🟢 | I used actual token usage to calculate the cost of my Build with AI assistance. |
+| 2 | Capability skepticism | 🟢 | I tested two AI models and identified situations where they still fail. |
+| 3 | Vendor claim detection | 🟢 | I learned to question AI accuracy claims and look for measurable evidence, including in my Week 3 FreightMynd analysis. |
+| 4 | Value quantification | 🟡 | I calculated potential savings and costs with AI assistance, but I still need real operational data. |
+| 5 | Market mechanism thinking | 🟡 | I explored how AI can influence competition in freight forwarding in Week 5. |
+| 6 | Cost projection | 🟢 | I worked through the cost of my proposed integration at three different volumes with AI assistance. |
+| 7 | Lock-in detection | 🟢 | I ran both a local and cloud model to understand the trade-offs. |
+| 8 | Integration & architecture design | 🟡 | I developed a five-layer design around my Build with AI assistance, but have not deployed it. |
+| 9 | Attack surface thinking | — | Not yet assessed; reserved for the next relevant course activity. |
+
+My reflection
+
+At the beginning of this course, I mainly looked at what AI could automate. Now I pay more attention to whether it actually makes sense for the business.
+
+Testing local and cloud models myself helped me understand that cheaper AI is not always cheaper for the company. Mistakes, human review and service availability can have a much bigger impact than token costs.
+
+I think my biggest improvement is that I now look at AI as one part of a business system rather than a solution to everything.
+
+My capstone direction: 🟡 Continue with freight email automation, but validate further. My results show potential, but I need more testing with new emails before recommending real implementation.
+
+AI use: I ran the benchmarks myself and collected the results. I used ChatGPT to help revise the prompt, analyse the results, develop the architecture and structure and formulate this self-assessment. I approved the ratings before committing.
 
 Checkpoint 3 — end of Week 12
 | 10 | Regulatory reasoning | — | |
