@@ -1067,6 +1067,15 @@
  },
  {
   "week": 5,
+  "title": "Can an AI Find Our Internships Abroad? A GEO Audit of Artevelde IBM",
+  "author": "Brecht Masschaele",
+  "beat": "AI in International Management",
+  "skill": "Market mechanism thinking",
+  "date": "2026-11-29",
+  "url": "posts/brecht-masschaele-week-05.html"
+ },
+ {
+  "week": 5,
   "title": "Can an AI Find Your AI Study Assistant? A GEO Audit of StudySmarter",
   "author": "Dalia El-Ghalid",
   "beat": "AI as a Personal Study Coach",
@@ -1281,6 +1290,15 @@
   "skill": "Cost projection",
   "date": "2026-10-28",
   "url": "posts/andreea-simion-week-06.html"
+ },
+ {
+  "week": 6,
+  "title": "\u20ac0.25 a Coach: What the Coach Hub Really Costs at Scale",
+  "author": "Brecht Masschaele",
+  "beat": "AI in International Management",
+  "skill": "Cost projection",
+  "date": "2026-11-29",
+  "url": "posts/brecht-masschaele-week-06.html"
  },
  {
   "week": 6,
@@ -1507,6 +1525,15 @@
   "skill": "Lock-in detection",
   "date": "2026-11-07",
   "url": "posts/andreea-simion-week-07.html"
+ },
+ {
+  "week": 7,
+  "title": "Rent the Seat, Own the Files: A Lock-in Audit of the Coach Hub",
+  "author": "Brecht Masschaele",
+  "beat": "AI in International Management",
+  "skill": "Lock-in detection",
+  "date": "2026-11-23",
+  "url": "posts/brecht-masschaele-week-07.html"
  },
  {
   "week": 7,
@@ -1742,6 +1769,15 @@
   "skill": "Design defense",
   "date": "2026-11-27",
   "url": "posts/bentil-benoah-week-08.html"
+ },
+ {
+  "week": 8,
+  "title": "Start Smaller Than You Want: Designing the Weekly Coach Brief",
+  "author": "Brecht Masschaele",
+  "beat": "AI in International Management",
+  "skill": "Design defense",
+  "date": "2026-11-29",
+  "url": "posts/brecht-masschaele-week-08.html"
  },
  {
   "week": 8,
