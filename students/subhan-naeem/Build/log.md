@@ -1,231 +1,245 @@
-Build Log — AI Market-Entry Risk Detector
-The job
+# Build Log — AI Market-Entry Risk Detector
 
-What it does, in one sentence:
+## The job
+
+**What it does, in one sentence:**
 
 The AI Market-Entry Risk Detector classifies information about a potential international market into one of five market-entry risk categories.
 
-Input: A short piece of information about a potential international market.
+**Input:** A short piece of information about a potential international market.
 
-Output: One risk category — Political Risk, Economic Risk, Legal/Regulatory Risk, Operational Risk, or No Major Risk — plus a one-sentence explanation.
+**Output:** One risk category — Political Risk, Economic Risk, Legal/Regulatory Risk, Operational Risk, or No Major Risk — plus a one-sentence explanation.
 
-Who would use it, and instead of what?
+**Who would use it, and instead of what?**
 
 Business consultants could use it as a first-pass classification tool when reviewing market-entry research, instead of manually sorting every piece of information into a risk category.
 
-Is the answer checkable? Could two people independently agree whether a given output is right?
+**Is the answer checkable? Could two people independently agree whether a given output is right?**
 
 Yes. The prompt defines five categories, and expected categories were established for the test cases before testing. The AI's classifications can be compared against these expected answers. However, some inputs contain multiple risks, so selecting a single category can involve judgement.
 
-The test set
+---
 
-Where the inputs came from:
+## The test set
 
-Set A (Week 2): 18 realistic international market-entry scenarios (15 standard and 3 challenge cases), written by me with the help of AI.
-Set B (Week 4): 15 real snippets (R01–R15) copied from published sources: Credendo country-risk and sector notes, a CNN article, a Government of the Netherlands page, and a press release on Scoop. The source, date and link for each snippet are in test-set.md.
+**Where the inputs came from:**
 
-Real, or written by me?
+- **Set A (Week 2):** 18 realistic international market-entry scenarios (15 standard and 3 challenge cases), written by me with the help of AI.
+- **Set B (Week 4):** 15 real snippets (R01–R15) copied from published sources: Credendo country-risk and sector notes, a CNN article, a Government of the Netherlands page, and a press release on Scoop. The source, date and link for each snippet are in `test-set.md`.
+
+**Real, or written by me?**
 
 Set A was written specifically for the experiment, with AI assistance, so it consists of simulated scenarios. Set B is real text from published sources, copied as written.
 
-Anonymised?
+**Anonymised?**
 
 Set A contains no personal information or identifiable individuals. Set B is published news and report text about countries and companies. It names some public figures and organisations because the original text does, and it contains no information about private individuals.
 
-Awkward cases deliberately included — tick what you covered:
+**Awkward cases deliberately included — tick what you covered:**
 
-[ ] Ambiguous — a human would have to ask a follow-up
-[ ] Another language
-[x] Very short input — R10 and R15 are a single sentence each
-[ ] Very long input
-[ ] One where the correct answer is "I don't know"
-[x] One near the boundary between two categories — the Set A challenge cases and Set B snippets R02, R05, R12 and R14 contain overlapping risks
-[ ] One with a typo, or written badly
+- [ ] Ambiguous — a human would have to ask a follow-up
+- [ ] Another language
+- [x] Very short input — R10 and R15 are a single sentence each
+- [ ] Very long input
+- [ ] One where the correct answer is "I don't know"
+- [x] One near the boundary between two categories — the Set A challenge cases and Set B snippets R02, R05, R12 and R14 contain overlapping risks
+- [ ] One with a typo, or written badly
 
 The challenge cases in Set A test overlapping risk categories, incomplete regulatory information, and competing operational and regulatory signals. Set B tests real text, where several risks often appear in the same passage. Not covered: ambiguous inputs, other languages, very long inputs, "I don't know" cases and typos.
 
-Set A contains 15 standard cases and 3 additional challenge cases. Set B contains 15 real snippets, each with an expected main risk and an expected second risk (or None). Expected categories were established before testing, and the Set B expected answers were committed before any run. The inputs and expected categories are documented in test-set.md.
+Set A contains 15 standard cases and 3 additional challenge cases. Set B contains 15 real snippets, each with an expected main risk and an expected second risk (or None). Expected categories were established before testing, and the Set B expected answers were committed before any run. The inputs and expected categories are documented in `test-set.md`.
 
-Runs
-Run 1 — prompt v1 — Week 2
+---
 
-Brief: Test whether the original market-entry risk classifier consistently assigns predefined risk categories to clear market-entry information and whether it handles challenge cases involving overlapping risks.
+## Runs
 
-Model used: ChatGPT (exact model version not recorded)
+### Run 1 — prompt v1 — Week 2
 
-Inputs tested: 15 standard cases and 3 additional challenge cases, with each case run twice.
+**Brief:** Test whether the original market-entry risk classifier consistently assigns predefined risk categories to clear market-entry information and whether it handles challenge cases involving overlapping risks.
 
-#	Input (short label)	Expected	Got (run A)	Got (run B)	Verdict	Failure code
-1	Foreign telecom restrictions	Legal/Regulatory Risk	Legal/Regulatory Risk	Legal/Regulatory Risk	✓	None
-2	Currency loses 25%	Economic Risk	Economic Risk	Economic Risk	✓	None
-3	Political protests	Political Risk	Political Risk	Political Risk	✓	None
-4	Port delays	Operational Risk	Operational Risk	Operational Risk	✓	None
-5	Growing consumer market	No Major Risk	No Major Risk	No Major Risk	✓	None
-6	15% inflation	Economic Risk	Economic Risk	Economic Risk	✓	None
-7	Foreign-company licence	Legal/Regulatory Risk	Legal/Regulatory Risk	Legal/Regulatory Risk	✓	None
-8	Skilled-worker shortage	Operational Risk	Operational Risk	Operational Risk	✓	None
-9	Possible sanctions	Political Risk	Political Risk	Political Risk	✓	None
-10	Unreliable infrastructure	Operational Risk	Operational Risk	Operational Risk	✓	None
-11	Possible corporate-tax increase	Legal/Regulatory Risk	Legal/Regulatory Risk	Legal/Regulatory Risk	✓	None
-12	Recession and lower spending	Economic Risk	Economic Risk	Economic Risk	✓	None
-13	Government change	Political Risk	Political Risk	Political Risk	✓	None
-14	Large growing customer base	No Major Risk	No Major Risk	No Major Risk	✓	None
-15	Data-transfer restrictions	Legal/Regulatory Risk	Legal/Regulatory Risk	Legal/Regulatory Risk	✓	None
-C1	Tax increase + currency decline	Legal/Regulatory Risk	Legal/Regulatory Risk	Legal/Regulatory Risk	✓	None
-C2	Unspecified new regulations	Legal/Regulatory Risk	Legal/Regulatory Risk	Legal/Regulatory Risk	✓	None
-C3	Component shortage + possible import restrictions	Operational Risk	Operational Risk	Operational Risk	✓	None
+**Model used:** ChatGPT (exact model version not recorded)
 
-Result: 18 correct out of 18 cases → 100% on the recorded case-level results.
+**Inputs tested:** 15 standard cases and 3 additional challenge cases, with each case run twice.
 
-Failures by type:
+| #  | Input (short label)                               | Expected              | Got (run A)           | Got (run B)           | Verdict | Failure code |
+| -- | ------------------------------------------------- | --------------------- | --------------------- | --------------------- | ------- | ------------ |
+| 1  | Foreign telecom restrictions                      | Legal/Regulatory Risk | Legal/Regulatory Risk | Legal/Regulatory Risk | ✓       | None         |
+| 2  | Currency loses 25%                                | Economic Risk         | Economic Risk         | Economic Risk         | ✓       | None         |
+| 3  | Political protests                                | Political Risk        | Political Risk        | Political Risk        | ✓       | None         |
+| 4  | Port delays                                       | Operational Risk      | Operational Risk      | Operational Risk      | ✓       | None         |
+| 5  | Growing consumer market                           | No Major Risk         | No Major Risk         | No Major Risk         | ✓       | None         |
+| 6  | 15% inflation                                     | Economic Risk         | Economic Risk         | Economic Risk         | ✓       | None         |
+| 7  | Foreign-company licence                           | Legal/Regulatory Risk | Legal/Regulatory Risk | Legal/Regulatory Risk | ✓       | None         |
+| 8  | Skilled-worker shortage                           | Operational Risk      | Operational Risk      | Operational Risk      | ✓       | None         |
+| 9  | Possible sanctions                                | Political Risk        | Political Risk        | Political Risk        | ✓       | None         |
+| 10 | Unreliable infrastructure                         | Operational Risk      | Operational Risk      | Operational Risk      | ✓       | None         |
+| 11 | Possible corporate-tax increase                   | Legal/Regulatory Risk | Legal/Regulatory Risk | Legal/Regulatory Risk | ✓       | None         |
+| 12 | Recession and lower spending                      | Economic Risk         | Economic Risk         | Economic Risk         | ✓       | None         |
+| 13 | Government change                                 | Political Risk        | Political Risk        | Political Risk        | ✓       | None         |
+| 14 | Large growing customer base                       | No Major Risk         | No Major Risk         | No Major Risk         | ✓       | None         |
+| 15 | Data-transfer restrictions                        | Legal/Regulatory Risk | Legal/Regulatory Risk | Legal/Regulatory Risk | ✓       | None         |
+| C1 | Tax increase + currency decline                   | Legal/Regulatory Risk | Legal/Regulatory Risk | Legal/Regulatory Risk | ✓       | None         |
+| C2 | Unspecified new regulations                       | Legal/Regulatory Risk | Legal/Regulatory Risk | Legal/Regulatory Risk | ✓       | None         |
+| C3 | Component shortage + possible import restrictions | Operational Risk      | Operational Risk      | Operational Risk      | ✓       | None         |
 
-Code	Count	Notes
-F1 Wrong	0	No wrong classifications recorded
-F2 Fabricated	0	No invented facts recorded
-F3 Missed	0	No missed required category recorded
-F4 Format	0	Output followed the requested format
-F5 Refused	0	No refusals recorded
-F6 Inconsistent	0	Repeated runs returned the same category
+**Result:** 18 correct out of 18 cases → 100% on the recorded case-level results.
 
-What surprised me:
+**Failures by type:**
+
+| Code            | Count | Notes                                    |
+| --------------- | ----: | ---------------------------------------- |
+| F1 Wrong        |     0 | No wrong classifications recorded        |
+| F2 Fabricated   |     0 | No invented facts recorded               |
+| F3 Missed       |     0 | No missed required category recorded     |
+| F4 Format       |     0 | Output followed the requested format     |
+| F5 Refused      |     0 | No refusals recorded                     |
+| F6 Inconsistent |     0 | Repeated runs returned the same category |
+
+**What surprised me:**
 
 The tool was more consistent than I expected. It classified the tested cases correctly on both runs, including the challenge cases involving uncertainty or overlapping risks. However, consistent classification did not mean that every aspect of the risk was represented in the single-category output.
 
-The failure that would have mattered most in real use, and why:
+**The failure that would have mattered most in real use, and why:**
 
 A wrong or incomplete classification could cause a consultant to overlook an important market-entry risk and make an insufficiently informed recommendation to a client. The tool should therefore be used as a first-pass sorter, not as a replacement for research and professional judgement.
 
-Challenge-case observation:
+**Challenge-case observation:**
 
 C1 included both a 20% tax increase, representing Legal/Regulatory Risk, and a sharp currency decline, representing Economic Risk. The expected primary category was Legal/Regulatory Risk. This illustrates the limitation of requiring the tool to select only one category when an input contains multiple risks.
 
 The results demonstrate consistency on this test set, not guaranteed accuracy on real-world market information.
 
-Run 2 — prompt v1 — Week 4 — real inputs (Set B)
+### Run 2 — prompt v1 — Week 4 — real inputs (Set B)
 
-Brief: Test whether the unchanged Prompt v1 classifies real market-risk text from published sources, and whether it keeps a second risk when one is present.
+**Brief:** Test whether the unchanged Prompt v1 classifies real market-risk text from published sources, and whether it keeps a second risk when one is present.
 
-Model used: ChatGPT, GPT-6 (free tier), 29 November 2026
+**Model used:** ChatGPT, GPT-6 (free tier), 29 November 2026
 
-Inputs tested: 15 real snippets (R01 to R15, see Set B in test-set.md), each run twice (Run A and Run B). Expected main and second risks were committed before running. Prompt v1 was unchanged. Snippets were sent one at a time, so earlier snippets may slightly influence later ones. The raw ChatGPT answers are saved in run-2-raw.md.
+**Inputs tested:** 15 real snippets (R01 to R15, see Set B in `test-set.md`), each run twice (Run A and Run B). Expected main and second risks were committed before running. Prompt v1 was unchanged. Snippets were sent one at a time, so earlier snippets may slightly influence later ones. The raw ChatGPT answers are saved in `run-2-raw.md`.
 
-ID	Expected (main / second)	Run A	Run B	Verdict	Failure code
-R01	Economic / Political	Economic	Economic	✓ main	F3: Political (social discontent) missing
-R02	Legal/Regulatory / Economic	Legal/Regulatory	Legal/Regulatory	✓ main	F3: Economic repercussions missing
-R03	Economic / None	Economic	Economic	✓	None
-R04	Economic / Political	Political	Political	✗	F1 Wrong
-R05	Legal/Regulatory / Political	Legal/Regulatory	Legal/Regulatory	✓ main	F3: Political side missing
-R06	No Major Risk / None	No Major Risk	No Major Risk	✓	None
-R07	Operational / Economic	Operational	Operational	✓	None (cost mentioned in passing)
-R08	Operational / None	Operational	Operational	✓	None
-R09	Operational / Legal/Regulatory	Operational	Operational	✓	None (contracts and force majeure mentioned in passing)
-R10	Political / None	Political	Political	✓	None
-R11	Political / None	Political	Political	✓	None
-R12	Political / Economic	Political	Political	✓ main	F3: cost of living missing
-R13	Legal/Regulatory / None	Legal/Regulatory	Legal/Regulatory	✓	None (Run B added "legally binding" and "stricter", borderline F2, not counted)
-R14	Political / Economic	Political	Political	✓ main	F3 in Run B: inflation not mentioned
-R15	Legal/Regulatory / None	Legal/Regulatory	Legal/Regulatory	✓	None
+| ID | Expected (main / second) | Run A | Run B | Verdict | Failure code |
+|---|---|---|---|---|---|
+| R01 | Economic / Political | Economic | Economic | ✓ main | F3: Political (social discontent) missing |
+| R02 | Legal/Regulatory / Economic | Legal/Regulatory | Legal/Regulatory | ✓ main | F3: Economic repercussions missing |
+| R03 | Economic / None | Economic | Economic | ✓ | None |
+| R04 | Economic / Political | Political | Political | ✗ | F1 Wrong |
+| R05 | Legal/Regulatory / Political | Legal/Regulatory | Legal/Regulatory | ✓ main | F3: Political side missing |
+| R06 | No Major Risk / None | No Major Risk | No Major Risk | ✓ | None |
+| R07 | Operational / Economic | Operational | Operational | ✓ | None (cost mentioned in passing) |
+| R08 | Operational / None | Operational | Operational | ✓ | None |
+| R09 | Operational / Legal/Regulatory | Operational | Operational | ✓ | None (contracts and force majeure mentioned in passing) |
+| R10 | Political / None | Political | Political | ✓ | None |
+| R11 | Political / None | Political | Political | ✓ | None |
+| R12 | Political / Economic | Political | Political | ✓ main | F3: cost of living missing |
+| R13 | Legal/Regulatory / None | Legal/Regulatory | Legal/Regulatory | ✓ | None (Run B added "legally binding" and "stricter", borderline F2, not counted) |
+| R14 | Political / Economic | Political | Political | ✓ main | F3 in Run B: inflation not mentioned |
+| R15 | Legal/Regulatory / None | Legal/Regulatory | Legal/Regulatory | ✓ | None |
 
-Result: main category matched the expected answer on 14 of 15 snippets in both runs (28 of 30 runs, 93%). Both runs gave the same category for every snippet.
+**Result:** main category matched the expected answer on 14 of 15 snippets in both runs (28 of 30 runs, 93%). Both runs gave the same category for every snippet.
 
-Failures by type (counted per run, out of 30 runs):
+**Failures by type** (counted per run, out of 30 runs):
 
-Code	Count	Notes
-F1 Wrong	2	R04 in both runs. Model chose Political, expected Economic. The expected answer was debatable (boundary case) but was committed before running and was not changed.
-F2 Fabricated	0	R13 Run B added "legally binding" and "stricter", borderline, not counted
-F3 Missed	9	Second risk missing: R01, R02, R05, R12 (both runs), R14 (Run B)
-F4 Format	0	All answers followed Category / Reason (Run 2 added bold)
-F5 Refused	0	
-F6 Inconsistent	0	Both runs gave the same category every time
+| Code | Count | Notes |
+|---|---:|---|
+| F1 Wrong | 2 | R04 in both runs. Model chose Political, expected Economic. The expected answer was debatable (boundary case) but was committed before running and was not changed. |
+| F2 Fabricated | 0 | R13 Run B added "legally binding" and "stricter", borderline, not counted |
+| F3 Missed | 9 | Second risk missing: R01, R02, R05, R12 (both runs), R14 (Run B) |
+| F4 Format | 0 | All answers followed Category / Reason (Run 2 added bold) |
+| F5 Refused | 0 | |
+| F6 Inconsistent | 0 | Both runs gave the same category every time |
 
-What surprised me:
+**What surprised me:**
 
 I expected that on real articles the tool would sometimes choose a different category from my expected main risk, because real text mixes several risks. But it matched my expected main risk on 14 of 15 snippets in both runs, and both runs were identical. The only difference was R04, where it chose Political and I had expected Economic.
 
-The failure that would have mattered most in real use, and why:
+**The failure that would have mattered most in real use, and why:**
 
 A second risk silently dropped while the answer looks correct. In 4 of the 8 snippets where I expected a second risk (R01, R02, R05, R12), the tool dropped it in both runs, and in R14 it dropped it in one run. The category still matched my expected main risk, so a consultant would see a correct-looking answer and have no reason to check it. The cause is my own prompt, which tells the tool to choose exactly one category. A wrong main category like R04 is easier to catch, because the explanation reads oddly. A missing second risk gives no sign that anything is missing, so a client recommendation could leave out a risk without anyone noticing.
 
-Changes
-Change 1 — Week 2
+---
 
-What I changed:
+## Changes
+
+### Change 1 — Week 2
+
+**What I changed:**
 
 Nothing during the main testing phase. I tested the original Prompt v1 before making changes.
 
-Why I thought it would help:
+**Why I thought it would help:**
 
 Testing the original prompt first allowed me to establish baseline performance and identify limitations before modifying the instructions.
 
-What I predicted would happen:
+**What I predicted would happen:**
 
 I expected the tool to perform well on clear cases but potentially struggle with ambiguous inputs involving more than one risk category.
 
-What actually happened:
+**What actually happened:**
 
 The recorded results showed 18 correct classifications out of 18 cases, with each case run twice. The main limitation observed was the single-category output, which cannot fully represent multiple simultaneous risks.
 
-Was I right?
+**Was I right?**
 
 Partly. The tool handled the tested cases consistently, but the challenge cases demonstrated that the output design can simplify situations involving multiple risks. No prompt change was made during this testing phase.
 
-Change 2 — Prompt v2 (to be completed)
+### Change 2 — Prompt v2 (to be completed)
 
-What I changed:
+**What I changed:**
 
 [To fill in when Prompt v2 is written]
 
-Why I thought it would help:
+**Why I thought it would help:**
 
 [To fill in]
 
-What I predicted would happen (written before running Prompt v2):
+**What I predicted would happen (written before running Prompt v2):**
 
 [To fill in before running]
 
-What actually happened:
+**What actually happened:**
 
 [To fill in after re-running the same 15 snippets twice]
 
-Was I right?
+**Was I right?**
 
 [To fill in]
 
-Deployment probe — from Week 2
+---
 
-After the intro session:
+## Deployment probe — from Week 2
 
-	
-Machine(s) I expect to use, and why	CNC wood cutter, because the sign is a flat wooden piece that can be cut from a 2D drawing, so it can be made in one fablab visit.
-The artifact I'm aiming for	A small wooden desk sign reading "AI suggests. You decide.", placed on a consultant's desk next to the screen where the Risk Detector is used.
-Which weekly session or OPEN block I'll visit for file-prep, and when	My drawing file (SVG) is ready. I will visit on Monday 30 November, during the fablab's open hours.
+**After the intro session:**
 
-When the artifact exists — the deployment observation:
+|                                                                       |                                                                                                             |
+| --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Machine(s) I expect to use, and why                                   | CNC wood cutter, because the sign is a flat wooden piece that can be cut from a 2D drawing, so it can be made in one fablab visit. |
+| The artifact I'm aiming for                                           | A small wooden desk sign reading "AI suggests. You decide.", placed on a consultant's desk next to the screen where the Risk Detector is used. |
+| Which weekly session or OPEN block I'll visit for file-prep, and when | My drawing file (SVG) is ready. I will visit on Monday 30 November, during the fablab's open hours. |
 
-What I deployed: Not yet decided or completed.
+**When the artifact exists — the deployment observation:**
 
-What the physical context showed that the chat window could not: To be completed after the artifact is produced and tested in its intended physical context.
+**What I deployed:** Not yet decided or completed.
 
-What it cost (time, materials, revisions): To be recorded after the deployment probe.
+**What the physical context showed that the chat window could not:** To be completed after the artifact is produced and tested in its intended physical context.
 
-Feeds which failure class or memo section: To be completed after observing the deployment.
+**What it cost (time, materials, revisions):** To be recorded after the deployment probe.
 
-Checkpoint summaries
+**Feeds which failure class or memo section:** To be completed after observing the deployment.
+
+---
+
+## Checkpoint summaries
 
 Complete these at the relevant checkpoints.
 
-Checkpoint 1 — Week 4 (updated 29 November 2026 after teacher feedback)
+### Checkpoint 1 — Week 4 (updated 29 November 2026 after teacher feedback)
 
-What it does: First-pass classification of market-entry information into one of five risk categories.
+**What it does:** First-pass classification of market-entry information into one of five risk categories.
 
-Measured: Set A (18 cases written by me, each run twice): 100% on the main category. Set B (15 real snippets from published sources, each run twice): the main category matched my expected answer on 14 of 15 snippets in both runs (93%), and both runs were identical.
+**Measured:** Set A (18 cases written by me, each run twice): 100% on the main category. Set B (15 real snippets from published sources, each run twice): the main category matched my expected answer on 14 of 15 snippets in both runs (93%), and both runs were identical.
 
-Dominant failure type: F3 Missed. Where I expected a second risk, the tool dropped it in 9 runs (R01, R02, R05 and R12 in both runs, R14 in Run B), because Prompt v1 tells it to choose exactly one category. There was also one F1 Wrong (R04, both runs).
+**Dominant failure type:** F3 Missed. Where I expected a second risk, the tool dropped it in 9 runs (R01, R02, R05 and R12 in both runs, R14 in Run B), because Prompt v1 tells it to choose exactly one category. There was also one F1 Wrong (R04, both runs).
 
-The failure that would matter most: A second risk silently dropped while the answer still looks correct, so a consultant has no reason to check it and a client recommendation could leave out a risk.
+**The failure that would matter most:** A second risk silently dropped while the answer still looks correct, so a consultant has no reason to check it and a client recommendation could leave out a risk.
 
-What I'd change first: Write Prompt v2 so the tool gives a main risk and a second risk (or "none"), then run it on the same 15 real snippets twice and compare its answers against my committed expected answers.must select one primary category.
-
-**The failure that would matter most:** An incorrect or incomplete classification that causes a consultant to overlook a significant risk.
-
-**What I'd change first:** Consider how the tool could flag inputs containing multiple risks instead of representing them with only one category and test a revised prompt that identifies all relevant risk categories, then compare its classifications against predefined expected answers.
+**What I'd change first:** Write Prompt v2 so the tool gives a main risk and a second risk (or "none"), then run it on the same 15 real snippets twice and compare its answers against my committed expected answers.
