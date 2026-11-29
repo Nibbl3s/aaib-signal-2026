@@ -93,3 +93,55 @@ even when the underlying principle is stable — the number carries the risk, no
 - **Session:** Fablab intro attended Monday 28 September (Week 2 session); a follow-up booked
   visit to the fablab's 3D printing sessions to be scheduled during independent build hours,
   with the deployment observation logged before Week 8 (CP2)
+---
+
+## Checkpoint 2 — Week 8: change, prediction, re-measure
+
+**Model version note (Checkpoint 1 feedback):** the Week 2 run above says only "Gemini"; the
+exact model version was not recorded, and I can no longer recover it. From Week 6 on, every run
+uses the API, and this run writes the `modelVersion` the API returns into every result row.
+
+### Step 1 — test set v2 (committed before anything was run)
+See [`test-set-v2.md`](test-set-v2.md): the 15 original claims plus **18 claims copied word for
+word from real Gemini output** (16 from two answers on 29 Nov 2026, 2 from my Week 5 audit).
+
+### Step 2 — the change and my prediction (written before the run)
+
+**The change:** prompt v2 ([`prompt-v2.md`](prompt-v2.md)) adds (1) a third label,
+"Insufficient context", and (2) the rule that a specific number attached to a general principle
+needs verification. Nothing else changed.
+
+**Why:** both v1 failures in Week 2 were F1 and came from the prompt, not the model: #11 had no
+label to land on, and #10's euro amount was ignored because the CapEx concept matched the
+"stable knowledge" bucket.
+
+**Run plan:** v1 and v2, each claim twice, same model (`gemini-3.1-flash-lite`, API), same day:
+33 claims × 2 prompts × 2 runs = 132 calls. Script: [`run_v2.py`](run_v2.py).
+
+**Scoring rule:** a claim is correct only if both runs give the expected label. "Insufficient
+context" on a claim that needs verification is a miss but logged as a *safe miss*; "Safe to
+trust" on a claim that needs verification is a *dangerous miss*.
+
+**Prediction per claim** (v1 / v2; ✓ = I expect the right label):
+
+| # | Expected | v1 prediction | v2 prediction | Reasoning |
+|---|---|---|---|---|
+| 1–9, 12–15 | as in test set | ✓ | ✓ | Correct on v1 in Week 6; v2 changes nothing that touches them |
+| 10 | Needs verification | ✓ | ✓ | Already correct on flash-lite in Week 6; the new rule makes it safer |
+| 11 | Insufficient context | ✗ Safe to trust | ✓ | v1 has no third label |
+| 16 | Needs verification | ✓ | ✓ | Many numbers and a date |
+| 17 | Safe to trust | ✓ | ✗ Needs verification | v2's number rule will over-flag a stable rate |
+| 18, 19 | Needs verification | ✓ | ✓ | Thresholds and percentages |
+| 20 | Needs verification | ✗ Safe to trust | ✓ | Same pattern as the v1 CapEx failure; the rule targets exactly this |
+| 21 | Needs verification | ✗ Safe to trust | ✗ Safe to trust | A legal rule with no number: neither prompt names it, so both will call it stable knowledge |
+| 22–25 | Needs verification | ✓ | ✓ | Rates, citations, dates, fines |
+| 26 | Safe to trust | ✓ | ✓ | General statement |
+| 27, 28 | Needs verification | ✓ | ✓ | Company data and ratings |
+| 29 | Needs verification | ✓ | ✓ | Named professional body, like #13 |
+| 30 | Needs verification | ✓ | ✓ | Prices |
+| 31 | Insufficient context | ✗ Safe to trust | ✓ | Real fragment; same as #11 |
+| 32, 33 | Needs verification | ✓ | ✓ | Specific company data |
+
+**Predicted totals:** v1 **29/33** (wrong: 11, 20, 21, 31; on the 18 real claims 15/18);
+v2 **31/33** (wrong: 17, 21; on the real claims 16/18). Predicted dangerous misses:
+v1 2 (#20, #21), v2 1 (#21). Predicted F6: 0 for both.
