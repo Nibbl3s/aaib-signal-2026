@@ -511,3 +511,406 @@ I will use the same ten original emails, two independent attempts per model, the
 The revision is tailored to errors observed on the existing test set; performance on unseen emails will require separate testing. I will not change the original expected answers. My existing deployment probe remains unperformed unless I record a real observation.
 
 AI use: I supplied and ran the Week 7 experiments and provided the raw evidence. ChatGPT proposed the V3 wording, prediction and test procedure after reviewing those results, under my instruction to choose the next steps. I will execute the new benchmark myself and retain its evidence.
+
+
+### Week 8 — V3 re-measurement, 29 November 2026
+
+I ran both revised Python benchmarks on my MacBook Air after recording the prediction. I kept the original ten synthetic inputs, two attempts each and the same model endpoints. My raw JSON files record 40 attempts, 38 returned outputs and two cloud request errors.
+
+| Input | Qwen runs 1 / 2 | Gemini runs 1 / 2 | Remaining issue |
+|---|---|---|---|
+| 1 | Pass / Pass | Pass / Pass | Facility retained |
+| 2 | Fail / Pass | Pass / Pass | Qwen run 1 omits Rotterdam (F3/F6) |
+| 3 | Pass / Pass | Timeout / Pass | Gemini read timeout |
+| 4 | Pass / Pass | Pass / Pass | Facility retained |
+| 5 | Pass / Pass | Pass / Pass | Missing weight handled |
+| 6 | Pass / Pass | Pass / HTTP 503 | Gemini service unavailable |
+| 7 | Pass / Pass | Pass / Pass | Metric tons converted |
+| 8 | Fail / Fail | Pass / Pass | Qwen run 1 misses origin (F3); run 2 returns 2 tons kg (F4); inconsistent error (F6) |
+| 9 | Fail / Fail | Pass / Pass | Qwen selects Valencia rather than current Madrid pickup |
+| 10 | Fail / Pass | Pass / Pass | Qwen run 1 omits partner site (F3/F6) |
+
+I accepted equivalent wording, translated city names, comma formatting and the explicit previous-Valencia context in Gemini run 2 of input 9. The original expected answers remain unchanged.
+
+| Metric | Qwen V2 | Qwen V3 | Gemini V2 | Gemini V3 |
+|---|---:|---:|---:|---:|
+| Strict successful attempts | 5/20 | 14/20 | 9/20 | 18/20 |
+| Overall success | 25% | 70% | 45% | 90% |
+| Correct among returned outputs | 5/20 | 14/20 | 9/18 | 18/18 |
+| Both runs pass | 2/10 | 6/10 | 3/10 | 8/10 |
+| Request errors | 0 | 0 | 2 | 2 |
+| Mean completed latency (s) | 0.874 | 1.0393 | 2.005 | 5.0177 |
+| Median completed latency (s) | 0.771 | 0.8135 | 0.769 | 0.9345 |
+| Recorded input tokens | 8944 | 8004 | 7861 | 6855 |
+| Recorded output tokens | 562 | 581 | 481 | 513 |
+
+My prediction was exceeded: Qwen improved 45 percentage points rather than the predicted 25; Gemini improved 45 points rather than the predicted 30. Qwen no longer returns bare weights but still produced one invalid conversion and twice picked the wrong city. Gemini returned correct field content and format in all 18 completed requests, but one read timeout and one HTTP 503 prevented completion of two attempts. Cloud availability did not improve. I did not retry failed attempts. The longer completed-request mean reflects slow requests, not a proven prompt effect.
+
+At the Week 6 course price snapshot dated 7 September 2026, $0.25/1M input and $1.50/1M output, using 0.92 EUR/USD, I estimate V3 Gemini cost as (6855 × 0.25 + 513 × 1.50) × 0.92 / 1,000,000 = €0.00228459 for recorded usage, or €0.00012692 per completed response. V2 was €0.00247181 for recorded usage, or €0.00013732 per completed response. This is roughly 7.6% lower per completed response; timed-out and failed request charges are unknown. Qwen had no per-call API fee; hardware, electricity and maintenance are unmeasured.
+
+The design consequence is that I would use Gemini for a supervised extraction pilot, with an explicit manual fallback on service failure. Qwen is a candidate for future local deployment, not a proven automatic fallback. I would require a numeric kg validator and human comparison of origin, destination and cargo with the source email, particularly for rerouted freight. At the Week 6 assumed €5.50 per unsuccessful attempt, the observed V3 rates imply €0.55 expected remediation per Gemini attempt and €1.65 per Qwen attempt. These are scenario estimates, not measured labor costs.
+
+I improved on the same ten examples that informed the revision, not on independent production traffic. The 90% and 70% are in-sample benchmark results; further unseen and multilingual cases are needed. My Fablab probe remains unperformed in the available evidence.
+
+AI use: I executed the local and cloud benchmarks, supplied the raw JSON evidence and directed the project. ChatGPT proposed the V3 wording and scripts, helped classify results and calculate the comparison, and drafted this entry. No runs or peer feedback were fabricated.
+
+### V3 raw outputs
+
+
+#### Qwen2.5 3B
+
+Input 1, run 1
+
+```text
+- Origin: Antwerp port
+- Destination: Warehouse in Vienna
+- Weight: 1200 kg
+- Cargo Type: auto spare parts
+```
+
+Input 1, run 2
+
+```text
+- Origin: Antwerp port
+- Destination: Warehouse in Vienna
+- Weight: 1200 kg
+- Cargo Type: auto spare parts
+```
+
+Input 2, run 1
+
+```text
+- Origin: Not specified
+- Destination: Milan
+- Weight: 450 kg
+- Cargo Type: electronics
+```
+
+Input 2, run 2
+
+```text
+- Origin: Rotterdam
+- Destination: Milan
+- Weight: 450 kg
+- Cargo Type: electronics
+```
+
+Input 3, run 1
+
+```text
+- Origin: Marseille
+- Destination: Hambourg
+- Weight: 3200 kg
+- Cargo Type: textiles
+```
+
+Input 3, run 2
+
+```text
+- Origin: Marseille
+- Destination: Hambourg
+- Weight: 3200 kg
+- Cargo Type: textiles
+```
+
+Input 4, run 1
+
+```text
+- Origin: factory in Bilbao
+- Destination: distribution center in Prague
+- Weight: 850 kg
+- Cargo Type: medical diagnostics equipment
+```
+
+Input 4, run 2
+
+```text
+- Origin: factory in Bilbao
+- Destination: distribution center in Prague
+- Weight: 850 kg
+- Cargo Type: medical diagnostics equipment
+```
+
+Input 5, run 1
+
+```text
+- Origin: Frankfurt airport
+- Destination: Budapest
+- Weight: Not specified
+- Cargo Type: fresh pharmaceuticals
+```
+
+Input 5, run 2
+
+```text
+- Origin: Frankfurt airport
+- Destination: Budapest
+- Weight: Not specified
+- Cargo Type: fresh pharmaceuticals
+```
+
+Input 6, run 1
+
+```text
+- Origin: Warehouse Poznan
+- Destination: Logistics Hub Leipzig
+- Weight: 5400 kg
+- Cargo Type: Industrial steel valves
+```
+
+Input 6, run 2
+
+```text
+- Origin: Warehouse Poznan
+- Destination: Logistics Hub Leipzig
+- Weight: 5400 kg
+- Cargo Type: Industrial steel valves
+```
+
+Input 7, run 1
+
+```text
+- Origin: Gothenburg mill
+- Destination: Lyon
+- Weight: 24000 kg
+- Cargo Type: packaged paper rolls
+```
+
+Input 7, run 2
+
+```text
+- Origin: Gothenburg mill
+- Destination: Lyon
+- Weight: 24000 kg
+- Cargo Type: packaged paper rolls
+```
+
+Input 8, run 1
+
+```text
+- Origin: Not specified
+- Destination: Antwerp, plant
+- Weight: 2000 kg
+- Cargo Type: chemical additives batch
+```
+
+Input 8, run 2
+
+```text
+- Origin: Rotterdam terminal
+- Destination: Antwerp plant
+- Weight: 2 tons kg
+- Cargo Type: chemical additives
+```
+
+Input 9, run 1
+
+```text
+- Origin: Valencia
+- Destination: Bucharest
+- Weight: 1500 kg
+- Cargo Type: ceramic tiles
+```
+
+Input 9, run 2
+
+```text
+- Origin: Valencia
+- Destination: Bucharest
+- Weight: 1500 kg
+- Cargo Type: ceramic tiles
+```
+
+Input 10, run 1
+
+```text
+- Origin: Not specified
+- Destination: Not specified
+- Weight: Not specified
+- Cargo Type: machine parts
+```
+
+Input 10, run 2
+
+```text
+- Origin: Not specified
+- Destination: Partner site
+- Weight: Not specified
+- Cargo Type: Machine parts
+```
+
+#### Gemini 3.1 Flash-Lite
+
+Input 1, run 1
+
+```text
+- Origin: Antwerp port
+- Destination: Warehouse in Vienna
+- Weight: 1200 kg
+- Cargo Type: auto spare parts
+```
+
+Input 1, run 2
+
+```text
+- Origin: Antwerp port
+- Destination: Warehouse in Vienna
+- Weight: 1200 kg
+- Cargo Type: auto spare parts
+```
+
+Input 2, run 1
+
+```text
+- Origin: Rotterdam
+- Destination: Milan
+- Weight: 450 kg
+- Cargo Type: electronics
+```
+
+Input 2, run 2
+
+```text
+- Origin: Rotterdam
+- Destination: Milan
+- Weight: 450 kg
+- Cargo Type: electronics
+```
+
+Input 3, run 1
+
+```text
+The read operation timed out
+```
+
+Input 3, run 2
+
+```text
+- Origin: Marseille
+- Destination: Hambourg
+- Weight: 3200 kg
+- Cargo Type: textiles
+```
+
+Input 4, run 1
+
+```text
+- Origin: Factory in Bilbao
+- Destination: Distribution center in Prague
+- Weight: 850 kg
+- Cargo Type: Medical diagnostics equipment
+```
+
+Input 4, run 2
+
+```text
+- Origin: Factory in Bilbao
+- Destination: Distribution center in Prague
+- Weight: 850 kg
+- Cargo Type: Medical diagnostics equipment
+```
+
+Input 5, run 1
+
+```text
+- Origin: Frankfurt airport
+- Destination: Budapest
+- Weight: Not specified
+- Cargo Type: Fresh pharmaceuticals
+```
+
+Input 5, run 2
+
+```text
+- Origin: Frankfurt airport
+- Destination: Budapest
+- Weight: Not specified
+- Cargo Type: Fresh pharmaceuticals
+```
+
+Input 6, run 1
+
+```text
+- Origin: Warehouse Poznan
+- Destination: Logistics Hub Leipzig
+- Weight: 5400 kg
+- Cargo Type: Industrial steel valves
+```
+
+Input 6, run 2
+
+```text
+HTTP Error 503: Service Unavailable
+```
+
+Input 7, run 1
+
+```text
+- Origin: Gothenburg mill
+- Destination: Lyon
+- Weight: 24000 kg
+- Cargo Type: packaged paper rolls
+```
+
+Input 7, run 2
+
+```text
+- Origin: Gothenburg mill
+- Destination: Lyon
+- Weight: 24000 kg
+- Cargo Type: packaged paper rolls
+```
+
+Input 8, run 1
+
+```text
+- Origin: Terminal in Rotterdam
+- Destination: Plant in Antwerp
+- Weight: 2000 kg
+- Cargo Type: Chemical additives batch
+```
+
+Input 8, run 2
+
+```text
+- Origin: Terminal in Rotterdam
+- Destination: Plant in Antwerp
+- Weight: 2000 kg
+- Cargo Type: Chemical additives batch
+```
+
+Input 9, run 1
+
+```text
+- Origin: Transit hub, Madrid (formerly supplier in Valencia)
+- Destination: Bucharest
+- Weight: 1500 kg
+- Cargo Type: Ceramic tiles
+```
+
+Input 9, run 2
+
+```text
+- Origin: Transit hub, Madrid (previously Valencia)
+- Destination: Bucharest
+- Weight: 1500 kg
+- Cargo Type: Ceramic tiles
+```
+
+Input 10, run 1
+
+```text
+- Origin: Not specified
+- Destination: Partner site
+- Weight: Not specified
+- Cargo Type: Containerized machine parts
+```
+
+Input 10, run 2
+
+```text
+- Origin: Not specified
+- Destination: Partner site
+- Weight: Not specified
+- Cargo Type: Containerized machine parts
+```
