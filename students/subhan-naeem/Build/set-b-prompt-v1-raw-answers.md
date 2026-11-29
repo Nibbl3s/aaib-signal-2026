@@ -1,4 +1,4 @@
-## SET B Run 1 — Prompt v1
+## Run A (Set B, Prompt v1)
 
 | ID | Category | Reason |
 |---|---|---|
@@ -20,7 +20,7 @@
 
 
 
-## SET B Run 2 — Prompt v1
+## Run B (Set B, Prompt v1)
 
 | ID | Category | Reason |
 |---|---|---|
