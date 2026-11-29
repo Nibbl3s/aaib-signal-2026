@@ -58,3 +58,19 @@
 * **Expected:** Not specified | Partner site | Not specified | Machine parts[cite: 3]
 * **Run 1 & 2 Output:** Match expected[cite: 3]
 * **Status:** Pass
+
+
+## Checkpoint 1 clarification — 29 November 2026
+
+The original benchmark used 10 synthetic freight emails, each run twice. Run 1: 8/10; run 2: 9/10. Overall: 17/20 correct outputs (85%); 8/10 inputs passed both runs (80%). Week 4 uses the latter as a conservative planning proxy, not a measured live-email accuracy rate. The original model identifier is not recorded.
+
+The most consequential observed failure was F3 on input 9: losing the Valencia supplier context could impair shipment traceability during a rerouting handoff. Input 8 also demonstrated F4/F6: inconsistent weight formatting could prevent correct TMS import. Human verification is required. No fabricated weight was recorded in this small sample.
+
+### Deployment probe (planned, not performed)
+| Required row | Plan |
+|---|---|
+| Machine | Laser cutter, subject to Fablab staff advice and availability. |
+| Artifact | Desktop interface mock-up showing an incoming email, the four extracted fields and human correction/approval controls. Check whether a missing or ambiguous field is noticed before approval. |
+| Fablab session | Intended week of 30 November–6 December 2026; booking pending. |
+
+AI use: Gemini assisted with the original coursework. ChatGPT helped structure this retrospective clarification, calculate the rates from the existing log and propose the deployment probe. The project topic and original recorded benchmark are retained. No fresh model test or completed probe is claimed.
