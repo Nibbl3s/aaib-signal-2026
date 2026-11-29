@@ -1,5 +1,4 @@
 # Skills Passport — Brecht Masschaele 
----
 
 ## Checkpoint 1: Week 4
 
