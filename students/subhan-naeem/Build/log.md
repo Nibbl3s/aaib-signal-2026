@@ -156,6 +156,32 @@ I expected that on real articles the tool would sometimes choose a different cat
 
 A second risk silently dropped while the answer looks correct. In 4 of the 8 snippets where I expected a second risk (R01, R02, R05, R12), the tool dropped it in both runs, and in R14 it dropped it in one run. The category still matched my expected main risk, so a consultant would see a correct-looking answer and have no reason to check it. The cause is my own prompt, which tells the tool to choose exactly one category. A wrong main category like R04 is easier to catch, because the explanation reads oddly. A missing second risk gives no sign that anything is missing, so a client recommendation could leave out a risk without anyone noticing.
 
+### Run 3 — prompt v2 — Week 4 — real inputs (Set B)
+
+**Brief:** Test whether Prompt v2 (main risk plus secondary risk, each with a reason, and a line on why one is main) recovers the second risks that Prompt v1 dropped in Run 2, on the same 15 real snippets.
+
+**Model used:** ChatGPT, same model as Run 2 (GPT-6, free tier), 29 November 2026
+
+**Inputs tested:** the same 15 real snippets (R01 to R15, listed in Set B in `test-set.md`), each run twice in two separate chats (Run A and Run B). Expected main and second risks were the ones committed before Run 2. Prompt v2 was committed, with my prediction, before running. Snippets were sent one at a time. The raw ChatGPT answers for both runs are in `set-b-prompt-v2-raw-answers.md`.
+
+| ID | Expected (main / second) | Run A (main / second) | Run B (main / second) | Verdict | Failure code |
+|---|---|---|---|---|---|
+| R01 | Economic / Political | Economic / Political | Economic / Political | ✓ | None |
+| R02 | Legal/Regulatory / Economic | Economic / Legal/Regulatory | Economic / Legal/Regulatory | ✗ swapped | F1 (both risks named, order swapped) |
+| R03 | Economic / None | Economic / None | Economic / None | ✓ | None |
+| R04 | Economic / Political | Political / Economic | Political / Economic | ✗ swapped | F1 (both risks named, order swapped) |
+| R05 | Legal/Regulatory / Political | Legal/Regulatory / Political | Legal/Regulatory / Political | ✓ | None |
+| R06 | No Major Risk / None | No Major Risk / None | No Major Risk / None | ✓ | None |
+| R07 | Operational / Economic | Operational / Economic | Operational / Economic | ✓ | None |
+| R08 | Operational / None | Operational / Economic | Operational / Economic | ✓ main | F7 Extra second risk |
+| R09 | Operational / Legal/Regulatory | Operational / Economic | Operational / Economic | ✓ main | F3 (expected Legal/Regulatory second, got Economic) |
+| R10 | Political / None | Political / None | Political / None | ✓ | None |
+| R11 | Political / None | Political / None | Political / None | ✓ | None |
+| R12 | Political / Economic | Political / Economic | Political / Economic | ✓ | None |
+| R13 | Legal/Regulatory / None | Legal/Regulatory / None | Legal/Regulatory / None | ✓ | None (Run B says "stricter", not in the snippet, borderline F2, not counted) |
+| R14 | Political / Economic | Political / Economic | Political / Economic | ✓ | None |
+| R15 | Legal/Regulatory / None | Legal/Regulatory / None | Legal/Regulatory / None | ✓ | None |
+
 ---
 
 ## Changes
