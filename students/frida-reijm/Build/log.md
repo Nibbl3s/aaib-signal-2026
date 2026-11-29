@@ -4,7 +4,6 @@
 **Beat:** AI in Fashion Marketing & E-commerce  
 **Use case:** AI-assisted product descriptions for a fashion webshop
 
-> This log follows the structure of Nina Deiter's Build log. It records my own use case and the evidence currently available. Missing results are marked as not yet measured rather than filled in.
 
 ## The job
 
