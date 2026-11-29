@@ -114,7 +114,7 @@ The results demonstrate consistency on this test set, not guaranteed accuracy on
 
 **Model used:** ChatGPT, GPT-6 (free tier), 29 November 2026
 
-**Inputs tested:** 15 real snippets (R01 to R15, see Set B in `test-set.md`), each run twice (Run A and Run B). Expected main and second risks were committed before running. Prompt v1 was unchanged. Snippets were sent one at a time, so earlier snippets may slightly influence later ones.
+**Inputs tested:** 15 real snippets (R01 to R15, listed in Set B in `test-set.md`), each run twice in two separate chats. Expected main and second risks were committed before running. Prompt v1 was unchanged. Snippets were sent one at a time, so earlier snippets may slightly influence later ones. The raw ChatGPT answers are saved in `Set B (Run 1,2) Prompt v1.md`. Run A in the table below is "Run 1" in that file, and Run B is "Run 2".
 
 | ID | Expected (main / second) | Run A | Run B | Verdict | Failure code |
 |---|---|---|---|---|---|
