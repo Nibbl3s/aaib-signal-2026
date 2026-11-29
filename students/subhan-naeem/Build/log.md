@@ -182,6 +182,31 @@ A second risk silently dropped while the answer looks correct. In 4 of the 8 sni
 | R14 | Political / Economic | Political / Economic | Political / Economic | ✓ | None |
 | R15 | Legal/Regulatory / None | Legal/Regulatory / None | Legal/Regulatory / None | ✓ | None |
 
+**Result:** Prompt v2 named a second risk in all 8 snippets where I expected one. It matched my expected second risk exactly in 5 (R01, R05, R07, R12, R14), named both risks in the opposite order to mine in 2 (R02, R04), and named a different second risk in 1 (R09). The main category matched my expected answer on 13 of 15 snippets in both runs (26 of 30 runs, 87%). Both runs gave identical answers for every snippet. 5 of the 6 snippets where I expected no second risk stayed at None.
+
+**Failures by type** (counted per run, out of 30 runs):
+
+| Code | Count | Notes |
+|---|---:|---|
+| F1 Wrong | 4 | R02 and R04 in both runs. In both cases the model named both risks, but put them in the opposite order to my expected answer (main and secondary swapped). |
+| F2 Fabricated | 0 | Borderline, not counted: R13 Run B says "stricter"; R08 and R09 reasons assume cost increases that the snippet does not state |
+| F3 Missed | 2 | R09 in both runs: I expected Legal/Regulatory as the second risk (force majeure on contracts), the model gave Economic |
+| F4 Format | 0 | All answers had all five parts |
+| F5 Refused | 0 | |
+| F6 Inconsistent | 0 | Both runs gave the same main and secondary categories every time |
+| F7 Extra second risk | 2 | R08 in both runs: I expected None, the model added Economic. New failure type that only became possible with Prompt v2. |
+
+**Comparison with Run 2 (Prompt v1, same 15 snippets):**
+
+| | Prompt v1 (Run 2) | Prompt v2 (Run 3) |
+|---|---|---|
+| Main category matched | 14 of 15 (28 of 30 runs, 93%) | 13 of 15 (26 of 30 runs, 87%) |
+| F1 Wrong | 2 runs (R04) | 4 runs (R02, R04) |
+| F3 Missed second risk | 9 runs | 2 runs |
+| F7 Extra second risk | Not possible (no second-risk field) | 2 runs (R08) |
+| Main category unchanged between v1 and v2 | | 14 of 15 (only R02 changed, from Legal/Regulatory to Economic) |
+
+
 ---
 
 ## Changes
