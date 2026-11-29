@@ -24,7 +24,7 @@ with a post. In Week 12 you will open this file's history and see three versions
 
 **Reflection prompt (click):** The corrected value model shows that human rework, not token pricing, drives the investment decision. This is a proposed reflection for personal confirmation, not a new experiment or a self-rating change.
 
-**AI use:** ChatGPT assisted with restructuring the checkpoint evidence and checking the numerical corrections. The original project and recorded results are retained.
+**AI use:** I used ChatGPT to help structure my evidence and check calculations.
 
 ## Checkpoint 2 — end of Week 8
 
@@ -54,7 +54,7 @@ I think my biggest improvement is that I now look at AI as one part of a busines
 
 **My capstone direction:** 🟡 Continue with freight email automation, but validate further. My results show potential, but I need more testing with new emails before recommending real implementation.
 
-**AI use:** I ran the benchmarks myself and collected the results. I used ChatGPT to help revise the prompt, analyse the results, develop the architecture and structure and formulate this self-assessment. I approved the ratings before committing.
+**AI use:** I ran both benchmarks myself. ChatGPT helped with the prompt, scripts, analysis, architecture and formulation of my self-assessment.
 
 ## Checkpoint 3 — end of Week 12
 
