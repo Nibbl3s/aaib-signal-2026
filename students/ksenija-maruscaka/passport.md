@@ -14,6 +14,8 @@ with a post. In Week 12 you will open this file's history and see three versions
 - **What can't it do yet?** It can misclassify ambiguous or very short reviews, ignore the required category-only output format, and produce different labels across two runs. I have not established production accuracy on a representative set of real customer reviews.
 - **Which number proves it?** In my original Week 2 Build log, 8 of 12 written test reviews passed both runs (66.7%); 4 of 12 failed (33.3%). I logged one each of F1 Wrong, F4 Format, F5 Refusal, and F6 Inconsistent. These are small-sample results, not accuracy for marketing-copy generation.
 
+- **My click:** I realised that a Build result is evidence only when the exact test inputs and outputs appear in my log. My 12-review classification test cannot prove the accuracy of a marketing-copy generator.
+
 | # | Skill | Rating | Evidence |
 |---|-------|--------|----------|
 | 1 | Cost literacy | 🟢 | In my Week 1 cost model and Signal Post 1, I calculated that one personalized marketing email (200 tokens in at $2/1M, 400 tokens out at $12/1M) costs $0.0052 ($156/month for 30,000 runs), proving that enterprise SaaS wrappers and human editing—not raw tokens—drive marketing AI costs. |
