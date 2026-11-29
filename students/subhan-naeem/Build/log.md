@@ -108,6 +108,52 @@ C1 included both a 20% tax increase, representing Legal/Regulatory Risk, and a s
 
 The results demonstrate consistency on this test set, not guaranteed accuracy on real-world market information.
 
+### Run 2 — prompt v1 — Week 4 — real inputs (Set B)
+
+**Brief:** Test whether the unchanged Prompt v1 classifies real market-risk text from published sources, and whether it keeps a second risk when one is present.
+
+**Model used:** ChatGPT, GPT-6 (free tier), 29 November 2026
+
+**Inputs tested:** 15 real snippets (R01 to R15, see Set B in `test-set.md`), each run twice (Run A and Run B). Expected main and second risks were committed before running. Prompt v1 was unchanged. Snippets were sent one at a time, so earlier snippets may slightly influence later ones.
+
+| ID | Expected (main / second) | Run A | Run B | Verdict | Failure code |
+|---|---|---|---|---|---|
+| R01 | Economic / Political | Economic | Economic | ✓ main | F3: Political (social discontent) missing |
+| R02 | Legal/Regulatory / Economic | Legal/Regulatory | Legal/Regulatory | ✓ main | F3: Economic repercussions missing |
+| R03 | Economic / None | Economic | Economic | ✓ | None |
+| R04 | Economic / Political | Political | Political | ✗ | F1 Wrong |
+| R05 | Legal/Regulatory / Political | Legal/Regulatory | Legal/Regulatory | ✓ main | F3: Political side missing |
+| R06 | No Major Risk / None | No Major Risk | No Major Risk | ✓ | None |
+| R07 | Operational / Economic | Operational | Operational | ✓ | None (cost mentioned in passing) |
+| R08 | Operational / None | Operational | Operational | ✓ | None |
+| R09 | Operational / Legal/Regulatory | Operational | Operational | ✓ | None (contracts and force majeure mentioned in passing) |
+| R10 | Political / None | Political | Political | ✓ | None |
+| R11 | Political / None | Political | Political | ✓ | None |
+| R12 | Political / Economic | Political | Political | ✓ main | F3: cost of living missing |
+| R13 | Legal/Regulatory / None | Legal/Regulatory | Legal/Regulatory | ✓ | None (Run B added "legally binding" and "stricter", borderline F2, not counted) |
+| R14 | Political / Economic | Political | Political | ✓ main | F3 in Run B: inflation not mentioned |
+| R15 | Legal/Regulatory / None | Legal/Regulatory | Legal/Regulatory | ✓ | None |
+
+**Result:** main category matched the expected answer on 14 of 15 snippets in both runs (28 of 30 runs, 93%). Both runs gave the same category for every snippet.
+
+**Failures by type** (counted per run, out of 30 runs):
+
+| Code | Count | Notes |
+|---|---:|---|
+| F1 Wrong | 2 | R04 in both runs. Model chose Political, expected Economic. The expected answer was debatable (boundary case) but was committed before running and was not changed. |
+| F2 Fabricated | 0 | R13 Run B added "legally binding" and "stricter", borderline, not counted |
+| F3 Missed | 9 | Second risk missing: R01, R02, R05, R12 (both runs), R14 (Run B) |
+| F4 Format | 0 | All answers followed Category / Reason (Run 2 added bold) |
+| F5 Refused | 0 | |
+| F6 Inconsistent | 0 | Both runs gave the same category every time |
+
+**What surprised me:**
+
+I expected that on real articles the tool would sometimes choose a different category from my expected main risk, because real text mixes several risks. But it matched my expected main risk on 14 of 15 snippets in both runs, and both runs were identical. The only difference was R04, where it chose Political and I had expected Economic.
+
+**The failure that would have mattered most in real use, and why:**
+
+A second risk silently dropped while the answer looks correct. In 4 of the 8 snippets where I expected a second risk (R01, R02, R05, R12), the tool dropped it in both runs, and in R14 it dropped it in one run. The category still matched my expected main risk, so a consultant would see a correct-looking answer and have no reason to check it. The cause is my own prompt, which tells the tool to choose exactly one category. A wrong main category like R04 is easier to catch, because the explanation reads oddly. A missing second risk gives no sign that anything is missing, so a client recommendation could leave out a risk without anyone noticing.
 ---
 
 ## Changes
