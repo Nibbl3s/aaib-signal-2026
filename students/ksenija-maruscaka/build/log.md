@@ -37,3 +37,15 @@
 | Injecting explicit formatting constraints | F4 - Format | "According to law you owe me money." | "Neutral/Other" or "Product Quality" | If the AI continues to generate conversational text despite aggressive negative prompting. |
 | Forcing a default fallback | F5 - Refused & F1 - Wrong | "Bad." or "Help me." | "Neutral/Other" | If the AI refuses the fallback rule and continues to confidently guess missing context. |
 | Conflict hierarchy rule | F6 - Inconsistent | "Box was late and item was broken." | "Product Quality" | If the AI fails to follow a priority list (e.g., "If shipping AND quality are mentioned, default to quality"). |
+
+---
+
+## Retrospective audit note — 29 November 2026
+
+The original Week 2 record above remains unchanged. It covers **12 student-written test examples**, not a sample of independently collected real customer reviews. **8/12 (66.7%)** passed the two-run requirement; the four failures were F1, F4, F5 and F6. The Git commit history does **not** establish that the expected answers were committed before the model outputs; I will fix this *process* in the next experiment with separate, chronological commits.
+
+**Most serious operational failure:** The confident wrong `Shipping` label for the underspecified complaint **"Help me."** (F1) could send a customer to the wrong workflow while appearing valid. F4, which violates the machine-readable output format, could also break an automated pipeline. The mixed damage/shipping case needs an explicit priority rule because its expected category is debatable.
+
+**Next test (not yet run):** precommit 10–15 anonymized real public reviews and expected labels; run v1 twice, record all outputs; commit a changed v2 prompt and prediction; test v2 twice against the *same* reviews; compare results without deleting any failures.
+
+**AI use (revision note, 29 November 2026):** ChatGPT helped me inspect and explain the earlier log. I checked the original 12 rows and failure codes myself. No new experiment is claimed in this note.
