@@ -1,9 +1,4 @@
 # Skills Passport — Brecht Masschaele
-
-**My Build:** the **INT & BAP Coordination Hub**. Claude turns the semester worklist and the official process documents into one hub for coordinators, plus status overviews, email drafts for coaches and students, and personalised BAP rubrics.
-
----
-
 ## Checkpoint 1 — Week 4
 
 **My Build in three lines**
