@@ -154,6 +154,7 @@ I expected that on real articles the tool would sometimes choose a different cat
 **The failure that would have mattered most in real use, and why:**
 
 A second risk silently dropped while the answer looks correct. In 4 of the 8 snippets where I expected a second risk (R01, R02, R05, R12), the tool dropped it in both runs, and in R14 it dropped it in one run. The category still matched my expected main risk, so a consultant would see a correct-looking answer and have no reason to check it. The cause is my own prompt, which tells the tool to choose exactly one category. A wrong main category like R04 is easier to catch, because the explanation reads oddly. A missing second risk gives no sign that anything is missing, so a client recommendation could leave out a risk without anyone noticing.
+
 ---
 
 ## Changes
