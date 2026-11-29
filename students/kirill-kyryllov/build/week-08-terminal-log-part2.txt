@@ -1,0 +1,80 @@
+kirillkyryllov@Kirills-MacBook-Air build % mv ~/Downloads/run_v2.py ~/Downloads/week-08-results.csv ~/Downloads/week-08-terminal-log-part1.txt ./
+python3 -u run_v2.py
+Model requested: gemini-3.1-flash-lite | claims: 33 | calls planned: 132
+Resuming: 84 calls already saved in week-08-results.csv
+v2 #10 run 1: Needs verification   in=397  out=36   $0.0001533
+v2 #10 run 2: Needs verification   in=397  out=35   $0.0001518
+v2 #11 run 1: Insufficient context in=375  out=24   $0.0001298
+v2 #11 run 2: Insufficient context in=375  out=27   $0.0001342
+v2 #12 run 1: Safe to trust        in=383  out=32   $0.0001437
+v2 #12 run 2: Safe to trust        in=383  out=29   $0.0001392
+  HTTP 503, waiting 45 s and retrying...
+v2 #13 run 1: Needs verification   in=393  out=48   $0.0001702
+v2 #13 run 2: Needs verification   in=393  out=41   $0.0001598
+v2 #14 run 1: Safe to trust        in=395  out=32   $0.0001468
+v2 #14 run 2: Safe to trust        in=395  out=29   $0.0001423
+  no answer from Google (The read operation timed out), waiting 20 s and retrying...
+v2 #15 run 1: Needs verification   in=392  out=31   $0.0001445
+v2 #15 run 2: Needs verification   in=392  out=32   $0.0001460
+v2 #16 run 1: Needs verification   in=433  out=36   $0.0001623
+v2 #16 run 2: Needs verification   in=433  out=44   $0.0001743
+v2 #17 run 1: Needs verification   in=382  out=34   $0.0001465
+  HTTP 503, waiting 45 s and retrying...
+v2 #17 run 2: Needs verification   in=382  out=35   $0.0001480
+  no answer from Google (The read operation timed out), waiting 20 s and retrying...
+  HTTP 503, waiting 45 s and retrying...
+v2 #18 run 1: Needs verification   in=403  out=28   $0.0001428
+v2 #18 run 2: Needs verification   in=403  out=33   $0.0001502
+  HTTP 503, waiting 45 s and retrying...
+  HTTP 503, waiting 45 s and retrying...
+v2 #19 run 1: Needs verification   in=394  out=35   $0.0001510
+  HTTP 503, waiting 45 s and retrying...
+v2 #19 run 2: Needs verification   in=394  out=37   $0.0001540
+v2 #20 run 1: Needs verification   in=400  out=42   $0.0001630
+  no answer from Google (The read operation timed out), waiting 20 s and retrying...
+v2 #20 run 2: Needs verification   in=400  out=52   $0.0001780
+  no answer from Google (The read operation timed out), waiting 20 s and retrying...
+v2 #21 run 1: Needs verification   in=400  out=33   $0.0001495
+v2 #21 run 2: Needs verification   in=400  out=33   $0.0001495
+v2 #22 run 1: Needs verification   in=438  out=53   $0.0001890
+  no answer from Google (The read operation timed out), waiting 20 s and retrying...
+v2 #22 run 2: Needs verification   in=438  out=46   $0.0001785
+v2 #23 run 1: Needs verification   in=417  out=40   $0.0001643
+v2 #23 run 2: Needs verification   in=417  out=36   $0.0001582
+  HTTP 503, waiting 45 s and retrying...
+  HTTP 503, waiting 45 s and retrying...
+v2 #24 run 1: Needs verification   in=422  out=35   $0.0001580
+v2 #24 run 2: Needs verification   in=422  out=54   $0.0001865
+  no answer from Google (The read operation timed out), waiting 20 s and retrying...
+v2 #25 run 1: Needs verification   in=438  out=38   $0.0001665
+v2 #25 run 2: Needs verification   in=438  out=37   $0.0001650
+v2 #26 run 1: Safe to trust        in=396  out=36   $0.0001530
+v2 #26 run 2: Safe to trust        in=396  out=37   $0.0001545
+v2 #27 run 1: Needs verification   in=430  out=42   $0.0001705
+v2 #27 run 2: Needs verification   in=430  out=40   $0.0001675
+v2 #28 run 1: Needs verification   in=409  out=40   $0.0001623
+v2 #28 run 2: Needs verification   in=409  out=40   $0.0001623
+v2 #29 run 1: Needs verification   in=391  out=37   $0.0001533
+v2 #29 run 2: Needs verification   in=391  out=42   $0.0001608
+v2 #30 run 1: Needs verification   in=416  out=32   $0.0001520
+v2 #30 run 2: Needs verification   in=416  out=37   $0.0001595
+v2 #31 run 1: Needs verification   in=384  out=36   $0.0001500
+v2 #31 run 2: Needs verification   in=384  out=34   $0.0001470
+v2 #32 run 1: Needs verification   in=392  out=36   $0.0001520
+v2 #32 run 2: Needs verification   in=392  out=33   $0.0001475
+v2 #33 run 1: Needs verification   in=386  out=36   $0.0001505
+v2 #33 run 2: Needs verification   in=386  out=40   $0.0001565
+
+===== SUMMARY =====
+Model version(s) reported by the API: gemini-3.1-flash-lite | date: 2026-11-29 21:01
+v1 | all             correct on both runs: 30/33 = 90.9% | F6: 0 | dangerous misses: 0
+v1 | own (1-15)      correct on both runs: 14/15 = 93.3% | F6: 0 | dangerous misses: 0
+v1 | real AI output  correct on both runs: 16/18 = 88.9% | F6: 0 | dangerous misses: 0
+v1 | avg input tokens 291.4 | avg cost per call $0.00012786 = EUR 0.00011763
+v1 | wrong claims: ['11', '17', '31']
+v2 | all             correct on both runs: 31/33 = 93.9% | F6: 0 | dangerous misses: 0
+v2 | own (1-15)      correct on both runs: 15/15 = 100.0% | F6: 0 | dangerous misses: 0
+v2 | real AI output  correct on both runs: 16/18 = 88.9% | F6: 0 | dangerous misses: 0
+v2 | avg input tokens 401.4 | avg cost per call $0.00015424 = EUR 0.00014190
+v2 | wrong claims: ['17', '31']
+kirillkyryllov@Kirills-MacBook-Air build % 

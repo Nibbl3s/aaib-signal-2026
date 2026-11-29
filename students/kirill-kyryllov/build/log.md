@@ -145,3 +145,92 @@ trust" on a claim that needs verification is a *dangerous miss*.
 **Predicted totals:** v1 **29/33** (wrong: 11, 20, 21, 31; on the 18 real claims 15/18);
 v2 **31/33** (wrong: 17, 21; on the real claims 16/18). Predicted dangerous misses:
 v1 2 (#20, #21), v2 1 (#21). Predicted F6: 0 for both.
+
+### Step 3 — results (29 Nov 2026, `gemini-3.1-flash-lite` via API, 132 calls)
+
+Raw data: [`week-08-results.csv`](week-08-results.csv) (every call: label, tokens, cost, reply, model
+version) and the two terminal logs ([part 1](week-08-terminal-log-part1.txt),
+[part 2](week-08-terminal-log-part2.txt)).
+
+**What went wrong during the run:** Google returned HTTP 503 ("This model is currently
+experiencing high demand") and read timeouts many times. The first run crashed at v2 claim #10
+after 84 calls, before it saved anything. I copied those 84 labels and token counts from the
+terminal log into the CSV (marked "not captured" in the model-version column, reply empty),
+changed the script to save after every call and resume, and ran the remaining 48 calls. The
+API reported `gemini-3.1-flash-lite` as the model version on every call it was captured for.
+
+| | v1 | v2 |
+|---|---|---|
+| **All 33 claims, correct on both runs** | **30/33 (90.9%)** | **31/33 (93.9%)** |
+| Own claims (1–15) | 14/15 | **15/15** |
+| Real AI claims (16–33) | 16/18 (88.9%) | 16/18 (88.9%) |
+| Inconsistent claims (F6) | 0 | 0 |
+| Dangerous misses (needs verification → "Safe to trust") | 0 | 0 |
+| Wrong claims | #11, #17, #31 | #17, #31 |
+| Avg input tokens per call | 291.4 | 401.4 (+38%) |
+| Avg cost per call | $0.00012786 = €0.000118 | $0.00015424 = €0.000142 (+21%) |
+
+**Per wrong claim:**
+- **#11 "AI"** — v1 "Safe to trust" (F1), v2 "Insufficient context" ✓. The third label fixed exactly the failure it was built for.
+- **#17 "The standard rate remains 21%"** — "Needs verification" on both prompts (expected "Safe to trust"). Over-flagging, a false positive: costs a consultant a minute, not a client. v1 did it too, so it is not caused by the new number rule.
+- **#31 "Closed · Opens 8:30 AM Mon"** — "Needs verification" on both prompts (expected "Insufficient context"). A safe miss. On reflection my expected label is arguable: opening hours *are* checkable, the fragment just has no subject. I keep the label as committed and record the doubt.
+
+### Where my prediction was wrong
+
+| # | Predicted | Actual | Why I think it happened |
+|---|---|---|---|
+| 20 (IT depreciation, 3 years) | v1 would miss it | v1 caught it | On `gemini-3.1-flash-lite`, v1 already treats "under corporate tax rules … 3 years" as a regulatory threshold. My hypothesis came from the Week 2 run on an unrecorded model; the CapEx-type miss did not reproduce on this model (#10 was also correct in Week 6) |
+| 21 (declining balance abolished) | both would miss it | both caught it | Same reason: "abolished for companies" reads as a legal rule, which both prompts list under "needs verification" |
+| 17 (21% VAT rate) | v1 right, v2 over-flags | both over-flag | The rate sits in a tax context, and both prompts put regulatory figures under "needs verification"; my new rule was not the cause |
+| 31 (fragment) | v2 "Insufficient context" | v2 "Needs verification" | The model reads opening hours as a factual claim about a business; the third label only triggers on input with no content at all |
+
+**Predicted totals:** v1 29/33, v2 31/33. **Actual:** v1 30/33, v2 31/33. The v2 total matched,
+but for two different reasons: I was wrong about #21 and #31, which cancelled out.
+
+### What the change did, and what it did not do
+
+- **It worked where it was aimed:** the one failure prompt v2 targeted on my own set (#11) is
+  fixed, own-set accuracy is 15/15, and nothing that was right broke (no new errors, F6 still 0).
+- **It changed nothing on real AI output:** 16/18 on both prompts, with the same two claims wrong.
+  The v1 failures I designed v2 against were partly an artefact of my self-written set and the
+  older model; real Gemini output fails differently (over-flagging and fragments).
+- **The bigger finding:** of the 18 real claims, the tool flags **17 as "Needs verification"**
+  (both prompts; only #26 passes). A Gemini "compliance briefing" is almost entirely numbers, dates and legal
+  references, so on that kind of document the tool cannot reduce the checking work much: it
+  can only confirm that nearly everything must be checked. Its value is in mixed documents,
+  where general text and specific claims sit side by side.
+- **Cost of the change:** +110 input tokens per call (+21% cost per call). At Vandermeer's
+  assumed 300 claims a month that is €0.043 instead of €0.035 a month; irrelevant next to one
+  error.
+
+### Checkpoint 2 summary
+
+**What I changed:** prompt v1 → v2 (third label + number rule), and the test set from 15
+self-written claims to 33 (18 copied word for word from real Gemini output).
+**Did it work?** Yes on the target failure (#11 fixed, 15/15 on my own set, 0 new errors), no on
+real AI output (16/18 before and after). **Measured:** v2 31/33 (93.9%) on 33 claims × 2 runs,
+0 F6, 0 dangerous misses, `gemini-3.1-flash-lite`, 29 Nov 2026.
+**Failure that would matter most now:** none of the 33 produced a dangerous miss; the
+remaining errors are over-flags and a fragment. The risk I cannot measure with this set is a
+false claim written in general words with no number, the kind neither prompt is built to catch.
+**What I'd change next:** add real claims written in vague language (no numbers) to test that
+risk, and pin the model version string instead of the alias, because Google re-routes names.
+
+## Fablab probe — update (Week 8)
+
+The plan above said 3D printer; I switched to the **laser cutter**, because a flat stand cut
+from one sheet is faster to make and easier to change than a print.
+
+- **Session:** visited the Artevelde Fablab (Campus Kantienberg) with a classmate on
+  **Thursday 26 November 2026** and cut the stand from 3 mm plywood.
+- **Artifact:** "The Human Kickstand": the phone leans on a tilted back plate, and a small
+  wooden figure behind it holds the plate up. Without the figure, the plate falls over.
+  Engraved on the front lip: "LOOKS RIGHT." On the base: "STILL NEEDS A HUMAN." It is my Build's
+  finding in physical form: the label on its own does not hold anything up.
+- **What happened:** the parts slot into the base and the phone sits in it as intended. The
+  laser left burrs on the edges, so the parts still need sanding and gluing before the stand
+  is finished. One thing I learned on the way: the editing software imported my SVG at about
+  88% of its real size, so every part had to be scaled back to 100% before cutting; without
+  that check the phone would not have fitted.
+- **Still to do:** finish the stand and use it on my desk while running the claim check, then
+  log the deployment observation (does a visible, always-open tool actually get used?).
