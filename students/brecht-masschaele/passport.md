@@ -1,11 +1,5 @@
 # Skills Passport — Brecht Masschaele
 
-> **How to commit (two separate commits):**
-> 1. Paste only the *Checkpoint 1* section → commit message `Skills Passport: Checkpoint 1`
-> 2. Paste the full file → commit message `Skills Passport: Checkpoint 2` → push
->
-> The ratings are a proposal. Change any you don't recognise: it's your self-assessment.
-
 **My Build:** the **INT & BAP Coordination Hub**. Claude turns the semester worklist and the official process documents into one hub for coordinators, plus status overviews, email drafts for coaches and students, and personalised BAP rubrics.
 
 ---
