@@ -42,7 +42,7 @@
 | Cost literacy | 🟢 | 🟢 | — |
 | Capability skepticism | 🟡 | 🟡 | Change 1 is designed against my failure types, but there's no measured run yet. Honest, not regression. |
 | Vendor claim detection | 🟢 | 🟢 | — |
-| Value quantification | 🟡 | 🟢 | I now count error cost by default, and it changed a verdict (Northwind). |
+| Value quantification | 🟡 | 🟢 | -|
 
 **Reflection** [ ] rewrite in your own words
 > In Week 1 I asked "what does a call cost?"; now I ask "what does a mistake cost, and who pays it?". For my hub, the model costs me a few euros a month and its mistakes hundreds. The biggest change is that I now design the smallest version that can prove itself, instead of the version I'd like to have.
