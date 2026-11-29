@@ -97,3 +97,43 @@ AI use: Gemini assisted with the original coursework. ChatGPT helped structure t
 - I retained my historical V1 failure rate of 3 out of 20 outputs, or 15%, separately from this V2 run.
 
 AI use: I executed the API request in Hoppscotch and captured the response and usage evidence. ChatGPT helped prepare the request from my existing prompt and test set, classify the result, check the calculation and structure this log entry.
+
+
+## Week 7 — measured local and cloud comparison, 29 November 2026
+
+I installed Ollama on my MacBook Air and downloaded Qwen2.5 3B, model ID `357c53fb659c`. I ran the same V2 prompt text and ten original synthetic emails twice on each model, using separate requests. My Python scripts used localhost `127.0.0.1:11434/api/generate` for Qwen and Google's Gemini API `v1beta/models/gemini-3.1-flash-lite:generateContent` for Gemini. I saved the raw results in local_results.json and cloud_results.json and retained the scripts. The cloud script inserted six seconds between requests; these waits are excluded from latency. No real customer emails were used.
+
+I scored the four fields against the existing test set, accepting equivalent wording, translated city names, case and comma spacing, but requiring kg units, facility details and the requested bullet format. Input 9's original expected answer includes supplier context; I retained it rather than changing the test after seeing results. It is stricter than the V2 instruction to capture the immediate origin. I separately counted content-only passes to show the impact of formatting.
+
+| Input | Qwen runs 1 / 2 | Gemini runs 1 / 2 | Observed issues |
+|---|---|---|---|
+| 1 | Fail / Fail | Fail / Fail | Both omit Vienna warehouse; Qwen also omits kg |
+| 2 | Fail / Fail | Pass / Pass | Qwen omits kg |
+| 3 | Pass / Pass | Pass / Pass | Hambourg is equivalent to Hamburg |
+| 4 | Fail / Fail | Pass / Fail | Qwen omits kg both times; both lose facility details on run 2 |
+| 5 | Pass / Pass | Pass / Pass | Both correctly avoid inventing weight |
+| 6 | Fail / Pass | Fail / Timeout | Qwen run 1 omits kg; Gemini run 1 contains all fields but no bullets |
+| 7 | Fail / Fail | Pass / Timeout | Qwen omits kg |
+| 8 | Fail / Fail | Fail / Pass | Qwen omits kg and run 2 loses facilities; Gemini run 1 loses facilities |
+| 9 | Fail / Fail | Fail / Fail | Qwen selects Valencia instead of Madrid and omits kg; Gemini selects Madrid but loses hub and supplier context |
+| 10 | Fail / Fail | Fail / Fail | Qwen omits cargo and partner site; Gemini retains cargo but omits partner site |
+
+| Metric | Qwen | Gemini |
+|---|---:|---:|
+| Attempts / returned | 20 / 20 | 20 / 18 |
+| Strict passes | 5/20 = 25% | 9/20 = 45% |
+| Content-only passes | 5/20 = 25% | 10/20 = 50% |
+| Both repetitions pass, strict | 2/10 | 3/10 |
+| Strict passes among returned | 5/20 | 9/18 |
+| Mean completed request time | 0.874 s | 2.005 s |
+| Median completed request time | 0.771 s | 0.769 s |
+| Recorded input / output tokens | 8944 / 562 | 7861 / 481 |
+| API fee | €0 | €0.00247181 estimated for returned requests |
+
+I classified missing details as F3, missing kg or required bullets as F4, and differing outcomes between repetitions as F6. Qwen's wrong current pickup city on input 9 is a wrong-field extraction, not an invented city: Valencia was in the email but was not the current pickup. The two Gemini read timeouts are availability failures, separate from model-output errors; their cause is not established. I counted them as unsuccessful attempts, not as incorrect returned answers.
+
+I used the Week 6 course price snapshot of 7 September 2026: $0.25 per million input tokens and $1.50 per million output tokens, with €0.92 per dollar. Estimated Gemini cost = (7861 × 0.25 + 481 × 1.50) / 1,000,000 × 0.92 = €0.00247181. I do not have an invoice or usage for timed-out calls. Local API fees are zero, but electricity, hardware and maintenance are not measured. The local requests went to my Mac's Ollama process; cloud requests went to Google. The exact processing region and account data-retention tier remain unverified.
+
+My local test shows that I can switch the model endpoint, but not that I can safely replace the hosted model in production. Qwen omitted kg on 13 outputs and twice selected the wrong pickup city. Gemini preserved kg on all returned weight-bearing outputs but omitted facilities and had two timeouts. I would keep the prompt, test set, output schema and validation outside the vendor, use deterministic weight validation, and require human review for ambiguous routing and missing details. I would not use either model for autonomous bookings. The older 85% V1 result is historical and not directly comparable because the earlier model identity was not recorded and the prompt differs.
+
+AI use: I installed and ran Ollama, executed both Python scripts on my MacBook and saved and supplied the raw result files. ChatGPT prepared the scripts using my existing prompt and test emails, helped score the outputs, calculate costs and write this log entry. The 40 attempts are actual runs, not simulated results.
