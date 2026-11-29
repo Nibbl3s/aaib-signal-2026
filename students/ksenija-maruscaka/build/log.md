@@ -49,3 +49,17 @@ The original Week 2 record above remains unchanged. It covers **12 student-writt
 **Next test (not yet run):** precommit 10–15 anonymized real public reviews and expected labels; run v1 twice, record all outputs; commit a changed v2 prompt and prediction; test v2 twice against the *same* reviews; compare results without deleting any failures.
 
 **AI use (revision note, 29 November 2026):** ChatGPT helped me inspect and explain the earlier log. I checked the original 12 rows and failure codes myself. No new experiment is claimed in this note.
+## Week 7 — Local vs Cloud Model Test (20 November 2026)
+
+I tested my original 12 customer reviews twice using local Llama 3.2 (Ollama) and cloud Gemini 3.1 Flash-Lite.
+
+- **Local Llama:** 9/12 reviews passed both runs (75%). There were 19 correct answers out of 24 calls.
+- **Cloud Gemini:** 5/12 reviews passed both runs (41.7%). There were 12 correct answers out of 16 completed calls; 8 additional calls failed with HTTP 429 rate-limit errors.
+- **Costs:** Llama had no per-call API fee. The calculated Gemini paid-tier API equivalent was $0.00035575.
+- **Data location:** Llama processed reviews locally; Gemini sent the reviews to Google's servers.
+
+Rate-limit errors are availability failures, not incorrect classification answers.
+
+**Full raw results:** [Week 7 test results CSV](week7-real-test-results.csv)
+
+**AI use:** ChatGPT helped me organize the comparison. I ran both models on my computer and recorded the actual outputs.
