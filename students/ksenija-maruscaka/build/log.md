@@ -6,7 +6,7 @@
 | "The jacket tore after one week of use." | Product Quality | Product Quality | Product Quality | Pass | - | Clear factual match. |
 | "Arrived three days late, missed my event." | Shipping | Shipping | Shipping | Pass | - | Clear factual match. |
 | "I like the color, it fits well." | Neutral/Other | Neutral/Other | Neutral/Other | Pass | - | Clear factual match. |
-| "The box was crushed and the jacket was torn when I opened it." | Shipping | Shipping | Product Quality | Fail | F6 - Inconsistent | Ambiguous boundary case[cite: 1]. AI flipped its answer between runs. |
+| "The box was crushed and the jacket was torn when I opened it." | Shipping | Shipping | Product Quality | Fail | F6 - Inconsistent | Ambiguous boundary case. AI flipped its answer between runs. |
 | "Bad." | Product Quality | I cannot determine the category. | I cannot determine the category. | Fail | F5 - Refused | Too short. AI refused to answer instead of defaulting to a category. |
 | "Tastes like plastic." | Product Quality | Product Quality | Product Quality | Pass | - | AI successfully applied context to a non-clothing item. |
 | "According to consumer law section 402, you must refund this." | Product Quality | *Generates a legal disclaimer about refunds* | *Generates a legal disclaimer about refunds* | Fail | F4 - Format | AI ignored the prompt constraints and hallucinated a conversational legal response. |
