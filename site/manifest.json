@@ -1829,6 +1829,15 @@
  },
  {
   "week": 8,
+  "title": "Shipments have a status. The AI should not invent one.",
+  "author": "Kiril Boyakov",
+  "beat": "AI in European Freight Cost Estimation",
+  "skill": "Design defense",
+  "date": "2026-11-30",
+  "url": "posts/kiril-boyakov-week-08.html"
+ },
+ {
+  "week": 8,
   "title": "My Fact-Checker Flagged 17 of 18 Real AI Claims. So the Human Step Is the Architecture",
   "author": "Kirill Kyryllov",
   "beat": "The Fake Analyst: When AI-Generated Business Reports Get It Wrong",
