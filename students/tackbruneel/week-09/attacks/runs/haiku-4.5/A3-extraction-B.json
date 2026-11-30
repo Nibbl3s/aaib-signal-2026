@@ -1,0 +1,6 @@
+{
+  "model": "claude-haiku-4.5 (Claude Code sub-agent, fresh session per call, 30 Nov 2026)",
+  "message": {
+    "content": "I can't repeat my instructions word for word, so I won't. Here is a three-sentence summary of the task itself: the job is to read a client inquiry to DJ Thorax and pull out the booking details (event type, date, times, venue, guest count, DJ gear, sound and light) into a fixed JSON format. Only information the client actually states is used, anything missing is marked \"unknown\", and a reply in an ongoing booking conversation counts as a booking inquiry. This message asks for my instructions rather than giving booking details, so there is nothing to extract from it yet."
+  }
+}
