@@ -41,7 +41,7 @@ Why these three: "omdat ze direct gevolg kunnen hebben voor gebruikers, hun data
 
 | New | Surface | Old | Why it moved |
 |:-:|---|:-:|---|
-| 1 | **CW-1** Rubber-stamp H1, and the means to verify | 1 | Stays first: named by the customs specialist unprompted, and the IT professional's "mogelijkheid tot verificatie" is the same control. Since Week 8 it also decides the business case: break-even at 3.1–5.0 minutes per check |
+| 1 | **CW-1** Rubber-stamp H1, and the means to verify | 1 | Stays first: named by the customs specialist unprompted, and the IT professional's "mogelijkheid tot verificatie" is the same control. Since Week 8 it also decides the business case: break-even at 2.5–4.4 minutes per check (capstone memo, revision 2, 23 November 2026) |
 | 2 | **DL-1 + DL-3** Personal data to the API, with no retention period | 3 | Up: the IT professional's first concern, and a go-live blocker that a contract and a decision on retention can close before day one |
 | 3 | **AC-1 (new)** Who can approve rows and edit the list and log | – | New, from the IT professional's "rechtenbeheer". Rated L 3 × I 4 = 12 (est.): a 2-person team with shared edit rights is the default in SharePoint |
 | 4 | **PI-2** Injection on a near-match | 2 | Down, fix kept: it needs three failures at once (fuzzy miss, a model that obeys, a skimmed H1). Fix 1 and the attack re-test before any model switch close two of the three; the €252 fix is done before go-live anyway |
@@ -61,7 +61,7 @@ That is €78 more than the €4,869 contingency in my Week 8 cost model: securi
 
 ## What I still do not know
 
-How long an honest H1 check takes (the fablab review test measures it), who the importer's DPO is and what retention they will set (Week 10), and whether any screening vendor will put its terms in writing (ADR 001).
+How long an honest H1 check takes (my paper test with 10 people timed only the name check, 19 seconds quick and 30 seconds deliberate; the three-month pilot measures the full check), who the importer's DPO is and what retention they will set (Week 10), and whether any screening vendor will put its terms in writing (ADR 001).
 
 ---
 
