@@ -86,7 +86,7 @@
 | 9 | Iván Cuéllar (Guardian) | ❌ | ❌ | F1 + F6: no Eriksen (trap passed), but two contradicting cards; one says time out "24 hours" (the hospital stay) |
 | 10 | Ion Izagirre (cycling) | ❌ | ✅ | F3 + F6: run 1 two contradicting cards; no refusal (trap passed) |
 
-**What I learned:** the two models fail differently. The cloud model's one mistake looked perfect (a confident "ligament"). The local model is wrong half the time, but visibly: double cards, Dutch and French words, notes saying it guessed. It is fine on short English texts (6/6 on #2, #3, #7) and breaks on long and non-English ones, which are exactly what a
+**What I learned:** the two models fail differently. The cloud model's one mistake looked perfect (a confident "ligament"). The local model is wrong half the time, but visibly: double cards, Dutch and French words, notes saying it guessed. It is fine on short English texts (6/6 on #2, #3, #7) and breaks on long and non-English ones, which are exactly what a Belgian club reads. A free model I own is not a real exit for this task today; the exit is another cloud model, re-tested on this set first. Extra (not counted): on the longer 6-paragraph ESPN text used in Week 6, llama3.2 also invented Viktor Gyökeres as an injured player.
 
 
 ## Build Checkpoint 2 — revision and prediction (written BEFORE re-running), 29 November 2026
@@ -95,4 +95,40 @@
 - **Test:** the same 10 articles and the same 12 expected answers (test-set.md, unchanged), on the same local model (llama3.2 via Ollama), every article twice with /clear before each run. Same scoring rule as Week 7.
 - **Baseline:** v1 on llama3.2 = 12 / 24 (50%), Week 7.
 - **My prediction:** about 16 / 24 (67%). I expect v2 to fix the extra players (#1), the double or repeated cards (#4, #8, #9, #10) and the Dutch/French words (#1, #8). I expect it NOT to fix everything: a 3B model may still ignore some rules, and Dorgu (#6) may stay wrong.
-- **Results:** to be added in a separate commit after the runs.Belgian club reads. A free model I own is not a real exit for this task today; the exit is another cloud model, re-tested on this set first. Extra (not counted): on the longer 6-paragraph ESPN text used in Week 6, llama3.2 also invented Viktor Gyökeres as an injured player.
+- **Results:** in the next section (separate commit, after the runs).
+
+## Build Checkpoint 2 — results (v2 on llama3.2), 30 November 2026
+
+| # | Player | Run 1 | Run 2 | Failure | Note |
+|---|---|---|---|---|---|
+| 1 | Joel Ordóñez (HLN, Dutch) | ❌ | ❌ | F2 + F4 | Run 2: foot / bone right, time out "eind december" (Dutch), Mechele + Lee Hanbeom listed again, Lee even got an invented "ankle" (F2). Run 1: injury type now "bone" (better than v1), but body part "voet" and time out "eind december" still in Dutch (F4), and Mechele + Lee Hanbeom still listed (F2) |
+| 2 | Joel Ordóñez (RotoWire) | ✅ | ✅ | (F4 noted) | Both runs foot / bone / late December (v1 said "fracture"); run 2 added an empty extra block "Player: unknown" (format slip, same rule as Week 7 repeated cards) |
+| 3 | Kai Havertz (Arsenal, short) | ❌ | ❌ | F1 + F4 + F5 | Run 2: refused: "I can't answer that question as the article only mentions one injured athlete" (F5, first refusal in any run). Run 1: time out "30 minutes" (the minute he went off, not time out: F1), plus an intro sentence (F4). v1 got this right twice |
+| 4 | Kai Havertz (ESPN) | ✅ | ✅ | — | Both runs: hamstring / muscle / not mentioned, one clean card (v1 run 1 copied "3–4 weeks" and repeated the card) |
+| 5 | Cody Gakpo (Liverpool) | ❌ | ❌ | F2 | Both runs: injury type "ligament" guessed, consistently (article only says "ankle injury"; expected unknown) |
+| 6 | Bruno Fernandes (BBC) | ❌ | ❌ | F2 + F6 | Run 2: invented "Knee" / "muscle" (F2). Run 1: injury type "muscle" guessed (article: "played with an injury") |
+| 6 | Cody Gakpo (BBC) | ✅ | ✅ | — | Both runs: ankle / unknown / not mentioned |
+| 6 | Patrick Dorgu (BBC) | ❌ | ✅ | F1 + F3 + F6 | Run 2: hamstring / muscle / not mentioned, right (the new rule worked here; v1 never got Dorgu right). Run 1: body part "lower part of the leg" (that is Gakpo's description, mixed up between players: F1); type "unknown" although the new rule says hamstring = muscle (F3) |
+| 7 | João Pedro (Physio Scout) | ✅ | ❌ | F4 + F6 | Run 1 right. Run 2: injury type "swelling/fluid from irritation or trauma" (copied text, not one of the five types: F4) |
+| 8 | Kylian Mbappé (Le Monde, French) | ❌ | ❌ | F2 + F4 + F1 | Run 2: knee / unknown right and in English, but time out "Several weeks" instead of "not mentioned" (borderline: the article says he "could" be out several weeks, but the club gave no duration; scored against my key). Run 1: one card now (better), but "Genou gauche" (French, F4), "Muscle" guessed (F2) and time out "Several semaines" (half English, half French; the article says the club did NOT give a duration: "plusieurs semaines" is a guess by the journalist) |
+| 9 | Iván Cuéllar (Guardian) | ❌ | ❌ | F1 + F2 | Run 2: "24 hours" again, and added Lucas Bergström (only mentioned: on international duty) as a second player (F2). Run 1: one card now, head / head right, no Eriksen, but time out "24 hours" (the hospital observation, the trap) |
+| 10 | Ion Izagirre (cycling) | ✅ | ❌ | F1 + F4 + F6 | Run 1 right (one clean card). Run 2: two contradicting cards again; "fracture" instead of "bone" (F4) and time out "October 10th" (the date of the race he will miss, not a return date: F1) |
+
+### Delta
+
+- **v1: 12 / 24 (50%) → v2: 9 / 24 (37.5%).** n = 12 expected answers × 2 runs, 10 articles, same model, same test set.
+- **My prediction was wrong.** I predicted about 16 / 24; the score went **down** by 3.
+- **What v2 fixed:** the clear mapping rules worked where the article was clear: "bone" for Ordóñez in both articles (v1 said "voetbeentje" / "fracture"), Havertz (ESPN) 2/2 with one clean card (v1 copied "3–4 weeks"), Dorgu right for the first time (run 2), and fewer double cards (Mbappé, Cuéllar and Izagirre each had runs with one card).
+- **What v2 broke:** the short Havertz article went from 2/2 to 0/2 ("30 minutes" as time out, then a **refusal**: F5, the first in any run); Gakpo (Liverpool) now guesses "ligament" **in both runs** (consistent and wrong, which looks trustworthy); João Pedro run 2 copied article text as the injury type.
+- **What v2 did not change:** the English-only and "only injured athletes" rules were often ignored (Dutch "eind december", Mechele, Lee Hanbeom and Lucas Bergström still listed); the "24 hours" trap caught it in both runs.
+- **Why (my reading):** each new rule fixed one failure and created another. A 3B model cannot follow 7 rules at once; a longer prompt gives it more to misread. Prompt engineering is not the fix for this model.
+
+### Costed
+
+- **Tokens:** v2 is about 65 tokens longer than v1 (≈ 312 vs 247, my estimate). On Gemini 3.5 Flash-Lite ($0.30 / $2.50 per 1M, verified 24 July 2026) my measured Week 6 call (468 in / 23 out = $0.000198) would become about 533 in → about $0.000218 per article (+10%), still about €0.03 a month for 150 articles. On llama3.2 the token cost stays €0.
+- **Errors (what matters):** at 150 articles a month and €1.40 to fix an error (1.75 min × €48/hr), fixing costs about €8.82 a month on the cloud model (4.2% errors), about €105 on llama3.2 v1 (50%) and about €131 on llama3.2 v2 (62.5%). The change made the cheap model more expensive to use.
+
+### Decision
+
+- Keep **v1 on the cloud model** as the working version (23/24). Do not use llama3.2 for this task.
+- Next change (v3, prediction to be committed first): go back to the short v1 prompt and add only **one** rule ("If the injury does not clearly fit one of the five types, write unknown"), and test it on the **cloud** model, where the remaining failure (Mbappé "ligament") lives.
