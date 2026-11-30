@@ -49,6 +49,5 @@
 | Vendor claim detection | 🟢 | 🟢 | — |
 | Value quantification | 🟡 | 🟢 | I now count error cost by default, and for the Coach Hub it's larger than any AI bill. |
 
-**Reflection** [ ] rewrite in your own words
-> In Week 1 I asked "what does a call cost?"; now I ask "what does a mistake cost, and who pays it?". For the Coach Hub, every route was decided by error rate, data and who maintains it, never by the token price. The biggest change is that I now design the smallest version that can prove itself, instead of the version I'd like to have.
+**Reflection** [I had no idea in week 1. Now I know licences and tokens are not the only parameters. We should explore what can be done with the built-in tools and build what we don't have yet. We should also make sure it is 'hit by a bus'-proof. If the builder disappears, the organisation/institution must be able to recover everything. This course is a struggle, and the learning is the reward of my struggles. It happens overnight. When nobody is watching. But the fact is, I now understand what people are talking about when they discuss AI challenges. That's something :-) In Week 1 I asked "what does a call cost?"; now I ask "what does a mistake cost, and who pays it?". For the Coach Hub, every route was decided by error rate, data and who maintains it, never by the token price. The biggest change is that I now design the smallest version that can prove itself, instead of the version I'd like to have.] 
 
