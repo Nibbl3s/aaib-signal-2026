@@ -599,3 +599,13 @@ Previous 404/503 availability problems are documented separately; no usage was r
 Prompt v1, ten existing inputs, two fresh requests per input. Llama 3.2 3B ran on this Mac with llama.cpp in CPU mode after Ollama's Metal initialization failed. **2/20** strict passes and **8/20** correct labels. The ROAD test changed labels across repetitions; service lists were repeatedly misread as single multimodal journeys. External API cost for the local runs was €0. The fresh Gemini requests stopped with HTTP 403 or 401 before producing model responses. The earlier cloud baseline and measured single Gemini call are described separately in the comparison memo.
 
 [Case-by-case results](../week-07-evidence/local-results.md) · [Comparison memo](../week-07-evidence/benchmark-notes.md)
+
+## Week 8 — Build Checkpoint 2, 2026-11-30
+
+Prompt v2 adds checks for separate service options, rail-only services, explicit mode names and exact source quotations. Prediction recorded before the run: at least 8/20 strict passes and 12/20 correct labels.
+
+Same local Llama weights, same 10 inputs repeated twice, same strict criteria. Result: **4/20 strict passes, up from 2/20**, and **10/20 correct mode labels, up from 8/20**. Both prediction targets were missed. Service lists and rail-only examples still produced incorrect multimodal labels. Exact quotation also remained a problem. The change was informed by the test cases, so this is an in-set improvement.
+
+20 completed runs, 43.62 seconds combined, €0 external inference fees. Inference electricity estimate at an assumed 50 W and €0.30/kWh: €0.00018. No energy meter or physical deployment result is claimed. The integration sketch keeps the classifier in offline evaluation.
+
+[Prediction](../week-08-evidence/build-prediction.md) · [Exact v2 prompt](../week-08-evidence/build-prompt-v2.md) · [Scored retest and costs](../week-08-evidence/build-checkpoint.md)
