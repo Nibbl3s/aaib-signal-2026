@@ -6,7 +6,7 @@ beat: "AI as a retail investor's research desk"
 skill: "Attack surface thinking"
 date: 2026-11-30
 ---
-In my beat a wrong label costs money: a rumour shown as a fact can end up in a client's trade. And the text my news desk reads is written by strangers, because anyone can publish a press release or an X post. Last week I defended this design to a board, and this week I attacked it.
+In my beat a wrong label costs money: a rumour shown as a fact can end up in a client's trade. And the text my news desk reads is written by strangers, because anyone can publish a press release or an X post. Last week I designed this desk and priced it, and this week I attacked it.
 
 ## The Architecture
 
