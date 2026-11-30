@@ -24,11 +24,35 @@ with a post. In Week 12 you will open this file's history and see three versions
 
 ## Checkpoint 2 — end of Week 8
 
-| 5 | Market mechanism thinking | — | |
-| 6 | Cost projection | — | |
-| 7 | Lock-in detection | — | |
-| 8 | Integration & architecture design | — | |
-| 9 | Attack surface thinking | — | |
+**My Build**
+- **What it can do now:** the same job as in Week 4, now measured on three models: 23/24 on the cloud model (ChatGPT, Week 2), confirmed through the Gemini API at $0.000198 per article (Week 6).
+- **What it can't do yet:** run on a small model I own: llama3.2 scored 12/24 with prompt v1 and 9/24 with v2, and it still guesses on injuries that do not fit my categories.
+- **The number that proves it:** my v2 prompt (seven new rules, prediction committed before the runs) took llama3.2 from 12/24 down to 9/24, the opposite of my prediction of 16/24.
+
+**Compared with Week 4:** the "can do" line did not change; the "can't do" line got more precise. In Week 4 I only knew one failure on one model; now I know which model, which prompt and which kind of article breaks it.
+
+### Re-rating Checkpoint 1
+
+| # | Skill | Week 4 | Now | Evidence |
+|---|-------|--------|-----|----------|
+| 1 | Cost literacy | 🟡 | 🟢 | In Week 6 I read the usage object of my own API call (468 in / 23 out) and calculated $0.000198 per article myself, including the per-million conversion. |
+| 2 | Capability skepticism | 🟢 | 🟢 | I ran the same test set on a second model and a second prompt, and found that more rules made the small model worse (12/24 → 9/24). |
+| 3 | Vendor claim detection | 🟡 | 🟡 | I found the line "export may be limited" in svexa's own terms, but I have still not asked Zone7 for its false-alarm rate, so my main claim check is unfinished. |
+| 4 | Value quantification | 🟢 | 🟡 | My €760 value still rests on an estimated 150 articles a month that I have never counted; the teacher pointed this out and he is right. |
+
+### New skills
+
+| # | Skill | Rating | Evidence |
+|---|-------|--------|----------|
+| 5 | Market mechanism thinking | 🟡 | My GEO audit gave Zone7 11/18 with evidence for every row, but I labelled it AI-Present where the course scale says AI-Marginal; I should have kept the label and argued the exception. |
+| 6 | Cost projection | 🟢 | I projected my tool from 10 to 10,000 users from my own measured call and found the break point in the error rate (about 19%), not in the token price. |
+| 7 | Lock-in detection | 🟢 | I scored my own stack (5/15) and Club Brugge + Zone7 (8/15) from the real terms of service, and tested my exit model on my own test set (50% vs 96%). |
+| 8 | Integration & architecture design | 🟡 | I designed Northwind's email assistant in five layers with my team and Club Brugge's injury desk on my own, but my EU AI Act answer ("may be high-risk, needs a legal check") is still a question, not a decision. |
+| 9 | Attack surface thinking | 🔴 | Not practised yet (Week 9); so far I have only named the weakest point of my design: staff who stop checking the AI's confident answers. |
+
+### Reflection
+
+In Week 1 I thought the question about AI was "how much does it cost?". Now I first ask "how does it fail, and who notices?": my cheapest model was the most expensive one once I counted the errors, and my extra rules made it worse. I trust a number only when I can say where it came from and on how many tests.
 
 ## Checkpoint 3 — end of Week 12
 
