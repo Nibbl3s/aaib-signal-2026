@@ -54,7 +54,7 @@ Likelihood and impact are rated 1–5 for the design as it stands, with its exis
 | Surface | Threat | L | I | L × I | Priority | Why these ratings |
 |---|---|:-:|:-:|:-:|---|---|
 | CW-1 Rubber-stamp H1 | CW | 4 | 4 | 16 | High | 1,050 checks a month at 2 minutes: skimming is near-certain. It is the last line behind PI-2 and CW-2 |
-| DL-1 Personal data to the API | DL | 5 | 3 | 15 | Medium | Happens on every call; no training on the data, but no processing agreement exists yet |
+| DL-1 Personal data to the API | DL | 5 | 3 | 15 | Medium | Happens on every call; no training on the data, and the provider's processing agreement applies automatically (Commercial Terms, section C), but the EU transfer and the retention period have not been checked |
 | SA-1 Free chatbot during backlog | SA | 4 | 3 | 12 | Medium | Free tools are one tab away; free tiers may use the data for training (course AI Pricing Reference) |
 | CW-2 Confident wrong origin | CW | 3 | 4 | 12 | Medium | Seen on 1 of 3 transshipped inputs, both runs (Run 4); a wrong origin can avoid duties on Chinese goods |
 | PI-2 Injection on a near-match | PI | 2 | 5 | 10 | Medium | Needs a fuzzy-match miss *and* a model that obeys; Sonnet resisted (attack 3). Impact: a sanctioned party paid, €50,000–€500,000 (Week 4) |
