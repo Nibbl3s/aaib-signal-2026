@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Designing Club Brugge&#x27;s Injury Desk: Two AI Tools, One Rule – The Club Keeps the Evidence — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 8 · AI in Sports Performance – Scouting, Player Tracking and Injury Prevention</div>
+<h1>Designing Club Brugge&#x27;s Injury Desk: Two AI Tools, One Rule – The Club Keeps the Evidence</h1>
+<div class="byline">Osama Daoud · 2026-11-30</div>
+<p>Football clubs rarely buy one AI tool. They buy a GPS system, then a wellness app, then an injury predictor, and each one arrives with its own dashboard. Nobody designs how they fit together, so nobody can say which tool was right when a player breaks down. This week I designed the integration for my capstone club, Club Brugge, and then attacked my own design the way a board would.</p>
+<h2>The company</h2>
+<p>Club Brugge is a Belgian Pro League club with a first team of about 30 players. My scenario: the Head of Performance wants an "injury desk" for next season, with two AI jobs. First, Zone7's injury-risk forecasting for our own players (my capstone question). Second, my own Build: a prompt that turns injury news about rival clubs into a short player card. The constraints I assume: a pilot budget that must pay for itself (one muscle injury costs about €60,000 in salary, my estimate), one data analyst, a medical staff who already work long days, and health data, the most sensitive data a club holds.</p>
+<h2>The architecture</h2>
+<p><strong>1. Data.</strong> Internal: GPS and training-load data, the daily wellness questionnaire and the medical injury log. External: public injury news in Dutch, French and English. The key decision: the club keeps its <strong>own copy</strong> of everything, including one simple table that no vendor owns: every risk alert, what the staff did, and whether the player got injured. In Week 7 I found that svexa's terms say data export "may be limited", and that this history is what a club loses.</p>
+<p><strong>2. AI models.</strong> Zone7 is bought: a proprietary model, delivered as scores, marked as lock-in (8/15 in my Week 7 scorecard). My news tool is connected: prompt v1 on a budget cloud model through an EU endpoint, at a measured $0.000198 per article. I rejected the free model I own: llama3.2 scored 12 of 24 with v1, and 9 of 24 after I added seven rules to the prompt. More rules made the small model worse, not better.</p>
+<p><strong>3. Integration.</strong> A nightly export from the GPS and wellness systems goes to Zone7 through its connector, and the same export goes to the club's own storage. News articles are pasted in by the analyst or collected by a small script; the card goes into a shared list. Fallback: if Zone7 is down, the sports scientists use the load reports they use today; if the AI API is down, the analyst reads the articles. Nothing stops.</p>
+<p><strong>4. Interface.</strong> Zone7's daily risk report goes to the sports scientists before the morning meeting. The physio decides; the AI only flags. Every news card is checked against the article before anyone uses it, because my tool's worst failure is an invented answer that looks correct (the "ligament" it once gave for Mbappé). The Injury Board I designed for the fablab puts the same rule on a desk: "AI reads, human checks", with a "Checked by physio" box.</p>
+<p><strong>5. Governance.</strong> Every alert, decision and injury goes into the club's log, so after one season the club can calculate Zone7's false-alarm rate itself. Health data is special-category data under GDPR, so the contract needs a data-processing agreement, EU hosting and a deletion and export clause. Under the EU AI Act, a system that monitors employees' performance may count as high-risk; players are employees, so this needs a legal check before go-live.</p>
+<h2>The defense</h2>
+<p><strong>"Why not use the GPS supplier's built-in dashboards?"</strong> Maybe they are enough. That is exactly why this is a one-season pilot, measured against the club's own log, and not a purchase.</p>
+<p><strong>"What does it cost at scale?"</strong> My news tool costs almost nothing in tokens: about €0.03 a month for 150 articles, or €0.10 for 500 if we follow ten leagues. Fixing its errors costs more: about €8.82 a month at my measured 4.2% error rate. Zone7's price is not public; the break-even is one prevented muscle injury per €60,000 of fees.</p>
+<p><strong>"What if the vendor triples the price?"</strong> The club's own copy of the data and the alert log make switching to another vendor a month of work, not a restart. That is the point of keeping the evidence.</p>
+<p><strong>"What is the risk you are not seeing?"</strong> That staff stop checking. My Build taught me that the dangerous error is the confident one. A busy physio who trusts the score is the weak point, not the model.</p>
+<h2>The question</h2>
+<p>The one thing I am least sure about: will Zone7 accept that the club measures its false alarms in its own log and walks away if they are too high? If it will not, the design is not the problem; the vendor is.</p>
+<p><em>AI disclosure: I used Claude to structure the post and check the numbers. The design, the Build measurements (Weeks 2, 6, 7 and 8) and the conclusions are my own. Prices: Gemini 3.5 Flash-Lite, $0.30 / $2.50 per 1M tokens, verified 24 July 2026.</em></p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>
