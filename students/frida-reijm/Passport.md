@@ -19,13 +19,35 @@ with a post. In Week 12 you will open this file's history and see three versions
 
 ## Checkpoint 2 — end of Week 8
 
+### Build reflection
+
+**What can my tool do now?**
+
+My Fashion Product Description Assistant can turn supplied product facts into a short webshop description. Prompt v2 is designed to use only the information provided and to return `NEEDS_REVIEW` for contradictory details or `INSUFFICIENT_INFORMATION` when there are not enough facts.
+
+**What can't it do yet?**
+
+I have not yet demonstrated that Prompt v2 improves the measured success rate on the same 12 test cases. I have also not completed the second-model comparison, so I cannot yet compare two models fairly. The tool still needs human review before product descriptions are published.
+
+**Which number proves where the Build stands?**
+
+The original Prompt v1 test achieved **8 successful outputs out of 12 (66.7%)**. This is my baseline, not a measured Prompt v2 result. One Gemini API call used **503 tokens** and had an estimated token cost of **$0.0002145**.
+
+Compared with Week 4, I now have a more specific prompt with explicit safeguards, a documented failure analysis and a measured API call. However, the improvement in quality still needs to be tested rather than assumed.
+
+### Skills self-assessment
+
 | # | Skill | Rating | Evidence |
 |---|-------|--------|----------|
-| 5 | Market mechanism thinking | — | |
-| 6 | Cost projection | — | |
-| 7 | Lock-in detection | — | |
-| 8 | Integration & architecture design | — | |
-| 9 | Attack surface thinking | — | |
+| 5 | Market mechanism thinking | 🟡 | In Week 5, I completed a preliminary GEO audit of LOAVIES using six criteria and assessed how AI-mediated product discovery could affect the brand. I identified that LOAVIES should improve machine-readable product information and independent online authority. Some technical checks and repeated AI-prompt tests were not completed, so parts of my assessment remain provisional. |
+| 6 | Cost projection | 🟡 | In Week 6, I measured a Gemini API call using 432 input tokens and 71 output tokens, then projected token costs at different usage levels from 100 to 100,000 calls per day. I also identified that token costs exclude human review, implementation and maintenance. I still need stronger evidence for real error-correction costs and actual usage. |
+| 7 | Lock-in detection | 🟡 | In Week 7, I created a lock-in scorecard for the proposed Omoda product-description use case. It scored 7/15, indicating moderate estimated lock-in risk. I proposed storing prompts and product data independently and using an abstraction layer, with an estimated migration effort of 40–80 engineering hours. These migration hours are a planning estimate, not a measured result. |
+| 8 | Integration & architecture design | 🔴 | I understand the basic build/buy/connect choices from Week 7 and recommended using an existing LLM API rather than building a proprietary model. However, I have not yet completed and tested a full five-layer architecture with data flows, integration, human review, fallback and governance. I need more practice turning the model choice into a complete, feasible system design. |
+| 9 | Attack surface thinking | 🔴 | I have not yet completed a structured attack-surface analysis of my Build. I need to identify how inputs could be manipulated, what data the tool exposes, and how failures or misuse could affect the business. This is an area for further practice. |
+
+### Reflection — How has my thinking about AI changed?
+
+At the start of Week 1, I mainly focused on what AI could produce and how much the model cost. I now understand that a useful AI solution also depends on evidence about its accuracy, the cost of errors, data control and the ability to switch providers. I have become more critical: I no longer assume that a fluent output is correct or that a low token price automatically makes a solution valuable.
 
 ## Checkpoint 3 — end of Week 12
 
