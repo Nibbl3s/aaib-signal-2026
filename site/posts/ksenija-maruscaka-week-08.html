@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A €50K Architecture for Customer-Review Intelligence: Design Before Automation — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 8 · AI in Marketing and Consumer Personalization</div>
+<h1>A €50K Architecture for Customer-Review Intelligence: Design Before Automation</h1>
+<div class="byline">Ksenija Maruscaka · 2026-11-29</div>
+<h2>A €50K Architecture for Customer-Review Intelligence: Design Before Automation</h2>
+<h2>The hook</h2>
+<p>A marketing team can classify reviews in seconds, but one confident wrong label can corrupt a marketing dashboard. A production system needs clear data flows, human approval and a fallback.</p>
+<h2>The company and the decision</h2>
+<p>My design is for <strong>Maison Nord</strong>, the <strong>fictional Belgian e-commerce retailer</strong> used in my Week 4 analysis. I assume 280 employees, customer feedback in Dutch, French, German and English, an existing Shopify-based review workflow, Microsoft Teams and Power BI licenses, and a <strong>€50,000 first-year ceiling</strong>. These are hypothetical inputs. The decision is narrow: automatically <strong>suggest</strong> one of three labels—<strong>Product Quality</strong>, <strong>Shipping</strong> or <strong>Neutral/Other</strong>—for incoming customer reviews. It will not send messages or set prices. Two developers have three months.</p>
+<h2>Five layers that fit together</h2>
+<p><strong>1. Data.</strong> A scheduled, read-only CSV export from the hypothetical Shopify reviews app lands in an <strong>EU-hosted, access-controlled staging database</strong>. The importer removes names, addresses, order identifiers and other personal details before a review is considered for AI processing. Reviews that cannot be safely minimized go to people without an external API call.</p>
+<p><strong>2. AI model.</strong> I propose <strong>Google Gemini 3.1 Flash-Lite</strong> as a <em>conditional</em> API choice, using the same classification task as my Build. Its published paid Standard text rates, checked on <strong>29 November 2026</strong>, are <strong>$0.25 per million input tokens</strong> and <strong>$1.50 per million output tokens</strong>. A privacy review must approve processing and any international transfers before live data is sent. <strong>(L)</strong> indicates provider lock-in. My Week 7 comparison showed why approval is essential: Gemini completed 16/24 calls because eight hit HTTP 429; that is not proof of production reliability.</p>
+<p><strong>3. Integration.</strong> A small Python job cleans imports, queues reviews, calls the model through a replaceable provider adapter, and accepts only the three allowed label strings. Failures or invalid outputs move to a <strong>manual queue</strong>; retries and daily spend are capped.</p>
+<p><strong>4. Interface.</strong> Reviewers work in <strong>existing Microsoft Teams</strong>, where they see the original permitted review text and suggested label <strong>before</strong> accepting or changing it. Only human-approved labels reach an aggregated <strong>Power BI</strong> report. Shopify, Teams and Power BI are <strong>(L)</strong> dependencies; approved labels remain exportable as CSV.</p>
+<p><strong>5. Governance.</strong> The company logs model version, prompt version, request status, suggested label, human correction and timestamps in restricted EU storage; raw content has a proposed 30-day retention limit, subject to the privacy review. Weekly NL/FR/DE/EN reviews monitor errors, rate limits and costs; my English-heavy Build does not establish four-language accuracy.</p>
+<h2>Cost and design defense</h2>
+<p>For budgeting, I assume <strong>120 input and 20 output tokens per call</strong> (a conservative planning mix, not my measured Week 6 call), an illustrative <strong>$1 = €0.92</strong>, and <strong>250 working days</strong>. One call costs <code>(120 × $0.25 + 20 × $1.50) / 1,000,000 × 0.92 = €0.0000552</code>. At an average <strong>300 reviews/day</strong>, API usage is about <strong>€4.14 per year</strong>. A full Year 1 budget includes <strong>€22,800 implementation</strong>, <strong>€1,440 EU infrastructure</strong>, <strong>€1,170 training</strong>, <strong>€12,500 human review/rework</strong>, <strong>€4.14 API</strong>, and <strong>15% contingency (€5,687.12)</strong>: <strong>€43,601.26 total</strong>. The sketch matches these costs.</p>
+<p>The €12,500 human cost assumes a <strong>10-second check of every label</strong>, plus <strong>30 seconds</strong> to correct a provisional <strong>4/12</strong> share, at <strong>€30/hour</strong>. That share is a stress proxy from <strong>12 written Week 2 tests</strong>, not measured Gemini production accuracy. At <strong>10,000 calls/day</strong>, modeled labor alone rises above <strong>€33,000/month</strong>, while token costs stay near <strong>€11/month</strong>. This is why a dashboard must show reviewer time, not just tokens.</p>
+<p>The board should also ask why not use built-in Shopify or Microsoft AI. I would test those options first against exportability, exact-category output and workflow fit; I have not verified that they meet all three. My own v1 Build passed only <strong>8/12 cases</strong> across two runs, including a dangerous confident <code>Shipping</code> guess for “Help me.” A validator catches invalid prose, <strong>not</strong> convincing wrong labels.</p>
+<p>A one-minute manual baseline would cost <strong>€37,500/year</strong> at 75,000 reviews, so this <strong>€43,601.26 first-year design does not yet beat manual work</strong> under the central assumptions. I therefore recommend a gated pilot, not automatic deployment. I would reconsider if pilot data invalidate these assumptions.</p>
+<p><strong>Question:</strong> Can a cheaper, existing review-management tool provide the same approved labels and audit trail without an external model?</p>
+<p><strong>AI use:</strong> ChatGPT helped me structure this design and check hypothetical arithmetic. My original Week 2 and Week 7 Build outcomes are separately documented; I have not claimed that this architecture was deployed or peer-approved.</p>
+<p><strong>Pricing source (checked 29 November 2026):</strong> https://ai.google.dev/gemini-api/docs/pricing</p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>

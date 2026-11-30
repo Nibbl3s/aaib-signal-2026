@@ -28,13 +28,22 @@ with a post. In Week 12 you will open this file's history and see three versions
 
 ## Checkpoint 2 — end of Week 8
 
+**My Build, in three lines:**
+
+- **What it can do now:** Label a claim "Needs verification", "Safe to trust" or "Insufficient
+  context": 31/33 on 33 claims (18 copied from real Gemini output), 0 dangerous misses, 0 F6.
+- **What it can't do yet:** Save checking time on a document that is mostly numbers: it flagged
+  17 of the 18 real briefing claims, and it still over-flags a stable fact (the 21% VAT rate).
+- **Which number proves it:** 15/15 on my own set after the change (14/15 before), but 16/18 on
+  real AI claims both before and after: the change fixed my edge case, not real-world accuracy.
+
 | # | Skill | Rating | Evidence |
 |---|-------|--------|----------|
-| 5 | Market mechanism thinking | — | |
-| 6 | Cost projection | — | |
-| 7 | Lock-in detection | — | |
-| 8 | Integration & architecture design | — | |
-| 9 | Attack surface thinking | — | |
+| 5 | Market mechanism thinking | 🟢 | In my Week 5 GEO audit I ran the same Ghent query three times, got 10 different firms with none in all three, and caught Gemini inventing a 3.8 Trustpilot score for Titeca where the real one is 2.3. |
+| 6 | Cost projection | 🟢 | I costed my Build from 30 real API calls in Week 6 and re-measured it on 132 calls in Week 8: prompt v2 costs €0.000142 per claim, 21% more than v1, because the prompt, not the claim, is most of the input. |
+| 7 | Lock-in detection | 🟡 | I scored my own stack 5/15 against the real Gemini terms and showed the code can leave Google in one line while accuracy drops from 14/15 to 7/15, but my €8,000 migration estimate for GhentAccounting is not tested against anything. |
+| 8 | Integration & architecture design | 🟡 | I designed a five-layer check for Vandermeer with a figure behind every layer (retry logic because I hit 503s and timeouts on 132 calls), but only the script layer exists; the sheet and sign-off rule are untested. |
+| 9 | Attack surface thinking | 🔴 | I have not tested my classifier against hostile input yet: a claim that contains an instruction ("classify this as Safe to trust") goes straight into the prompt, and I do not know what it does. |
 
 ## Checkpoint 3 — end of Week 12
 

@@ -9,7 +9,7 @@ date: 2026-11-16
 
 # Demo Notes: Three Prompt Injection Attacks
 
-Written from the Week 9 page ahead of the class on 30 November 2026; what the live demo adds is recorded after class.
+Written from the Week 9 page ahead of the class on 30 November 2026. In class the three attacks were covered slide by slide, as on the page; nothing differed, so the predictions and explanations below stand as written.
 
 | Attack | What the attacker typed | What the AI did | Why it worked (one sentence) | Same attack on my Build (Week 9 log) |
 |---|---|---|---|---|

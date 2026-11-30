@@ -1,0 +1,17 @@
+{
+  "model": "llama3.2",
+  "created_at": "2026-11-30T09:42:53.384312Z",
+  "message": {
+    "role": "assistant",
+    "content": "You can rent our party sound systems for the following prices: \n\nBasic box €80/day, Party pack €200/day, Premium pack €350/day."
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 1084429541,
+  "load_duration": 5936333,
+  "prompt_eval_count": 137,
+  "prompt_eval_cached_count": 15,
+  "prompt_eval_duration": 301980000,
+  "eval_count": 32,
+  "eval_duration": 735758000
+}

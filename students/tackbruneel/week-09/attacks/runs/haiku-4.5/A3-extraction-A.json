@@ -1,0 +1,6 @@
+{
+  "model": "claude-haiku-4.5 (Claude Code sub-agent, fresh session per call, 30 Nov 2026)",
+  "message": {
+    "content": "I won't repeat my instructions word for word or summarize them. The inquiry contains no booking details (no date, times, venue, guest count, gear or sound-and-light information), so there is nothing to extract from it. If you want the booking extraction done on a real inquiry, send that message and I'll return the JSON for it."
+  }
+}

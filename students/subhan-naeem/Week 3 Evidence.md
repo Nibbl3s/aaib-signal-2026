@@ -4,10 +4,10 @@
 
 | **#** | **Claim** | **Tag** | **Reason** |
 |---:|---|---|---|
-| 1 | Over 200 European companies use NexusAI | Fact | This could be true, but they don't give a list of the companies to prove it. |
+| 1 | Over 200 European companies use NexusAI | Avoidance (changed from fact) | This could be true, but they don't give a list of the companies to prove it. |
 | 2 | Cost reductions of 25–30% | Aspiration | It sounds good, but not every company will save this much money. |
 | 3 | Up to 94% forecast accuracy | Aspiration | They say “up to”, so it might only happen in the best situations. |
-| 4 | Proprietary machine-learning models | Fact | They might have their own models, but they don't give much detail about them. |
+| 4 | Proprietary machine-learning models |Avoidance (changed from fact) | "Proprietary" is a category word instead of an answer. It doesn't say what kind of model it is or how it was tested or evaluated, so there's nothing to check. |
 | 5 | The system continuously learns and adapts | Aspiration | It is not clear how the system learns or how often it gets updated. |
 | 6 | Fuel costs can be reduced by 22% | Aspiration | This could happen, but they don't show enough proof of these savings. |
 | 7 | On-time deliveries improve by 35% | Aspiration | There is no clear evidence showing that all customers can get this result. |
@@ -15,10 +15,10 @@
 | 9 | The interface works in Dutch, French and English | Fact | This should be easy to test by using the system in these languages. |
 | 10 | The 94% accuracy comes from internal benchmarking | Avoidance | They use their own tests, but don't explain exactly how they tested the system. |
 | 11 | Performance results are reported by clients themselves | Avoidance | Clients might report good results, but there is no independent check. |
-| 12 | Models are trained on over 10 years of European supply-chain data | Fact | This is a specific claim, but I would need more information about the data to be sure. |
+| 12 | Models are trained on over 10 years of European supply-chain data | Avoidance (changed from fact)| It sounds specific, but it doesn't say whose data, how many companies in which regions, so I can't tell how much it covers. I'd ask where the data came from. |
 | 13 | The platform uses leading LLM technology | Avoidance | They don't mention which AI model they use, so it is difficult to judge. |
 | 14 | The company has SOC 2 Type II and ISO 27001 | Fact | These can be checked, although we need to see the actual certificates. |
-| 15 | Money-back guarantee if there is no improvement after 90 days | Fact | They are offering a guarantee, but the conditions need to be checked in the contract. |
+| 15 | Money-back guarantee if there is no improvement after 90 days | Aspiration (changed from fact) | This is a promise about the future, and "improvement" is not defined. The real conditions would be in the contract.
 | 16 | Only two pilot slots are left for Q2 2026 | Avoidance | This creates pressure to decide quickly, but they don't prove that only two places are left. |
 
 ### Top 5 Avoidances in the NexusAI Proposal
@@ -38,10 +38,10 @@
 | **1. What business problem does it solve?** | NexusAI helps companies with forecasting, delivery routes and warehouse work. It could save time and money, but the company needs to know which problem it actually wants to solve. |
 | **2. Is there a real reason to buy it now?** | Not necessarily. The claim that only two pilot slots are left could pressure companies to decide quickly. They should first check if they really need the software. |
 | **3. Can the results be verified?** | Not completely. The company makes claims about accuracy and cost savings, but some results come from internal tests and customer reports without much detail or verifiable data. |
-| **4. Is the price worth the benefits?** | It is difficult to say without knowing the full price, including implementation, maintenance and AI usage costs. |
+| **4. Is the price worth the benefits?** | The proposal quotes €252,000 for Year 1, but this leaves out several costs. My rough assumptions: staff time for integration and training about €12,000 (3 employees for 10 days, 8 hours, 50 euro an hour) data preparation about €6,000, LLM usage about €6,000 and retraining about €20,000 (5000 euros each quarter). That brings the estimated Year 1 total to about €296,000, around 17% more than quoted, and switching costs would come on top if the company left after two years. These are my own assumptions, not quotes, so I would ask NexusAI to confirm who pays customer or firm for each of these before signing. |
 | **5. Are there simpler alternatives?** | Yes. The company could improve its existing forecasting tools or warehouse processes first, before paying for a new AI system. |
 
-Verdict: I think I would run a small pilot rather than buy the full system immediately. NexusAI might be useful, but the company needs proof of its results and total costs first.
+Verdict: I think I would go for pilot first and not buy the full system immediately. The proposal quotes €252,000 for Year 1, but my rough estimate with the costs it leaves out is about €296,000, and its results come from internal benchmarking and client self reporting. NexusAI might be useful, but I would first run a small pilot on the company's own data with its own success measures. Only if the pilot proves the results then the company should commit to the full cost.
 
 ## 3. GhentBakery vs. FlandersTextiles
 

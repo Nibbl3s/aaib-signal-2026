@@ -23,7 +23,7 @@ Case facts as documented on the [Week 9 course page](https://advanced-ai-in-busi
 
 ## 2. Air Canada (2022–2024): confidently-wrong output
 
-**What happened:** the airline's chatbot told a customer he could claim a bereavement fare retroactively within 90 days. The real policy required booking in advance. Air Canada refused the refund and argued the chatbot was a separate entity. The tribunal rejected that and made the airline pay the fare difference, about CAD $650.
+**What happened:** the airline's chatbot told a customer he could claim a bereavement fare retroactively within 90 days. The real policy required booking in advance. Air Canada refused the refund and argued the chatbot was a separate entity. The tribunal rejected that and made the airline pay the fare difference of about CAD $650, CAD $812.02 in total with interest and tribunal fees (Moffatt v. Air Canada, 2024 BCCRT 149).
 
 | Question | My answer |
 |---|---|
@@ -31,6 +31,7 @@ Case facts as documented on the [Week 9 course page](https://advanced-ai-in-busi
 | Why was "the chatbot is a separate entity" rejected? | The chatbot was on Air Canada's website, speaking for Air Canada. A company is responsible for all information on its site, whether a page or a bot wrote it. For any company: an AI's answer to a customer is the company's answer. |
 | The link with Week 2 | It is the same hallucination I measured: in Week 2 my Build invented a supplier for an unreadable invoice, and in Run 4 llama3.2 invented a sanctioned bank in 22 of 36 runs. A hallucination becomes a liability the moment someone acts on it. |
 | Where could my design be confidently wrong, and who is liable? | The pre-filled origin and a "clear" flag. The importer is liable for its customs declaration and its sanctions check; Anthropic does not warrant its outputs as accurate (Commercial Terms L.2). As with Air Canada, "the AI said so" is no defence, which is why the AI never clears on its own. |
+| And in my team's Northwind design? | The AI could confidently propose a wrong field, for example a consignee or weight from a document in another language. Northwind is liable for what goes into the TMS and its customs papers. |
 
 ## 3. Samsung (early 2023): data leakage through shadow AI
 
@@ -41,6 +42,7 @@ Case facts as documented on the [Week 9 course page](https://advanced-ai-in-busi
 | Which threat? | Data leakage caused by shadow AI: an unapproved tool, no oversight, data leaving the company. |
 | Were they malicious? | No, they were trying to work faster. The "attacker" was the company's own productive staff, so the fix is a policy and a better tool, not a firewall. |
 | Could it happen in my design? | The designed flow sends invoice text to Anthropic under a contract with no training on the data. The undesigned flow is the risk: an analyst pasting invoices into a free chatbot during a backlog (SA-1 in my security review). |
+| And in my team's Northwind design? | Transport documents with client names and addresses go to Anthropic under its processing agreement. The risk is staff pasting documents into a free chatbot or translator when the queue is long. |
 | Mitigation | Know where the data goes (Week 7): a processing agreement for the designed flow; an AI usage policy naming the approved tool; and a manual fallback fast enough that nobody needs a shortcut. Samsung's ban came after the data had left. |
 
 ## 4. Synthesis

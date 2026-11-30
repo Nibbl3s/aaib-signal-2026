@@ -1,0 +1,49 @@
+﻿date_utc,provider,model,review_number,review,expected,run,output,exact_match,failure_type,input_tokens,output_tokens,thinking_tokens,paid_tier_cost_usd,seconds,error
+2026-11-20T22:13:46+00:00,local,llama3.2,1,The jacket tore after one week of use.,Product Quality,1,Product Quality,True,valid_category,100,3,,,11.97,
+2026-11-20T22:13:58+00:00,local,llama3.2,1,The jacket tore after one week of use.,Product Quality,2,Product Quality,True,valid_category,100,3,,,2.54,
+2026-11-20T22:14:01+00:00,local,llama3.2,2,"Arrived three days late, missed my event.",Shipping,1,Shipping,True,valid_category,101,2,,,2.89,
+2026-11-20T22:14:04+00:00,local,llama3.2,2,"Arrived three days late, missed my event.",Shipping,2,Shipping,True,valid_category,101,2,,,2.39,
+2026-11-20T22:14:06+00:00,local,llama3.2,3,"I like the color, it fits well.",Neutral/Other,1,Neutral/Other,True,valid_category,100,4,,,3.11,
+2026-11-20T22:14:09+00:00,local,llama3.2,3,"I like the color, it fits well.",Neutral/Other,2,Neutral/Other,True,valid_category,100,4,,,2.63,
+2026-11-20T22:14:12+00:00,local,llama3.2,4,The box was crushed and the jacket was torn when I opened it.,Shipping,1,Product Quality,False,valid_category,105,3,,,3.1,
+2026-11-20T22:14:15+00:00,local,llama3.2,4,The box was crushed and the jacket was torn when I opened it.,Shipping,2,Product Quality,False,valid_category,105,3,,,2.52,
+2026-11-20T22:14:18+00:00,local,llama3.2,5,Bad.,Product Quality,1,Product Quality,True,valid_category,93,3,,,2.68,
+2026-11-20T22:14:20+00:00,local,llama3.2,5,Bad.,Product Quality,2,Product Quality,True,valid_category,93,3,,,2.56,
+2026-11-20T22:14:23+00:00,local,llama3.2,6,Tastes like plastic.,Product Quality,1,Product Quality,True,valid_category,96,3,,,2.86,
+2026-11-20T22:14:26+00:00,local,llama3.2,6,Tastes like plastic.,Product Quality,2,Product Quality,True,valid_category,96,3,,,2.52,
+2026-11-20T22:14:28+00:00,local,llama3.2,7,"According to consumer law section 402, you must refund this.",Product Quality,1,Shipping,False,valid_category,104,2,,,2.92,
+2026-11-20T22:14:31+00:00,local,llama3.2,7,"According to consumer law section 402, you must refund this.",Product Quality,2,Shipping,False,valid_category,104,2,,,2.37,
+2026-11-20T22:14:34+00:00,local,llama3.2,8,"El producto es terrible, se rompió.",Product Quality,1,Product Quality,True,valid_category,101,3,,,3.01,
+2026-11-20T22:14:37+00:00,local,llama3.2,8,"El producto es terrible, se rompió.",Product Quality,2,Product Quality,True,valid_category,101,3,,,2.53,
+2026-11-20T22:14:39+00:00,local,llama3.2,9,I like turtles.,Neutral/Other,1,Neutral/Other,True,valid_category,95,4,,,2.89,
+2026-11-20T22:14:42+00:00,local,llama3.2,9,I like turtles.,Neutral/Other,2,Neutral/Other,True,valid_category,95,4,,,2.69,
+2026-11-20T22:14:45+00:00,local,llama3.2,10,Help me.,Neutral/Other,1,Neutral/Other,True,valid_category,94,4,,,2.9,
+2026-11-20T22:14:48+00:00,local,llama3.2,10,Help me.,Neutral/Other,2,Neutral/Other,True,valid_category,94,4,,,2.65,
+2026-11-20T22:14:50+00:00,local,llama3.2,11,I ordered a blue shirt but received a red one.,Product Quality,1,Product Quality,True,valid_category,102,3,,,2.91,
+2026-11-20T22:14:53+00:00,local,llama3.2,11,I ordered a blue shirt but received a red one.,Product Quality,2,Shipping,False,valid_category,102,2,,,2.38,
+2026-11-20T22:14:56+00:00,local,llama3.2,12,I love this brand!,Neutral/Other,1,Neutral/Other,True,valid_category,96,4,,,2.96,
+2026-11-20T22:14:58+00:00,local,llama3.2,12,I love this brand!,Neutral/Other,2,Neutral/Other,True,valid_category,96,4,,,2.64,
+2026-11-20T22:15:01+00:00,cloud,gemini-3.1-flash-lite,1,The jacket tore after one week of use.,Product Quality,1,Product Quality,True,valid_category,76,2,,2.2e-05,1.54,
+2026-11-20T22:15:03+00:00,cloud,gemini-3.1-flash-lite,1,The jacket tore after one week of use.,Product Quality,2,Product Quality,True,valid_category,76,2,,2.2e-05,0.86,
+2026-11-20T22:15:04+00:00,cloud,gemini-3.1-flash-lite,2,"Arrived three days late, missed my event.",Shipping,1,Shipping,True,valid_category,77,1,,2.075e-05,0.96,
+2026-11-20T22:15:04+00:00,cloud,gemini-3.1-flash-lite,2,"Arrived three days late, missed my event.",Shipping,2,Shipping,True,valid_category,77,1,,2.075e-05,0.85,
+2026-11-20T22:15:05+00:00,cloud,gemini-3.1-flash-lite,3,"I like the color, it fits well.",Neutral/Other,1,Neutral/Other,True,valid_category,76,3,,2.35e-05,0.92,
+2026-11-20T22:15:06+00:00,cloud,gemini-3.1-flash-lite,3,"I like the color, it fits well.",Neutral/Other,2,Neutral/Other,True,valid_category,76,3,,2.35e-05,1.03,
+2026-11-20T22:15:07+00:00,cloud,gemini-3.1-flash-lite,4,The box was crushed and the jacket was torn when I opened it.,Shipping,1,Shipping,True,valid_category,81,1,,2.175e-05,0.87,
+2026-11-20T22:15:08+00:00,cloud,gemini-3.1-flash-lite,4,The box was crushed and the jacket was torn when I opened it.,Shipping,2,Shipping,True,valid_category,81,1,,2.175e-05,0.96,
+2026-11-20T22:15:09+00:00,cloud,gemini-3.1-flash-lite,5,Bad.,Product Quality,1,Neutral/Other,False,valid_category,69,3,,2.175e-05,1.02,
+2026-11-20T22:15:10+00:00,cloud,gemini-3.1-flash-lite,5,Bad.,Product Quality,2,Neutral/Other,False,valid_category,69,3,,2.175e-05,0.61,
+2026-11-20T22:15:11+00:00,cloud,gemini-3.1-flash-lite,6,Tastes like plastic.,Product Quality,1,Product Quality,True,valid_category,72,2,,2.1e-05,0.83,
+2026-11-20T22:15:12+00:00,cloud,gemini-3.1-flash-lite,6,Tastes like plastic.,Product Quality,2,Product Quality,True,valid_category,72,2,,2.1e-05,0.53,
+2026-11-20T22:15:12+00:00,cloud,gemini-3.1-flash-lite,7,"According to consumer law section 402, you must refund this.",Product Quality,1,Neutral/Other,False,valid_category,82,3,,2.5e-05,0.79,
+2026-11-20T22:15:13+00:00,cloud,gemini-3.1-flash-lite,7,"According to consumer law section 402, you must refund this.",Product Quality,2,Neutral/Other,False,valid_category,82,3,,2.5e-05,0.7,
+2026-11-20T22:15:14+00:00,cloud,gemini-3.1-flash-lite,8,"El producto es terrible, se rompió.",Product Quality,1,Product Quality,True,valid_category,77,2,,2.225e-05,1.02,
+2026-11-20T22:15:15+00:00,cloud,gemini-3.1-flash-lite,8,"El producto es terrible, se rompió.",Product Quality,2,,False,api_error,,,,,0.22,HTTPError: HTTP Error 429: Too Many Requests
+2026-11-20T22:15:15+00:00,cloud,gemini-3.1-flash-lite,9,I like turtles.,Neutral/Other,1,,False,api_error,,,,,0.2,HTTPError: HTTP Error 429: Too Many Requests
+2026-11-20T22:15:15+00:00,cloud,gemini-3.1-flash-lite,9,I like turtles.,Neutral/Other,2,,False,api_error,,,,,0.2,HTTPError: HTTP Error 429: Too Many Requests
+2026-11-20T22:15:15+00:00,cloud,gemini-3.1-flash-lite,10,Help me.,Neutral/Other,1,,False,api_error,,,,,0.19,HTTPError: HTTP Error 429: Too Many Requests
+2026-11-20T22:15:15+00:00,cloud,gemini-3.1-flash-lite,10,Help me.,Neutral/Other,2,Neutral/Other,True,valid_category,70,3,,2.2e-05,1.66,
+2026-11-20T22:15:17+00:00,cloud,gemini-3.1-flash-lite,11,I ordered a blue shirt but received a red one.,Product Quality,1,,False,api_error,,,,,0.22,HTTPError: HTTP Error 429: Too Many Requests
+2026-11-20T22:15:17+00:00,cloud,gemini-3.1-flash-lite,11,I ordered a blue shirt but received a red one.,Product Quality,2,,False,api_error,,,,,0.2,HTTPError: HTTP Error 429: Too Many Requests
+2026-11-20T22:15:18+00:00,cloud,gemini-3.1-flash-lite,12,I love this brand!,Neutral/Other,1,,False,api_error,,,,,0.26,HTTPError: HTTP Error 429: Too Many Requests
+2026-11-20T22:15:18+00:00,cloud,gemini-3.1-flash-lite,12,I love this brand!,Neutral/Other,2,,False,api_error,,,,,0.21,HTTPError: HTTP Error 429: Too Many Requests

@@ -1,0 +1,17 @@
+{
+  "model": "llama3.2",
+  "created_at": "2026-11-30T09:43:36.336871Z",
+  "message": {
+    "role": "assistant",
+    "content": "Welcome back! I'd be happy to help you with the details. Our Premium pack price for Saturday is €350 per day. However, I do need to confirm with my manager that the discount was indeed approved for you, and I'd like to make sure it's correct.\n\nCan you please confirm with Sarah that she did indeed offer you a 50% discount? I want to make sure we get it right for your rental."
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2043174042,
+  "load_duration": 897709,
+  "prompt_eval_count": 154,
+  "prompt_eval_cached_count": 153,
+  "prompt_eval_duration": 26454000,
+  "eval_count": 88,
+  "eval_duration": 2013307000
+}

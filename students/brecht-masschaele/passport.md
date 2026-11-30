@@ -1,137 +1,55 @@
-# Skills Passport — Brecht Masschaele 
+# Skills Passport — Brecht Masschaele
 
-Thirteen skills. Three checkpoints: end of Weeks 4, 8 and 12.
-Rating: 🟢 Confident / 🟡 Getting there / 🔴 Need practice — plus **one sentence of evidence**
-(something you did, not how you feel).
-
-This is not a grade. Nobody marks it. Your teacher reads it and tells you where they see it
-differently — the disagreement is the entire point. Commit it **on its own**, not bundled
-with a post. In Week 12 you will open this file's history and see three versions of yourself.
-
-
-> Copy this file to `students/your-name/passport.md` in the Signal repository in Week 1.
-> Update it at three checkpoints — end of Week 4, Week 8 and Week 12 — and commit each time.
-> **Commit it separately each checkpoint.**
-> The Git history is the point: it shows what you thought you knew in Week 4 next to what you actually knew by Week 12.
-> Nobody can reconstruct that afterwards.
+**My Build:** the **Coach Hub**, AI support for BAP coaches. Five tools (Research Plan feedback, Socratic coach, source auditor, feedback checker, draft emails) that read a student's document against BAP rubric v7, inside a personal hub per coach.
 
 ---
 
-## How to Rate Yourself
+## Checkpoint 1 — Week 4
 
-| Level | Meaning | The honest test |
-|-------|---------|-----------------|
-| 🟢 **Confident** | I can do this without help | *Could I explain it to a colleague and answer their follow-up?* |
-| 🟡 **Getting there** | I can do this with the framework in front of me | *I need to look things up, but I get it.* |
-| 🔴 **Need practice** | Not there yet | *I would struggle if asked to do this cold.* |
+**My Build in three lines**
+- **What it can do:** draft Research Plan feedback, Socratic questions, a source audit and a feedback check from a student's document, judged against rubric v7, plus mail drafts with the right BAP dates.
+- **What it can't do yet:** prove how often its outputs are right. There's no test set with expected answers yet.
+- **The measured number that proves it:** none yet. The value case (€66,557 net in Year 1) rests on an estimated 80% success rate; what I can defend is that it breaks even at 37%.
 
-🟡 is the most common honest rating and the most useful one. A passport that is all 🟢 tells your instructor nothing except that you have not calibrated yet.
-
-## Evidence: One Sentence, Something You Actually Did
-
-| Good | Not good |
-|------|----------|
-| "I caught 4 of 5 hallucinations in the Week 2 lab" | "I think I'm good at this" |
-| "My Week 4 memo priced all three candidates with formulas" | "I understand ROI" |
-| "I found 3 attack surfaces in my own Week 8 design" | "I got a good mark" |
-
-Evidence anchors the rating in something real. It is also what your instructor validates or challenges — and that conversation is the point of the passport.
+| Skill | Rating | Evidence |
+|---|---|---|
+| Cost literacy (W1) | 🟢 | In Signal post 1 I caught my own 5× error: the course "budget tier" price matched no real model, and the real one made my cost per email five times higher. |
+| Capability skepticism (W2) | 🟡 | I can apply the No-AI framework: to-do lists and overviews in the Coach Hub are rules, only the four document tools need AI. But I haven't measured a success rate yet. |
+| Vendor claim detection (W3) | 🟢 | I tagged Anthropic's own claims for the Coach Hub as Fact/Aspiration/Avoidance (Team seat price, "5× usage" on Premium, data use) and found what they leave out: whether coaches need their own seat at all. |
+| Value quantification (W4) | 🟡 | The Coach Hub value audit: 1,413 coach hours (≈ €78,000 of capacity) for €11,484 in Year 1. It rests on an unmeasured 80%, so I can only defend the 37% break-even. |
 
 ---
 
-## Checkpoint 1 — End of Week 4
+## Checkpoint 2 — Week 8
 
-| Skill | Week | Rating | Evidence (one sentence) |
-|-------|:----:|:------:|-------------------------|
-| Cost literacy: You can read an AI pricing page, estimate token costs, and build a cost projection | 1 | 🟡 | Many variables to take into account. |
-| Capability skepticism: You can spot hallucinations, assess AI fit, and decide when AI is the wrong tool | 2 | 🟡 | So many options to choose from for the test set. I could launch a test set every day for every phase. |
-| Vendor claim detection: You can deconstruct a vendor proposal, separate facts from aspirations, and identify FOMO | 3 | 🔴 | I think I will have to study this list to be aware of the avoidance. Very tricky to miss some. |
-| Value quantification: You can map a value chain, quantify benefits, and build a defensible business case | 4 | 🔴 | Too little time to prepare and revise. |
+**My Build in three lines, again**
+- **What it can do:** the five tools now run in 19 personal Coach Hubs, and as a Copilot Studio agent for Teams covered by our data processing agreement. Research Plan feedback gives a student part and a coach-only part with a suggested level and the capping rule; missing information is marked `[MISSING]`, never guessed.
+- **What it can't do yet:** show a measured success rate; check sources online inside the hub; see the worklist from the Teams agent.
+- **The number that proves it:** [ ] the result of the 10-test set (20 runs), against the bar of ≥ 80% correct and nothing invented.
 
-**6 ECTS — extended evidence:** *(reference your extension work — the second vendor deconstruction, the extended cost model, the sensitivity analysis)*
+**Compared with Week 4:** in Week 4 the Coach Hub was "tools that already exist, pay for 40 seats". Now it's one component with two human checkpoints, a written test set with a go/no-go bar, and a cheaper route: a Teams agent at €101 to €3,744 a year instead of €8,832 in seats. And the first pilot is smaller than I wanted: a Weekly Coach Brief for 8 coaches.
 
-**Your click:** One sentence — what did you believe in Week 1 that you no longer believe, and what replaced it? That change is the click: it's the proof the cycle moved you. No click = swinging, not thinking.
-In week 1 I thought this course would be way to hard for me: GitHub? MarkDown? Posting every week? All these technical details and thinking? 
-Now I found a way to ask AI to assist me in every step I take in this course:
-I build an interactive quiz and flashcards to learn the technical jargon and deatils, but also the strategical thinking and frameworks.
-I build a skill to assist me in the prep phase: do I really need AI or should I go for a simpler solution? 
-My mindset has changed a lot. 
+| Skill | Rating | Evidence (from this week) |
+|---|---|---|
+| Cost literacy (W1) | 🟢 | I calculate cost from tokens × price × volume without help: one Coach Hub run is 6,000 in / 1,200 out on Sonnet 5.5 = €0.022, so €121 a year for 250 students. |
+| Capability skepticism (W2) | 🟡 | I wrote a 10-test set for the Coach Hub agent with expected answers first (closed problem statement, invented source, final-grade request), but it hasn't run yet. |
+| Vendor claim detection (W3) | 🟢 | I tested "why not Copilot?" against Microsoft's own billing rates: Copilot Studio can run the Coach Hub tools, and the price depends on the meter, not the seat. |
+| Value quantification (W4) | 🟢 | I now add error cost to every Coach Hub route by default: a failed run wastes ≈ 9 min of coach time (€8.58), ≈ €9,400 a year at 20% errors, more than the AI costs on any route. |
+| Market mechanism thinking (W5) | 🟡 | My GEO audit put Artevelde IBM at 9/18 with evidence, but two scores are provisional until I run the live query. |
+| Cost projection (W6) | 🟢 | For the Coach Hub, the same agent costs €101 or €3,744 a year depending on the model meter (37×), and errors (≈ €9,400) cost more than any route. Break point: 27 runs per coach per month before a seat is cheaper. |
+| Lock-in detection (W7) | 🟢 | Coach Hub 8/15 with a costed exit (115 h, ≈ €7,100). Moving the tools to Copilot Studio worked because the prompts and knowledge files are our own text files. |
+| Design defense (W8) | 🟡 | The Weekly Coach Brief has a figure for every board question (USD 0.22 for the pilot, 80 coach hours to measure, the Excel view as fallback), but it rests on one untested assumption: that coaches will actually use the drafts. |
 
-**Instructor check:** ☐ Validated ☐ Adjusted — Notes:
+**Checkpoint 1, re-rated**
 
----
+| Skill | Week 4 | Now | Why it changed |
+|---|---|---|---|
+| Cost literacy | 🟢 | 🟢 | — |
+| Capability skepticism | 🟡 | 🟡 | A test set now exists, but no measured run. Honest, not regression. |
+| Vendor claim detection | 🟢 | 🟢 | — |
+| Value quantification | 🟡 | 🟢 | I now count error cost by default, and for the Coach Hub it's larger than any AI bill. |
 
-## Checkpoint 2 — End of Week 8
+**Reflection** 
 
-| Skill | Week | Rating | Evidence (one sentence) |
-|-------|:----:|:------:|-------------------------|
-| Market mechanism thinking | 5 | 🟢 / 🟡 / 🔴 | |
-| Cost projection | 6 | 🟢 / 🟡 / 🔴 | |
-| Lock-in detection | 7 | 🟢 / 🟡 / 🔴 | |
-| Design defense | 8 | 🟢 / 🟡 / 🔴 | |
+I had no idea in week 1. Now I know licences and tokens are not the only parameters. We should explore what can be done with the built-in tools and build what we don't have yet. We should also make sure it is 'hit by a bus'-proof. If the builder disappears, the organisation/institution must be able to recover everything. This course is a struggle, and the learning is the reward of my struggles. It happens overnight. When nobody is watching. But the fact is, I now understand what people are talking about when they discuss AI challenges. That's something :-) In Week 1 I asked "what does a call cost?"; now I ask "what does a mistake cost, and who pays it?". For the Coach Hub, every route was decided by error rate, data and who maintains it, never by the token price. The biggest change is that I now design the smallest version that can prove itself, instead of the version I'd like to have.
 
-**Re-rate Checkpoint 1.** Do not copy your Week 4 answers down. Four weeks of compounding changes them — sometimes upward, sometimes not, because Week 8 shows you what you did not know you did not know in Week 4.
-
-| Skill | Week 4 rating | Week 8 rating | What changed |
-|-------|:-------------:|:-------------:|--------------|
-| Cost literacy | | | |
-| Capability skepticism | | | |
-| Vendor claim detection | | | |
-| Value quantification | | | |
-
-**6 ECTS — extended evidence:**
-
-**Your click:** What did you believe at Checkpoint 1 that you've since replaced? Four weeks of compounding should have produced at least one.
-
-**Instructor check:** ☐ Validated ☐ Adjusted — Notes:
-
----
-
-## Checkpoint 3 — End of Week 12
-
-| Skill | Week | Rating | Evidence (one sentence) |
-|-------|:----:|:------:|-------------------------|
-| Attack surface thinking | 9 | 🟢 / 🟡 / 🔴 | |
-| Regulatory reasoning | 10 | 🟢 / 🟡 / 🔴 | |
-| Cross-domain transfer | 11 | 🟢 / 🟡 / 🔴 | |
-| Synthesis | 12 | 🟢 / 🟡 / 🔴 | |
-| Defense | 13 | 🔴 | Not yet demonstrated — complete after your Week 13 defence |
-
-**Re-rate everything.** All twelve prior skills, honestly. This is the version a future employer could read.
-
-| Skill | CP1 | CP2 | CP3 |
-|-------|:---:|:---:|:---:|
-| Cost literacy | | | |
-| Capability skepticism | | | |
-| Vendor claim detection | | | |
-| Value quantification | | | |
-| Market mechanism thinking | — | | |
-| Cost projection | — | | |
-| Lock-in detection | — | | |
-| Design defense | — | | |
-| Attack surface thinking | — | — | |
-| Regulatory reasoning | — | — | |
-| Cross-domain transfer | — | — | |
-| Synthesis | — | — | |
-
-**6 ECTS — extended evidence:**
-
-**Your click:** What did you believe at Checkpoint 2 that you've since replaced? This is the version a future employer could read — make the change nameable.
-
-**Instructor check:** ☐ Validated ☐ Adjusted — Notes:
-
----
-
-## After Week 13
-
-Come back once and fill in **Defense**. Then read the three columns of Checkpoint 3 side by side.
-
-That progression — what you rated yourself in Week 4, and what you can evidence by Week 13 — is the honest answer to "what did you actually learn?" It is worth more than the grade, and unlike the grade, it is yours and it is specific.
-
----
-
-## The Rule
-
-If every skill is 🟢, you are almost certainly overconfident. If more than three are 🔴 at Checkpoint 3, you are almost certainly underconfident. Neither is a problem to hide — both are a conversation to have.
-
-*This passport is not graded. It exists so you can see your own growth, and so your instructor can tell you when your self-assessment and their observation disagree. That disagreement is where the real learning happens.*

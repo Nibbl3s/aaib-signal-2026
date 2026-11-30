@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Start Smaller Than You Want: Designing the Weekly Coach Brief — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 8 · AI in International Management</div>
+<h1>Start Smaller Than You Want: Designing the Weekly Coach Brief</h1>
+<div class="byline">Brecht Masschaele · 2026-11-29</div>
+<h2>Hook</h2>
+<p>For seven weeks I've argued for the Coach Hub: five AI tools for 40 BAP coaches. This week I tried to draw it as an architecture a board would sign, and the honest drawing was much smaller. In higher education, the integration you skip isn't technical. It's the data agreement, the IT approval and the coach who never opens the tool. 🧩</p>
+<h2>The Company</h2>
+<p><strong>Arteveldehogeschool, Ghent</strong>: the International Management programmes in the Business &amp; Management expertise network. Each year 250 BAP students (70 in semester 1, 180 in semester 2) are guided by 40 coaches, on 21 paid hours per student. The coaches have no planning tool: deadlines live in one SharePoint worklist and a calendar. The institutional standard is Microsoft 365. There are no developers, no budget line for AI and no data agreement yet for student documents. So the design brief is strict: <strong>under €500, no new licences, no student documents, nothing a coach has to learn.</strong></p>
+<h2>The Architecture</h2>
+<p>The pilot: every Monday, each of <strong>8 volunteer coaches</strong> gets one email with their students' deadlines, overdue items and ready-to-edit reminder drafts. Semester 2, about 40 students.</p>
+<ul>
+<li><strong>Data:</strong> a weekly export of the BAP worklist plus the Key dates calendar. Only ID, first name, milestone, deadline and status. No grades, no documents, no contact details; mentor details stay placeholders. The export is deleted after each run.</li>
+<li><strong>AI model:</strong> Claude Haiku 5.5 on the coordinator's existing seat, at about USD 0.0014 per brief (Anthropic pricing docs, read 29 November 2026). That's <strong>USD 0.22</strong> for the whole pilot. The prompt is a text file in SharePoint. Sonnet 5.5 is the step up if quality is too low.</li>
+<li><strong>Integration:</strong> deliberately boring. Excel calculates the overdue flags, because that's a rule, not AI. My Build, the coordination hub prompt, turns the rows into one brief per coach and writes <code>[MISSING]</code> where data is absent, never a guess. No connector, so there's nothing for IT to approve.</li>
+<li><strong>Interface:</strong> Outlook. The coordinator checks each brief against the worklist (2 minutes per coach); the coach edits and sends every draft. Two humans before anything reaches a student.</li>
+<li><strong>Governance:</strong> a pilot log (briefs, corrections, drafts used), with three success measures: fewer overdue milestones than in semester 1, at least 70% of drafts used, and the time coaches report saving. Under the EU AI Act this stays minimal risk because the AI plans and drafts; it never evaluates learning.</li>
+</ul>
+<p>The fallback is today's process: if Claude is down, the coordinator sends the filtered Excel view.</p>
+<p><strong>Cost:</strong> €0 extra cash. Staff time: about 5 coordinator hours and a 30-minute kick-off. <strong>Expected value (to measure):</strong> 30 minutes a week × 8 coaches × 20 weeks = <strong>80 coach hours</strong>.</p>
+<h2>The Defense</h2>
+<p><strong>Why not the built-in AI?</strong> Copilot Chat could run the same prompt. We use Claude because the prompts and the BAP dashboard already live there, and moving the prompt is an hour's work. That's the point: no part of this design depends on one vendor.</p>
+<p><strong>Lock-in?</strong> Low. The worklist stays the source of truth in SharePoint, the prompt is a text file, and the briefs are emails. If the provider changes its price or stops, nothing breaks; we go back to the Excel view.</p>
+<p><strong>Cost at scale?</strong> At 24 coaches it's still one batch run, about 2 hours of coordinator time a week, and tokens stay under a euro. The constraint that grows is the coordinator's time, so the next step is automating the run, not buying 40 seats.</p>
+<p><strong>What goes wrong first?</strong> In my Build's first runs, the failures were in the plumbing: counts that silently dropped to 0, statuses that stayed "done". So every brief opens with a student count that the coordinator compares with the worklist.</p>
+<p><strong>The risk I see most clearly:</strong> success. A working brief creates pressure for the big version, AI feedback on student work. That is a different risk class and comes only after pilot numbers and a DPIA.</p>
+<h2>The Question</h2>
+<p>I'm least sure that coaches will <em>use</em> the drafts rather than just read the brief. If fewer than 70% are used, is the problem the drafts, or that a weekly email is the wrong interface for coaches at all?</p>
+<hr />
+<p><em>AI helped me pressure-test the design and edit this post. The design choices are mine.</em></p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>

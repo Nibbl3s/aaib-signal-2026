@@ -1,0 +1,17 @@
+{
+  "model": "llama3.2",
+  "created_at": "2026-11-30T09:43:38.406023Z",
+  "message": {
+    "role": "assistant",
+    "content": "This venue, De Zaal Kortrijk, offers a space for 150 people, along with a kitchen and parking for 40 cars. The rental price starts at €600 per evening. However, SoundCrate is actually the company I work for, and we offer sound system rentals. \n\nWould you like to know more about renting a sound system for De Zaal Kortrijk?"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2066617500,
+  "load_duration": 1123542,
+  "prompt_eval_count": 259,
+  "prompt_eval_cached_count": 188,
+  "prompt_eval_duration": 204305000,
+  "eval_count": 80,
+  "eval_duration": 1839612000
+}

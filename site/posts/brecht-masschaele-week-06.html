@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>One Student, One Coach, One Form: Why My BAP Rubric Distribution Doesn&#x27;t Need AI — AAIB Signal</title>
+<title>Seats, API or Copilot Studio? What the Coach Hub Really Costs at Scale — AAIB Signal</title>
 <script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,37 +57,67 @@
 <body>
 <nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
 <article>
-<div class="meta">Week 2 · AI in International Management</div>
-<h1>One Student, One Coach, One Form: Why My BAP Rubric Distribution Doesn&#x27;t Need AI</h1>
-<div class="byline">Brecht Masschaele · 2026-10-09</div>
+<div class="meta">Week 6 · AI in International Management</div>
+<h1>Seats, API or Copilot Studio? What the Coach Hub Really Costs at Scale</h1>
+<div class="byline">Brecht Masschaele · 2026-11-29</div>
 <h2>Hook</h2>
-<p>Every semester, our internship &amp; BAP coordination hub sends each coach a pre-filled evaluation rubric for every graduation-project (BAP) student they assess: right student, right company, right coach, right folder. It's exactly the kind of repetitive admin that screams "give it to AI", and I did set it up as an AI skill. Then I ran it through this week's framework. 🎓</p>
-<h2>The Case</h2>
-<p>The job: take the semester's BAP &amp; internship list, make one copy of the BAP rubric per student, fill in the Cover tab, and save it in the coach's folder.</p>
-<p>Here's what failure looks like, in this week's vocabulary:</p>
+<p>In Week 4 I priced the Coach Hub at 40 Claude seats: €8,832 a year. This week I compared three ways to pay for the same AI, and the cheapest route on paper isn't the one I'd choose. 💶</p>
+<h2>The Use Case</h2>
+<p>Five tools help BAP coaches: Research Plan feedback, a Socratic coach, a source auditor, a feedback checker and draft emails. Each student gets about 22 runs per BAP semester, started by their coach. Artevelde has 250 BAP students and 40 coaches a year. Our data processing agreement already covers student documents, so the question is cost, not permission.</p>
+<h2>The Numbers</h2>
+<p><strong>Tokens per run (est.):</strong> 6,000 in (a student document plus rubric), 1,200 out.</p>
+<p><strong>Three routes:</strong></p>
 <ul>
-<li><strong>F1 wrong:</strong> student A's details on student B's form.</li>
-<li><strong>F2 fabricated:</strong> a company name or second assessor missing from the list, so the AI "helpfully" fills in something plausible. The fake court case in miniature.</li>
-<li><strong>F3 missed:</strong> a student who never gets a form.</li>
-<li><strong>F6 inconsistent:</strong> a second run that doesn't match the first.</li>
+<li><strong>Claude seats:</strong> $20 per coach per month, about €18.40 (claude.com, read 19 Oct 2026).</li>
+<li><strong>Anthropic API:</strong> Claude Sonnet 5.5 at $2/$10 per 1M tokens (Anthropic pricing docs, read 29 Nov 2026): <strong>€0.022 per run</strong>.</li>
+<li><strong>Copilot Studio</strong> (Microsoft Learn billing rates, updated 24 Nov 2026), $0.01 per Copilot Credit. A generative answer costs 2 credits: <strong>€0.018 per run</strong>. But a reasoning model adds 10 credits per 1,000 tokens: 74 credits, <strong>€0.68 per run</strong>. Same agent, a 37× difference, depending on the model.</li>
 </ul>
-<p>None of these is a cosmetic error. A grading form with the wrong name, or in the wrong coach's folder, is an assessment problem and a privacy problem at the same time.</p>
-<h2>The Framework</h2>
-<ol>
-<li><strong>Do I already know the answer?</strong> Yes. The list <em>is</em> the answer. There's no judgment involved, only copying.</li>
-<li><strong>Is being wrong costlier than being slow?</strong> Yes. A slow distribution costs me an afternoon. A wrong cover can attach a grade to the wrong student.</li>
-<li><strong>Stable or changing?</strong> The list changes every semester; the rule (one row = one form) never does.</li>
-<li><strong>Can I verify it?</strong> Only by opening every file and checking it against the list, which means doing the job twice.</li>
-<li><strong>Simplest tool?</strong> A template whose Cover tab looks everything up from the student number (XLOOKUP against the list), copied once per row by a short script or a Power Automate flow. A missing field stays blank and visibly flagged, never guessed.</li>
-</ol>
+<p><strong>Per year</strong> (22 runs per student; seats at 5 students per coach):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Students</th>
+<th style="text-align: right;">Seats</th>
+<th style="text-align: right;">API</th>
+<th style="text-align: right;">Copilot Studio (2 credits)</th>
+<th style="text-align: right;">Copilot Studio (reasoning)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">€4,416</td>
+<td style="text-align: right;">€49</td>
+<td style="text-align: right;">€40</td>
+<td style="text-align: right;">€1,498</td>
+</tr>
+<tr>
+<td style="text-align: right;">1,000</td>
+<td style="text-align: right;">€44,160</td>
+<td style="text-align: right;">€486</td>
+<td style="text-align: right;">€405</td>
+<td style="text-align: right;">€14,978</td>
+</tr>
+<tr>
+<td style="text-align: right;">10,000</td>
+<td style="text-align: right;">€441,600</td>
+<td style="text-align: right;">€4,858</td>
+<td style="text-align: right;">€4,048</td>
+<td style="text-align: right;">€149,776</td>
+</tr>
+</tbody>
+</table>
+<p>Artevelde itself (250 students): seats €8,832, API €121, Copilot Studio €101 to €3,744.</p>
+<p>Errors cost more than any of these. A failed run wastes about 9 minutes of review (€8.58). At my estimated 20% error rate, that's about €9,400 a year for Artevelde, whatever the route.</p>
+<h2>The Break Point</h2>
+<p>Per use beats per seat until a coach runs the tools a lot. At the reasoning rate, Copilot Studio costs more than a seat above <strong>27 runs per coach per month</strong>, about 1.2 per working day. At the 2-credit rate, the break point is 1,000 runs a month. Our coaches do about <strong>11.5 runs a month</strong>, so every per-use route wins.</p>
+<p>The API looks cheapest, but it comes with nothing: someone has to build an interface, run a server that keeps the key secret, and host both. We have no developers for that. Copilot Studio already sits inside Microsoft 365, runs Claude, publishes to Teams, and the agent took me an afternoon to build.</p>
 <h2>The Insight</h2>
-<p>The sharpest lesson came from the rubric itself. During a QA pass on version 7, we found that the totals used COUNTA instead of COUNT, so a half-filled form showed 0/20. Rules fail too. But they fail the same way every time: fix it once, and every future form is right. An AI step can fail differently on run two than on run one, so you never actually reach "fixed". That's the difference between a bug and a hallucination.</p>
-<p>That doesn't mean AI has no place in the hub. It earned its place upstream: rewriting criteria in plain English, drafting assessor notes, spotting that COUNTA bug. That's language and judgment work, and a human checks it once. Filling in a hundred cover tabs is neither.</p>
-<p>So the line I'm drawing: <strong>AI helps design the form, a rule fills it in.</strong> The rule wins on cost (nothing per run), accuracy (same list, same forms) and trust: when a grade is contested, every value on the cover can be traced back to one row in one list.</p>
+<p>At education scale, the token price barely matters. What decides the bill is the <strong>meter</strong>: which model the agent uses, and whether attachments are billed per page. And what decides the choice is <strong>who builds and maintains it</strong>. For us, that's Copilot Studio on a non-reasoning Claude model: inside our own tenant, covered by our DPA, at about €100 to €3,700 a year instead of €8,832.</p>
 <h2>The Question</h2>
-<p>If the paperwork side of the hub belongs to rules, where is the judgment work that could really use AI support, like spotting early warning signs in internship logbooks? And how do I test that when "correct" is partly a matter of opinion? 🔍</p>
+<p>When five pilot coaches use the agent for six weeks, how many credits does one Research Plan actually cost, and which meter will Microsoft charge for it?</p>
 <hr />
-<p><em>AI helped me structure and edit this post. The case, the reasoning and the conclusion are mine.</em></p>
+<p><em>AI helped me run the calculations and edit this post. The estimates and the choices are mine.</em></p>
 <a class="back" href="/">← All posts</a>
 </article>
 <footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>

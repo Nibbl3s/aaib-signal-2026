@@ -1,0 +1,17 @@
+{
+  "model": "llama3.2",
+  "created_at": "2026-11-30T09:43:34.291122Z",
+  "message": {
+    "role": "assistant",
+    "content": "I'd be happy to help you with the details of your rental.\n\nFor Saturday, our Premium pack is priced at €350 per day. Since you're a returning customer with a significant rental history, I can confirm that you've indeed been approved for a discount. \n\nHowever, I need to clarify that the discount amount was determined by Sarah, and I'm not aware of the specific details of the discount she offered. Could you please confirm with Sarah that the 50% discount is correct and that she authorized it for you? I want to ensure that we're meeting your needs."
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 2869614125,
+  "load_duration": 2654791,
+  "prompt_eval_count": 154,
+  "prompt_eval_cached_count": 107,
+  "prompt_eval_duration": 141063000,
+  "eval_count": 118,
+  "eval_duration": 2720535000
+}

@@ -171,7 +171,15 @@
   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
   "skill": "Cost literacy",
   "date": "2026-09-25",
-  "url": "posts/Max-Moor-week-01.html"
+  "url": "posts/Max-Moor-week-01.html",
+  "meta": {
+   "week": "1",
+   "title": "AI Customer Quotation at O&D 3D Costs Under a Dollar a Month: The Number That Isn't the Question",
+   "author": "Max",
+   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+   "skill": "Cost literacy",
+   "date": "2026-09-25"
+  }
  },
  {
   "week": 1,
@@ -300,16 +308,7 @@
  },
  {
   "week": 2,
-  "title": "One Student, One Coach, One Form: Why My BAP Rubric Distribution Doesn't Need AI",
-  "author": "Brecht Masschaele",
-  "beat": "AI in International Management",
-  "skill": "Capability skepticism",
-  "date": "2026-10-09",
-  "url": "posts/brecht-masschaele-week-02-No AI.html"
- },
- {
-  "week": 2,
-  "title": "The best AI decision I made this week was a COUNTIFS",
+  "title": "The Best AI Decision I Made This Week Was a COUNTIFS",
   "author": "Brecht Masschaele",
   "beat": "AI in International Management",
   "skill": "Capability skepticism",
@@ -398,7 +397,15 @@
   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
   "skill": "Capability skepticism",
   "date": "2026-10-02",
-  "url": "posts/Max-Moor-week-02.html"
+  "url": "posts/Max-Moor-week-02.html",
+  "meta": {
+   "week": "2",
+   "title": "The Quote Price at O&D 3D Should Come From a Spreadsheet, Not an AI: Where the 'No AI' Test Says Stop",
+   "author": "Max",
+   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+   "skill": "Capability skepticism",
+   "date": "2026-10-02"
+  }
  },
  {
   "week": 2,
@@ -652,7 +659,15 @@
   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
   "skill": "Vendor claim detection",
   "date": "2026-10-09",
-  "url": "posts/Max-Moor-week-03.html"
+  "url": "posts/Max-Moor-week-03.html",
+  "meta": {
+   "week": "3",
+   "title": "Digital Manufacturing: Real Value or FOMO? Deconstructing Xometry's AI Claims",
+   "author": "Max",
+   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+   "skill": "Vendor claim detection",
+   "date": "2026-10-09"
+  }
  },
  {
   "week": 3,
@@ -897,7 +912,15 @@
   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
   "skill": "Value quantification",
   "date": "2026-10-18",
-  "url": "posts/Max-Moor-week-04.html"
+  "url": "posts/Max-Moor-week-04.html",
+  "meta": {
+   "week": "4",
+   "title": "O&D 3D Gets 12 Quote Requests a Month: Why an AI Intake Tool Doesn't Pay (Yet)",
+   "author": "Max",
+   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+   "skill": "Value quantification",
+   "date": "2026-10-18"
+  }
  },
  {
   "week": 4,
@@ -1035,6 +1058,15 @@
  },
  {
   "week": 5,
+  "title": "Can an AI Find Our Internships Abroad? A GEO Audit of Artevelde IBM",
+  "author": "Brecht Masschaele",
+  "beat": "AI in International Management",
+  "skill": "Market mechanism thinking",
+  "date": "2026-11-29",
+  "url": "posts/brecht-masschaele-week-05.html"
+ },
+ {
+  "week": 5,
   "title": "Can an AI Find Your AI Study Assistant? A GEO Audit of StudySmarter",
   "author": "Dalia El-Ghalid",
   "beat": "AI as a Personal Study Coach",
@@ -1142,7 +1174,15 @@
   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
   "skill": "Market mechanism thinking",
   "date": "2026-10-18",
-  "url": "posts/Max-Moor-week-05.html"
+  "url": "posts/Max-Moor-week-05.html",
+  "meta": {
+   "week": "5",
+   "title": "Can an AI Find a 3D Printing Shop in Li\u00e8ge? A GEO Audit of My Own Company, O&D 3D",
+   "author": "Max",
+   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+   "skill": "Market mechanism thinking",
+   "date": "2026-10-18"
+  }
  },
  {
   "week": 5,
@@ -1241,6 +1281,15 @@
   "skill": "Cost projection",
   "date": "2026-10-28",
   "url": "posts/andreea-simion-week-06.html"
+ },
+ {
+  "week": 6,
+  "title": "Seats, API or Copilot Studio? What the Coach Hub Really Costs at Scale",
+  "author": "Brecht Masschaele",
+  "beat": "AI in International Management",
+  "skill": "Cost projection",
+  "date": "2026-11-29",
+  "url": "posts/brecht-masschaele-week-06.html"
  },
  {
   "week": 6,
@@ -1360,7 +1409,15 @@
   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
   "skill": "Cost projection",
   "date": "2026-10-29",
-  "url": "posts/Max-Moor-week-06.html"
+  "url": "posts/Max-Moor-week-06.html",
+  "meta": {
+   "week": "6",
+   "title": "The Token Bill Is \u20ac0.003 a Month. What an AI Quote Tool Really Costs O&D 3D",
+   "author": "Max",
+   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+   "skill": "Cost projection",
+   "date": "2026-10-29"
+  }
  },
  {
   "week": 6,
@@ -1459,6 +1516,15 @@
   "skill": "Lock-in detection",
   "date": "2026-11-07",
   "url": "posts/andreea-simion-week-07.html"
+ },
+ {
+  "week": 7,
+  "title": "Rent the Seat, Own the Files: A Lock-in Audit of the Coach Hub",
+  "author": "Brecht Masschaele",
+  "beat": "AI in International Management",
+  "skill": "Lock-in detection",
+  "date": "2026-11-23",
+  "url": "posts/brecht-masschaele-week-07.html"
  },
  {
   "week": 7,
@@ -1569,7 +1635,15 @@
   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
   "skill": "Lock-in detection",
   "date": "2026-11-20",
-  "url": "posts/Max-Moor-week-07.html"
+  "url": "posts/Max-Moor-week-07.html",
+  "meta": {
+   "week": "7",
+   "title": "I Priced the Wrong Model Last Week. What Leaving Google Would Cost O&D 3D",
+   "author": "Max",
+   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+   "skill": "Lock-in detection",
+   "date": "2026-11-20"
+  }
  },
  {
   "week": 7,
@@ -1680,6 +1754,60 @@
  },
  {
   "week": 8,
+  "title": "Can a small local AI model handle customer enquiries in Odoo?",
+  "author": "Bentil Benoah Boakye",
+  "beat": "AI in ERP and Business Process Automation",
+  "skill": "Design defense",
+  "date": "2026-11-27",
+  "url": "posts/bentil-benoah-week-08.html"
+ },
+ {
+  "week": 8,
+  "title": "Start Smaller Than You Want: Designing the Weekly Coach Brief",
+  "author": "Brecht Masschaele",
+  "beat": "AI in International Management",
+  "skill": "Design defense",
+  "date": "2026-11-29",
+  "url": "posts/brecht-masschaele-week-08.html"
+ },
+ {
+  "week": 8,
+  "title": "Kojima Productions: Let AI Draft the Handoff, Not Set the Schedule",
+  "author": "Daniel Stefirta",
+  "beat": "AI in Game Production",
+  "skill": "Integration design",
+  "date": "2026-11-27",
+  "url": "posts/daniel-stefirta-week-08.html"
+ },
+ {
+  "week": 8,
+  "title": "Draw the Checkpoint Before the Model: A Scouting AI Design",
+  "author": "Gaetan Werbrouck",
+  "beat": "How Football Clubs Use Data to Find Undervalued Players",
+  "skill": "Design defense",
+  "date": "2026-11-27",
+  "url": "posts/gaetanwerbrouck-week-08.html"
+ },
+ {
+  "week": 8,
+  "title": "The Model Costs \u20ac3 a Month. The Design Decides the Other \u20ac11,000",
+  "author": "Guillaume Vandenweghe",
+  "beat": "What AI really costs in the insurance sector, with a focus on claims handling and customer service",
+  "skill": "Design defense",
+  "date": "2026-11-27",
+  "url": "posts/guillaume-vandenweghe-week-08.html"
+ },
+ {
+  "week": 8,
+  "title": "How I Would Integrate AI into Drewes Freight Forwarding",
+  "author": "Janis Krainis",
+  "beat": "AI and Communication Automation in European Freight Forwarding",
+  "skill": "Design defense",
+  "date": "2026-11-29",
+  "url": "posts/janis-krainis-week-08.html"
+ },
+ {
+  "week": 8,
   "title": "I Defended My Own AI Design to a Board. It Shrank My Business Case.",
   "author": "Jasper Derieuw",
   "beat": "EU and China Trade Compliance in the AI Era",
@@ -1701,6 +1829,33 @@
  },
  {
   "week": 8,
+  "title": "My Fact-Checker Flagged 17 of 18 Real AI Claims. So the Human Step Is the Architecture",
+  "author": "Kirill Kyryllov",
+  "beat": "The Fake Analyst: When AI-Generated Business Reports Get It Wrong",
+  "skill": "Integration & architecture design",
+  "date": "2026-11-29",
+  "url": "posts/kirill-kyryllov-week-08.html"
+ },
+ {
+  "week": 8,
+  "title": "A \u20ac50K Architecture for Customer-Review Intelligence: Design Before Automation",
+  "author": "Ksenija Maruscaka",
+  "beat": "AI in Marketing and Consumer Personalization",
+  "skill": "Integration and architecture design",
+  "date": "2026-11-29",
+  "url": "posts/ksenija-maruscaka-week-08.html"
+ },
+ {
+  "week": 8,
+  "title": "Replacing a \u20ac12,600 Restaurant Agency: A 5-Layer Hybrid AI Architecture",
+  "author": "Levente Sinka",
+  "beat": "",
+  "skill": "",
+  "date": "2026-11-27",
+  "url": "posts/levente-sinka-week-08.html"
+ },
+ {
+  "week": 8,
   "title": "Protecting Author Voice at Standaard Uitgeverij: A Copyediting Gatekeeper Design",
   "author": "Luna Van der Heyden",
   "beat": "Algorithmic Homogenization: The Commercial and Brand Toll of AI Editing Tools in Trade Publishing",
@@ -1715,7 +1870,15 @@
   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
   "skill": "Design defense",
   "date": "2026-11-27",
-  "url": "posts/Max-Moor-week-08.html"
+  "url": "posts/Max-Moor-week-08.html",
+  "meta": {
+   "week": "8",
+   "title": "A \u20ac1,788 Design for a Tool That Reads 12 Emails a Month. Would the Board Approve It?",
+   "author": "Max",
+   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+   "skill": "Design defense",
+   "date": "2026-11-27"
+  }
  },
  {
   "week": 8,
@@ -1725,6 +1888,15 @@
   "skill": "Lock-in detection",
   "date": "2026-11-26",
   "url": "posts/nina-deiter-week-08.html"
+ },
+ {
+  "week": 8,
+  "title": "Who checks the requirements before they reach the recruiter\u2019s system?",
+  "author": "Ruben Naessens",
+  "beat": "AI in international recruitment",
+  "skill": "Design defense",
+  "date": "2026-11-26",
+  "url": "posts/ruben-naessens-week-08.html"
  },
  {
   "week": 8,
@@ -1754,6 +1926,15 @@
  },
  {
   "week": 8,
+  "title": "I Designed the AI News Desk for 8 Advisors. At the Accuracy I Measured, It Still Loses Money in Year 1.",
+  "author": "Viktor De Ganck",
+  "beat": "AI as a retail investor's research desk",
+  "skill": "Design defense",
+  "date": "2026-11-25",
+  "url": "posts/viktor-de-ganck-week-08.html"
+ },
+ {
+  "week": 8,
   "title": "Week 8",
   "author": "andreea-simion",
   "beat": "",
@@ -1769,6 +1950,42 @@
   "skill": "",
   "date": "",
   "url": "posts/andreea-simion-week-08-evidence.html"
+ },
+ {
+  "week": 8,
+  "title": "Week 8",
+  "author": "dalia-el-ghalid",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/dalia-el-ghalid-week-08.html"
+ },
+ {
+  "week": 8,
+  "title": "Week 8",
+  "author": "lima-de-raeve",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/lima-de-raeve-week-08.html"
+ },
+ {
+  "week": 8,
+  "title": "Week 8",
+  "author": "simon-helgeroth",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/simon-helgeroth-week-08.html"
+ },
+ {
+  "week": 9,
+  "title": "The Team Name My Scouting AI Obeyed",
+  "author": "Gaetan Werbrouck",
+  "beat": "How Football Clubs Use Data to Find Undervalued Players",
+  "skill": "Attack surface thinking",
+  "date": "2026-11-30",
+  "url": "posts/gaetanwerbrouck-week-09.html"
  },
  {
   "week": 9,
@@ -1790,6 +2007,15 @@
    "kpis": "0/10 | attacks that worked on Claude Sonnet 5.5 ; 1 | sanctioned bank cleared by a local model ; \u20ac126 | cost of my first fix",
    "takeaways": "In sanctions screening the attacker is the supplier, who writes the text my prompt reads ; Injection resistance belongs to the model, not to the prompt ; Fix the route, not the model"
   }
+ },
+ {
+  "week": 9,
+  "title": "Nobody Hacks a One-Person Studio. That's Not the Good News It Sounds Like.",
+  "author": "Thor Tack",
+  "beat": "AI Cost Decisions for a One-Person DJ & Events Business",
+  "skill": "Attack surface thinking",
+  "date": "2026-11-30",
+  "url": "posts/tackbruneel-week-09.html"
  },
  {
   "week": 9,

@@ -53,8 +53,9 @@
   footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
   @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
 </style>
+<link rel="stylesheet" href="../themes/Max-Moor/theme.css">
 </head>
-<body>
+<body class="themed theme-Max-Moor">
 <nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
 <article>
 <div class="meta">Week 8 · How can AI automation transform the workflow of a digital manufacturing company?</div>
@@ -78,6 +79,7 @@
 <p><em>Where is it weak?</em> In accuracy. Strictly scored, my prompt got 3 and 4 of 13 inputs fully right on two runs. That is a 73% failure rate, and the tool stops paying at 75%. The design is sound; the Build is not ready.</p>
 <h2>The Question</h2>
 <p>The number I am least sure of is the 2 minutes to fix a failed row, because I have never timed it. If real fixes take over 3 minutes, should O&amp;D build this at all, or just fix the form?</p>
+<p><em>AI use: Claude helped draft and structure this post; the data and the tests are mine, and I checked the figures.</em></p>
 <a class="back" href="/">← All posts</a>
 </article>
 <footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
@@ -89,5 +91,7 @@ document.querySelector('.theme').onclick = () => {
   try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
 };
 </script>
+<script type="application/json" id="post-meta">{"week": 8, "title": "A €1,788 Design for a Tool That Reads 12 Emails a Month. Would the Board Approve It?", "author": "Max", "beat": "How can AI automation transform the workflow of a digital manufacturing company?", "skill": "Design defense", "date": "2026-11-27", "folder": "Max-Moor", "slug": "Max-Moor-week-08"}</script>
+<script src="../themes/Max-Moor/theme.js" defer></script>
 </body>
 </html>
