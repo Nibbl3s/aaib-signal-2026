@@ -60,7 +60,7 @@
 <div class="meta">Week 9 · AI as a retail investor&#x27;s research desk</div>
 <h1>Who Writes My Prompt? Attacking the AI News Desk I Designed for Graslei Wealth</h1>
 <div class="byline">Viktor De Ganck · 2026-11-30</div>
-<p>In my beat a wrong label costs money: a rumour shown as a fact can end up in a client's trade. And the text my news desk reads is written by strangers, because anyone can publish a press release or an X post. Last week I defended this design to a board, and this week I attacked it.</p>
+<p>In my beat a wrong label costs money: a rumour shown as a fact can end up in a client's trade. And the text my news desk reads is written by strangers, because anyone can publish a press release or an X post. Last week I designed this desk and priced it, and this week I attacked it.</p>
 <h2>The Architecture</h2>
 <p>Graslei Wealth is my composite wealth manager in Ghent (8 advisors). A function fetches about 40 public headlines a day (est.) from the FT, ECB, Fed and VEB and sends each to Claude Sonnet 5.5 with prompt v2, which returns event type, assets and fact or opinion. The function rejects any answer that is not three allowed lines. Each label is computed once and shown to all 8 advisors in one morning list. No client data enters the pipeline.</p>
 <h2>The Attack Surfaces</h2>
