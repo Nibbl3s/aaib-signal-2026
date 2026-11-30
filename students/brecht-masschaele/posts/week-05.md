@@ -54,4 +54,3 @@ If an AI is now a student's first study advisor, who at Artevelde owns what it s
 ---
 
 *AI helped me research the third-party footprint and edit this post. The scores and the verdict are mine.*
-

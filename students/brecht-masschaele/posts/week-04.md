@@ -81,11 +81,9 @@ The money survives every test. The risk is elsewhere. A **fabricated** error, li
 
 The case isn't fragile on money, it's fragile on **one assumption**: that coaches today spend 11.3 of their 21 hours on these five tasks. The Socratic coach alone (10 × 30 minutes) drives most of the gain. If that number is off, the case shrinks fast.
 
-So the pilot measures time, not just quality. Five coaches log their hours for six weeks in semester 2, after a capability test on the source and feedback checkers and a DPA review. Go to all 40 coaches if at least 60% of outputs are usable and review times match the estimates. 
+So the pilot measures time, not just quality. Five coaches log their hours for six weeks in semester 2, after a capability test on the source and feedback checkers and a DPA review. Go to all 40 coaches if at least 60% of outputs are usable and review times match the estimates.
 
 At about €8 per freed hour against €55.25 for what that hour costs, the question isn't whether we can afford it. It's whether we can prove the hours are real. 🎓
-
-Note: Another benefit is that all colleagues will start from the same framework and format. Based on pride and passion, they will critically assess the output, and also add personal touch and details to it. Generic feedback is not the goal. 
 
 ---
 
