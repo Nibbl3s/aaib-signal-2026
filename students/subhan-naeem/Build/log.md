@@ -293,4 +293,4 @@ Complete these at the relevant checkpoints.
 
 **The failure that would matter most:** A second risk silently dropped while the answer still looks correct, so a consultant has no reason to check it and a client recommendation could leave out a risk.
 
-**What I'd change first:** Write Prompt v2 so the tool gives a main risk and a second risk (or "none"), then run it on the same 15 real snippets twice and compare its answers against my committed expected answers.
+**What I'd change first:** Write Prompt v2 so the tool gives a main risk and a second risk (or "none"), then run it on the same 15 real snippets twice and compare its answers against my committed expected answers. (Done, see Change 2 and Run 3.)
