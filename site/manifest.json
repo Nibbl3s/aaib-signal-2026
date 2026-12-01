@@ -2028,6 +2028,23 @@
  },
  {
   "week": 9,
+  "title": "How Could an AI Quote Tool at O&D 3D Be Attacked? Eight Surfaces, and a Promise I Got Wrong",
+  "author": "Max",
+  "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+  "skill": "Attack surface thinking",
+  "date": "2026-11-30",
+  "url": "posts/Max-Moor-week-09.html",
+  "meta": {
+   "week": "9",
+   "title": "How Could an AI Quote Tool at O&D 3D Be Attacked? Eight Surfaces, and a Promise I Got Wrong",
+   "author": "Max",
+   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+   "skill": "Attack surface thinking",
+   "date": "2026-11-30"
+  }
+ },
+ {
+  "week": 9,
   "title": "Nobody Hacks a One-Person Studio. That's Not the Good News It Sounds Like.",
   "author": "Thor Tack",
   "beat": "AI Cost Decisions for a One-Person DJ & Events Business",
