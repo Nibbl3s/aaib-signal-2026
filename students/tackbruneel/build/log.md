@@ -115,6 +115,31 @@ Failure codes: **F1** wrong · **F2** fabricated · **F3** missed · **F4** form
 **The failure that would matter most now:**
 > T06 on Haiku, both runs: `on_site`, although the prompt now says that a "yes" without saying what is there is `unknown`. The form ticks "Ja" for gear but lists nothing. It's the one dangerous error v2 didn't fix (2/30 = 7%), and no code check catches it because `on_site` is an allowed value. That's why my Week 8 design shows the gear field to me on every draft, whatever the model.
 
+### Run 3 — prompt v2, pre-registered before/after on 20 inputs — Dec 2026
+
+*Added after Lennart's Checkpoint 1 feedback ("Needs supervision": test set and results were committed together). This run is built so the order can be audited in git: each step below is its own commit.*
+
+| Step | What | Commit |
+|---|---|---|
+| 1 | 5 fresh real inputs T16–T20 + expected answers + my judgment calls (`test-set.md`, last section) | `0b3db58` "add fresh test inputs T16-T20" |
+| 2 | Prediction below, agreed 1 Dec 2026, before any run on T16–T20 | this commit |
+| 3 | Raw runs (v2 × 20 inputs × 2, Haiku 4.5) + scores | next commit |
+| 4 | Result vs prediction + cost from one real API call | commit after that |
+
+**Prompt:** v2 exactly as in `prompt.md` (26 Nov 2026), unchanged. **Model:** Claude Haiku 4.5, one fresh session per output that sees only the prompt and one input, as in Week 8. **Inputs:** T01–T20 × 2 runs = 40 outputs. **Scoring:** same all-10-fields rule; expected answers for T01–T15 from 1 Oct 2026, for T16–T20 from 1 Dec 2026.
+
+**Prediction (agreed 1 Dec 2026, before the run):**
+- **T01–T15:** ≈ **22/30** again. v2 already ran on these on 26 Nov (22/30, both runs identical), so this half is a repeat check, not a test. Lennart's suggested "15 → about 24/30" is the v1 → v2 jump on these 15; we already know it came out at 22.
+- **T16–T20 (fresh):** ≈ **4/10**.
+  - T16 ✓✓ (gear named on site, "weet ik nog niet" like T08).
+  - T20 ✓✓ (the e-mail's light & sound request should win under the "remark beats tick box" rule).
+  - T17 ✗✗: light & sound "Nee" → `unknown` (the leftover from T05/T06/T09), and controller "Ja" with nothing listed → `on_site` (T06 again).
+  - T18 ✗✗: the same "Nee" error, and `dj_gear` = `unknown` where I want `on_site` (my answer uses knowledge the prompt doesn't have).
+  - T19 ✗✗: too many contradictions in one input; I expect the start time (18:00 or 22:00 instead of 18:30) or light & sound (`unknown`) to go wrong.
+- **Total:** ≈ **26/40 (65%)**.
+- **Dangerous gear error** (`on_site` where I must bring decks or nobody knows what's there): **4/40** — T06 and T17, both runs.
+- **Biggest risk to this prediction:** T19 and T20 combine a form and an e-mail in one input, a format the prompt never saw in T01–T15. If the model reads only the form part, T20 drops to ✗✗ as well.
+
 ---
 
 ## Changes
