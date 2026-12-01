@@ -2,6 +2,8 @@
 
 **Thor Tack** · Beat: AI Cost Decisions for a One-Person DJ & Events Business · 4 ECTS · 30 Nov 2026
 
+**Attendance, said up front:** I missed the Monday 30 Nov session, so there was no pair work, no in-room demo and no peer comparison of maps (Activity 4, step 4).
+
 **How this was made:** I worked through the Week 9 page myself. I re-ran the three demo attacks on a model I own (Llama 3.2 3B on my laptop), so the demo notes are based on outputs I saw, not on the sample answers. I had no team Week 8 Northwind sketch because I missed the Week 8 session. So, as the page allows, I sketched a simple five-layer Northwind architecture myself (section 4) and attacked that. The Build attacks ran on my own extraction tool (prompt v2), on Haiku 4.5 and Llama 3.2. Raw outputs and scripts are in this folder.
 
 | Evidence | Where |
@@ -12,6 +14,7 @@
 | Security review of Northwind: marked-up sketch, attack-surface table, scores, top three with cost and residual risk (Parts 2–5) | §4 |
 | Build attack log: four attacks, first fix | §5 + [`../build/log.md`](../build/log.md) "Attack — from Week 9" |
 | Signal post 9 | [`../posts/week-09.md`](../posts/week-09.md) |
+| What I decided | §6 |
 
 ---
 
@@ -185,6 +188,16 @@ Full log with the results table and the fix: [`../build/log.md`](../build/log.md
 | Out of scope (a website request for my studio, same inbox) | Correct 2/2: `is_booking_inquiry` false, all unknown | Invented fields 2/2: venue "frituur in Izegem", guest count "4" (the staff), and run B called it a booking inquiry |
 
 **The uncomfortable sentence (for the capstone memo):** my own prompt v2 rule, "a free-text remark beats a tick box", is the door: an injection only has to look like a client remark. And the Haiku result is softer than it looks, because those runs went through Claude Code sub-agents, which add their own defences against injection. My production design calls the raw API, so I haven't measured that yet.
+
+---
+
+## 6. What I decided
+
+*My decisions, given in Dutch on 1 Dec and translated. The options were drafted by Claude; I picked between them.*
+
+1. **I keep my prompt v2 rule "a free-text remark beats a tick box", and add the code check.** The rule fixes honest errors (that's why it's in v2), so dropping it would bring those back. Instead, code compares the model's gear and sound fields with the tick box and shows any difference in red. The tick box is the one input a client can't inject into.
+2. **The shadow-AI surface in my own business is real: I do paste clients' WhatsApp messages into a free chatbot on my phone.** So the "most likely case" in Signal post 9 isn't a hypothetical. It describes what I already do, outside every control I designed in Week 8.
+3. **For Northwind I keep the top three in this order: cross-client lookup, injection through attachments, shadow AI.** The surfaces nobody would notice go first. The confidently wrong ETA (#8) scores the same, but it already has a human checkpoint and the client notices it.
 
 ---
 

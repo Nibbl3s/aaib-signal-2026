@@ -8,6 +8,6 @@
 
 ## Contribution (critique I gave)
 
-- Week 9: no pair or peer work recorded.
+- Week 9: I missed the 30 Nov session, so no pair or peer work.
 
 *AI use: Claude drafted much of the weekly work linked here; every file carries its own disclosure line.*
