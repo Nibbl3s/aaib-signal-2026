@@ -53,3 +53,7 @@ A response passes only if it uses the expected label, provides accurate supporti
 Tests 02–10 were submitted together in two separate new chats using GPT-6 Astra with Medium reasoning effort. Expected answers were not included.
 
 ### Exact submitted batch prompt
+
+## v2 — 2026-11-30
+
+Added decision checks for truck sizes, separate service lists, rail-only text, Russian road wording and exact quotations. [Complete exact prompt](../week-08-evidence/build-prompt-v2.md) · [Pre-run prediction](../week-08-evidence/build-prediction.md) · [Corrected measured result](../week-08-evidence/build-checkpoint.md).
