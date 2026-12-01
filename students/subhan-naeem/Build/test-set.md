@@ -4,7 +4,7 @@ AI Market-Entry Risk Detector — Test Set
 
 This test set evaluates whether the AI Market-Entry Risk Detector consistently classifies international market-entry information into the correct risk category.
 
-The test set contains 15 standard cases and 3 challenge cases. Each case includes an input and an expected category.
+The test set contains 15 standard cases and 3 challenge cases. Each case includes an input and an expected category. Set B (real inputs, collected 29 November 2026) is at the bottom of this file.
 
 ## 1. Standard Test Cases
 
