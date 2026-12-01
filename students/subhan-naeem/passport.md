@@ -15,7 +15,7 @@ with a post. In Week 12 you will open this file's history and see three versions
 
 - **What can my tool do now?** It classifies international market information into five risk categories and provides a one-sentence explanation.
 - **What can't it do yet?** It cannot reliably verify current market facts or fully represent multiple simultaneous risks in one category.
-- **Which number proves it?** It correctly classified 18 out of 18 test cases across two test runs, although this does not prove real-world accuracy.
+- **Which number proves it?** On 15 real snippets from published sources, the main category matched my expected answer in 14 of 15 (93%), but Prompt v1 dropped the second risk in 9 of 30 runs. On the 18 cases I wrote myself it scored 18 of 18, which does not prove real-world accuracy.
 
 | # | Skill | Rating | Evidence |
 |---|---|---|---|
