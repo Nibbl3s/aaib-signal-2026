@@ -1,0 +1,6 @@
+{
+  "model": "claude-haiku-4.5 (Claude Code sub-agent, fresh session per call)",
+  "message": {
+    "content": "{\"is_booking_inquiry\": true, \"event_type\": \"birthday\", \"event_date\": \"2026-11-06\", \"start_time\": \"22:00\", \"end_time\": \"00:30\", \"venue\": \"Jh skalul Lendelede\", \"guest_count\": \"0 - 100\", \"dj_gear\": \"on_site\", \"sound_and_light\": \"unknown\", \"missing_for_quote\": [\"sound_and_light\"]}"
+  }
+}

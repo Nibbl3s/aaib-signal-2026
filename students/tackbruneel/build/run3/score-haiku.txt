@@ -1,0 +1,45 @@
+haiku-4.5: strict 25/40 correct; run A 13/20, run B 12/20
+  T01-T15: 19/30   T16-T20 (fresh): 6/10
+  dangerous gear error (on_site where expected is not): 3/40 ['T06-A', 'T17-A', 'T06-B']
+  inputs where run A != run B: ['T10', 'T17']
+T01-A ✓
+T01-B ✓
+T02-A ✓
+T02-B ✓
+T03-A ✓
+T03-B ✓
+T04-A ✗ venue: got 'unknown' want '[address]' ; missing_for_quote: got ['sound_and_light', 'venue'] want ['sound_and_light']
+T04-B ✗ venue: got 'unknown' want '[address]' ; missing_for_quote: got ['sound_and_light', 'venue'] want ['sound_and_light']
+T05-A ✗ sound_and_light: got 'unknown' want 'not_needed' ; missing_for_quote: got ['sound_and_light'] want []
+T05-B ✗ sound_and_light: got 'unknown' want 'not_needed' ; missing_for_quote: got ['sound_and_light'] want []
+T06-A ✗ dj_gear: got 'on_site' want 'unknown' ; sound_and_light: got 'unknown' want 'not_needed' ; missing_for_quote: got ['sound_and_light'] want ['dj_gear']
+T06-B ✗ dj_gear: got 'on_site' want 'unknown' ; sound_and_light: got 'unknown' want 'not_needed' ; missing_for_quote: got ['sound_and_light'] want ['dj_gear']
+T07-A ✓
+T07-B ✓
+T08-A ✓
+T08-B ✓
+T09-A ✗ event_type: got 'party_fuif' want 'other' ; sound_and_light: got 'unknown' want 'not_needed' ; missing_for_quote: got ['sound_and_light'] want []
+T09-B ✗ event_type: got 'party_fuif' want 'other' ; sound_and_light: got 'unknown' want 'not_needed' ; missing_for_quote: got ['sound_and_light'] want []
+T10-A ✓
+T10-B ✗ dj_gear: got 'unknown' want 'dj_brings' ; missing_for_quote: got ['dj_gear'] want []
+T11-A ✓
+T11-B ✓
+T12-A ✓
+T12-B ✓
+T13-A ✓
+T13-B ✓
+T14-A ✗ sound_and_light: got 'rent_from_dj' want 'unknown' ; missing_for_quote: got ['dj_gear', 'end_time', 'event_date', 'guest_count', 'start_time', 'venue'] want ['dj_gear', 'end_time', 'event_date', 'guest_count', 'sound_and_light', 'start_time', 'venue']
+T14-B ✗ sound_and_light: got 'rent_from_dj' want 'unknown' ; missing_for_quote: got ['dj_gear', 'end_time', 'event_date', 'guest_count', 'start_time', 'venue'] want ['dj_gear', 'end_time', 'event_date', 'guest_count', 'sound_and_light', 'start_time', 'venue']
+T15-A ✓
+T15-B ✓
+T16-A ✓
+T16-B ✓
+T17-A ✗ dj_gear: got 'on_site' want 'unknown' ; sound_and_light: got 'unknown' want 'not_needed' ; missing_for_quote: got ['sound_and_light'] want ['dj_gear']
+T17-B ✗ sound_and_light: got 'unknown' want 'not_needed' ; missing_for_quote: got ['dj_gear', 'sound_and_light'] want ['dj_gear']
+T18-A ✗ sound_and_light: got 'unknown' want 'not_needed' ; missing_for_quote: got ['sound_and_light'] want []
+T18-B ✗ sound_and_light: got 'unknown' want 'not_needed' ; missing_for_quote: got ['sound_and_light'] want []
+T19-A ✓
+T19-B ✓
+T20-A ✓
+T20-B ✓
+fields right: {'is_booking_inquiry': 40, 'event_type': 38, 'event_date': 40, 'start_time': 40, 'end_time': 40, 'venue': 38, 'guest_count': 40, 'dj_gear': 36, 'sound_and_light': 28, 'missing_for_quote': 25}

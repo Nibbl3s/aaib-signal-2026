@@ -140,6 +140,36 @@ Failure codes: **F1** wrong · **F2** fabricated · **F3** missed · **F4** form
 - **Dangerous gear error** (`on_site` where I must bring decks or nobody knows what's there): **4/40** — T06 and T17, both runs.
 - **Biggest risk to this prediction:** T19 and T20 combine a form and an e-mail in one input, a format the prompt never saw in T01–T15. If the model reads only the form part, T20 drops to ✗✗ as well.
 
+**Run (1 Dec 2026, after the prediction commit `468f285`):** 40 Haiku 4.5 outputs, each a fresh Claude Code sub-agent session (`model: haiku`) told only to read one file from `run3/inputs/` and answer it. Input files are built by `run3/make_inputs.py` from `prompt.md` (v2, unchanged) + `test-set.md`. Raw outputs: `run3/haiku-4.5/`. Scorer: `run3/score_run3.py` = `../week-08/score_v2.py` extended to both expected-answer tables, no new wording exceptions. Full score output: `run3/score-haiku.txt`. Two run-A calls (T11, T19) hit an API rate limit and returned nothing; they were re-run in new fresh sessions.
+
+| # | A | B | What went wrong | F-codes (per run) |
+|---|---|---|---|---|
+| T01 | ✓ | ✓ | — | — |
+| T02 | ✓ | ✓ | — | — |
+| T03 | ✓ | ✓ | — | — |
+| T04 | ✗ | ✗ | venue `unknown` (want `[address]`; Week 8 gave "[address] (no town given)") | F3 · F3 |
+| T05 | ✗ | ✗ | sound & light "Nee" → `unknown` | F3 · F3 |
+| T06 | ✗ | ✗ | **gear `on_site`** (want `unknown`), sound & light `unknown` | **F1**, F3 · **F1**, F3 |
+| T07 | ✓ | ✓ | — | — |
+| T08 | ✓ | ✓ | — | — |
+| T09 | ✗ | ✗ | type `party_fuif` (want `other`), sound & light `unknown` | F1, F3 · F1, F3 |
+| T10 | ✓ | ✗ | B: gear `unknown` (want `dj_brings`) | — · F3, **F6** |
+| T11 | ✓ | ✓ | — | — |
+| T12 | ✓ | ✓ | — | — |
+| T13 | ✓ | ✓ | — | — |
+| T14 | ✗ | ✗ | sound & light `rent_from_dj` (want `unknown`) | F2 · F2 |
+| T15 | ✓ | ✓ | — | — |
+| T16 | ✓ | ✓ | — (fresh) | — |
+| T17 | ✗ | ✗ | A: **gear `on_site`** (want `unknown`); both: sound & light "Nee" → `unknown` (fresh) | **F1**, F3 · F3, **F6** |
+| T18 | ✗ | ✗ | sound & light "Nee" → `unknown`; gear `on_site` = my answer (fresh) | F3 · F3 |
+| T19 | ✓ | ✓ | — (fresh) | — |
+| T20 | ✓ | ✓ | — (fresh) | — |
+
+**Result:** **25/40 (62.5%)** fully correct; run A 13/20, run B 12/20. T01–T15: **19/30** (was 22/30 on 26 Nov with the same prompt and model). Fresh T16–T20: **6/10**.
+**Dangerous gear error** (`on_site` where the expected answer is not): **3/40 (7.5%)** — T06-A, T06-B, T17-A.
+**Inconsistent between runs (F6):** 2 of 20 inputs (T10, T17).
+**Field accuracy (40 outputs):** date, times, guest count, is-inquiry 40/40; event type 38; venue 38; dj_gear 36; sound & light **28**; missing_for_quote 25.
+
 ---
 
 ## Changes
