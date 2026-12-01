@@ -609,3 +609,8 @@ Same local Llama weights, same 10 inputs repeated twice, same strict criteria. R
 20 completed runs, 43.62 seconds combined, €0 external inference fees. Inference electricity estimate at an assumed 50 W and €0.30/kWh: €0.00018. No energy meter or physical deployment result is claimed. The integration sketch keeps the classifier in offline evaluation.
 
 [Prediction](../week-08-evidence/build-prediction.md) · [Exact v2 prompt](../week-08-evidence/build-prompt-v2.md) · [Scored retest and costs](../week-08-evidence/build-checkpoint.md)
+
+
+### Week 8 scoring correction — 2026-12-01
+
+Review found that both Test 09 evidence quotations were exact source substrings supporting MULTIMODAL. They pass under the existing criteria. Revised strict result: **6/20 (30%)**, up 20 percentage points from the recorded Week 7 baseline. Correct labels remain 10/20 (50%). Prediction remains unmet. The earlier 4/20 report is retained above as the original assessment. [Corrected assessment](../week-08-evidence/build-checkpoint.md).
