@@ -122,9 +122,9 @@ Failure codes: **F1** wrong · **F2** fabricated · **F3** missed · **F4** form
 | Step | What | Commit |
 |---|---|---|
 | 1 | 5 fresh real inputs T16–T20 + expected answers + my judgment calls (`test-set.md`, last section) | `0b3db58` "add fresh test inputs T16-T20" |
-| 2 | Prediction below, agreed 1 Dec 2026, before any run on T16–T20 | this commit |
-| 3 | Raw runs (v2 × 20 inputs × 2, Haiku 4.5) + scores | next commit |
-| 4 | Result vs prediction + cost from one real API call | commit after that |
+| 2 | Prediction below, agreed 1 Dec 2026, before any run on T16–T20 | `468f285` "pre-registered prediction" |
+| 3 | Raw runs (v2 × 20 inputs × 2, Haiku 4.5) + scores | `c72a051` "run prompt v2 2x on T01-T20" |
+| 4 | Result vs prediction + cost from one real API call | the commit after `c72a051` |
 
 **Prompt:** v2 exactly as in `prompt.md` (26 Nov 2026), unchanged. **Model:** Claude Haiku 4.5, one fresh session per output that sees only the prompt and one input, as in Week 8. **Inputs:** T01–T20 × 2 runs = 40 outputs. **Scoring:** same all-10-fields rule; expected answers for T01–T15 from 1 Oct 2026, for T16–T20 from 1 Dec 2026.
 
@@ -169,6 +169,44 @@ Failure codes: **F1** wrong · **F2** fabricated · **F3** missed · **F4** form
 **Dangerous gear error** (`on_site` where the expected answer is not): **3/40 (7.5%)** — T06-A, T06-B, T17-A.
 **Inconsistent between runs (F6):** 2 of 20 inputs (T10, T17).
 **Field accuracy (40 outputs):** date, times, guest count, is-inquiry 40/40; event type 38; venue 38; dj_gear 36; sound & light **28**; missing_for_quote 25.
+
+**Result vs prediction (written after the run, 1 Dec 2026):**
+
+| | Predicted (`468f285`) | Measured (`c72a051`) | |
+|---|---|---|---|
+| Total | ≈ 26/40 | **25/40** | close, but for the wrong reasons (below) |
+| T01–T15 (repeat) | ≈ 22/30 | **19/30** | **wrong**: same prompt, same model, 3 fewer |
+| T16–T20 (fresh) | ≈ 4/10 | **6/10** | too pessimistic: T19 ✓✓ |
+| Dangerous gear error | 4/40 (T06, T17) | **3/40** (T06 ×2, T17-A) | T17-B said `unknown` |
+
+Where the prediction was wrong:
+1. **I treated 22/30 as a fixed fact.** On 26 Nov both runs agreed on all 15 inputs, so I expected the same again. Instead T04 lost its venue in both runs (`unknown` instead of `[address]`) and T10-B dropped the gear to `unknown`. 22/30 was one sample, not a property of v2. Run-to-run agreement on one day says nothing about the next session.
+2. **T19 was easier than I thought.** I expected a form plus a contradicting e-mail to break something. Both runs took the e-mail's date (19 Feb), the 18:30 start and `rent_from_dj`. When the free text explicitly corrects the form ("de juiste datum is … ipv …"), the "remark beats tick box" rule works. The risk I named (the model reads only the form part) did not happen on T19 or T20.
+3. **T18 came out "right" on gear for the wrong reason.** I want `on_site` because I know the venue. The model said `on_site` because the tick box says "Ja", which is exactly the behaviour that is wrong on T06 and T17-A. On "Ja, but nothing (or nothing useful) listed" the model said `on_site` in 5 of 6 outputs, whatever my prompt says. So this does not show that the gear rule works. It shows the model ignores it.
+
+Where it was right: T16, T20 ✓✓; T17 and T18 ✗ on the "Nee" light & sound reading; the gear error stayed on T06.
+
+**The biggest error is still my own key against my own prompt.** `sound_and_light` is wrong in 12 of 40 outputs: 10 times a "Nee" to "rent light & sound via Thorax?" read as `unknown` (T05, T06, T09, T17, T18), twice T14's invented `rent_from_dj`. My expected answers read "Nee" as `not_needed`; prompt v2 defines `not_needed` as "the venue or the client already has them", and "no, I don't want to rent" doesn't say that. Same pattern as Run 1: the model follows the prompt, I mark it wrong. It's a cheap fix, but it's a v3 change, so it gets its own prediction first. Not fixed here.
+
+**What this means for the dangerous error:** 3/40 = 7.5%, against 2/30 = 7% in Week 8 and 4/30 = 13% with v1. v2 did not get it below 7% on new data. The Week 9 fix (code compares the model's `dj_gear` with the form's tick box and the gear text, and flags any `on_site` without named gear) stays the first thing to build.
+
+**Cost of v2, from one real API call (1 Dec 2026):** `run3/api_call_v2.py` sent prompt v2 + T09 to `gemini-3.1-flash-lite`, the same model and input as Week 6 (raw response with Google's `usageMetadata`: `run3/api/v2-T09.json`).
+
+| | Prompt v1 (Week 6, T09) | Prompt v2 (today, T09) |
+|---|---|---|
+| Tokens in / out (measured) | 949 / 157 | **1,349 / 153** (+42% in) |
+| Cost per call, Gemini 3.1 Flash-Lite ($0.25 / $1.50 per 1M) | $0.00047 | **$0.00057** |
+| Cost per call, Haiku 4.5 ($1 / $5 per 1M)* | $0.0017 | **$0.0021** |
+| Per year at ~35 inquiries (Haiku) | $0.06 | **$0.07** |
+
+\*Haiku cost = the measured Gemini token counts × Haiku's price. Anthropic's tokenizer counts a little differently, so this is an estimate, not a Haiku measurement. I have no Anthropic API key; the Haiku runs went through Claude Code sub-agents, which don't report token counts. Prices as in Weeks 6 and 8. Latency: 1.5 s. Side note (n = 1, not a result): Gemini answered T09 with `not_needed`, the reading I want, where Haiku said `unknown` 4 times out of 4.
+
+**Conclusion:** v2 costs about 1 cent more a year than v1. The token cost doesn't matter. What still decides whether the tool is worth it is the 7.5% gear error, at about €300 per miss.
+
+**What I decided** *(Thor, own words, picked from two drafts on 1 Dec 2026):*
+> I picked the 5 fresh inputs, wrote every judgment call myself (T18 on_site because I know the venue, T19 18:30 + rent, T20 rent) and kept the prediction at 26/40 although the old 15 were already known.
+
+*AI use (Run 3): Claude found the candidate inquiries in my booking-form sheet and Gmail, anonymised them, built the input files, ran the 40 Haiku calls as fresh sub-agent sessions, wrote the scorer and API script, and drafted this section. I chose the five inputs, made every judgment call and agreed to the prediction before the run; I ran the API call with my own key.*
 
 ---
 
