@@ -213,18 +213,18 @@ Even though all four basic attacks failed when I kept the system instructions se
 ## Checkpoint summaries
 
 ### Checkpoint 1 — Week 4
-> **What it does:** —  
-> **Measured:** — % on — inputs  
-> **Dominant failure type:** —  
-> **The failure that would matter most:** —  
-> **What I'd change first:** —  
+> **What it does:** An automated pre-publication audit tool that checks job advertisements for clarity and missing details across seven criteria.  
+> **Measured:** 30% on 20 inputs (10 job ads, each run twice — 3 correct out of 10)  
+> **Dominant failure type:** F1 Wrong (5) and F6 Inconsistent between runs (5) — the same prompt and the same input gave different answers in 5 of 10 ads.  
+> **The failure that would matter most:** The wrong application deadline (rows 4 and 5). The tool gave a wrong date, in both runs on the English teacher ad. A reviewer would trust the date and report the ad as clear, while a real applicant could miss the deadline or apply too late. A wrong date looks just as confident as a correct one, so it is hard to spot without reading the ad.  
+> **What I'd change first:** Replace subjective vagueness evaluation with strict factual extraction rules, standardized fallback values ("Missing"), lexical category mappings (employment extent, language names only, structural must/nice-to-have markers), and multi-city location filtering (excluding HQ/background cities).  
 
 ### Checkpoint 2 — Week 8
-> **Changed since CP1:** —  
-> **Measured now:** — % (was — %)  
-> **Did my change do what I predicted?** —  
-> **Cost per run at realistic volume:** —  
-> **What I now know that I didn't in Week 4:** —  
+> **Changed since CP1:** Replaced subjective vagueness evaluation with strict factual extraction rules, standardized fallback values ("Missing"), lexical category mappings (employment extent, language names only, structural must/nice-to-have markers), and multi-city location filtering (excluding HQ/background cities).  
+> **Measured now:** 67% (6/9 — 1 ad URL no longer live) (was 30%)  
+> **Did my change do what I predicted?** Yes — pass rate more than doubled (+37 percentage points), confirming that strict extraction rules eliminate ambiguity errors, though remaining edge cases still prevent 100% accuracy.  
+> **Cost per run at realistic volume:** $0.00054225 per run on gemini-3.1-flash-lite ($0.18/month at Academic Work's realistic volume of 334 ads/month) and $0.002154 per run on Gemini Hydrogen for the updated prompt ($0.72/month at 334 ads/month).  
+> **What I now know that I didn't in Week 4:** The true cost of the tool is driven by human error correction rather than API tokens — at a 70% error rate, fixing mistakes costs €1,715/month, which is ~10,300× higher than the $0.18 monthly token bill. Even after strict extraction rules raise accuracy to 67%, remaining edge cases mean the tool cannot run without human oversight.  
 
 ### Checkpoint 3 — Week 12
 > **Final measured performance:** — % on — inputs  
