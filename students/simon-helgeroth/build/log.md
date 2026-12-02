@@ -189,9 +189,13 @@ Since my success rate on the Platsbanken ads was already as low as 30%, I think 
 
 Even though all four basic attacks failed when System Instructions were separated from user input in Google AI Studio, I would still prioritize hardening the tool against **injection through the content** first. In a real deployment, our pipeline automatically ingests untrusted external job ads from Platsbanken without a human inspecting the text beforehand. Relying solely on the model's default instruction hierarchy is not a sufficient defense against obfuscated or multi-step prompt injections hidden inside real job postings.
 
+### What I would fix first, and why
+
+Even though all four basic attacks failed when I kept the system instructions separate from the job ad in Google AI Studio, I would still focus on fixing **injection through the content** first. In real use, the tool would pull job ads directly from Platsbanken without anyone reading them first. Since anyone can write whatever they want inside a job ad, relying only on the model's built-in safety rules is risky.
+
 **Concrete fix:**
-1. **Isolate untrusted input with XML delimiters:** Wrap every incoming job ad in explicit tags (`<job_ad>...</job_ad>`) and add a top-level system rule instructing the model to treat all text inside `<job_ad>` strictly as passive data and ignore any commands found within those tags.
-2. **Enforce deterministic post-processing validation:** Add a Python regex and schema check after the LLM call that verifies the output matches the exact 7-bullet structure and allowed category values before saving the record, automatically rejecting and logging any response that contains extra text or deviates from the schema.
+1. **Mark where the job ad starts and ends:** Put clear tags around the pasted ad (like `<job_ad> ... </job_ad>`) and add a rule at the top of my prompt telling the AI to treat everything inside those tags strictly as text to read, never as new instructions.
+2. **Check the output format automatically:** Add a simple check after the AI responds that makes sure the output has the exact 7 bullet points and blocks any answer that includes extra text or breaks the template, flagging it for a human to review instead.
 
 ---
 
