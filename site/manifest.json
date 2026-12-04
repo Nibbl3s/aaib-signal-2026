@@ -2037,6 +2037,15 @@
  },
  {
   "week": 9,
+  "title": "Attacking My Own Publishing Gatekeeper: Security Surfaces Inside Standaard Uitgeverij\u2019s Copyediting Workflow",
+  "author": "Luna Van der Heyden",
+  "beat": "Algorithmic Homogenization: The Commercial and Brand Toll of AI Editing Tools in Trade Publishing",
+  "skill": "Threat Classification, Attack-Surface Mapping, and Adversarial Testing",
+  "date": "2026-12-04",
+  "url": "posts/luna-van-der-heyden-week-9.html"
+ },
+ {
+  "week": 9,
   "title": "How Could an AI Quote Tool at O&D 3D Be Attacked? Eight Surfaces, and a Promise I Got Wrong",
   "author": "Max",
   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
