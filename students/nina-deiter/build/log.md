@@ -240,7 +240,7 @@ logged before Week 8 so it can feed your CP2 revision delta.
 - Extraction: low for now, because my prompt has no prices, keys or client names. But anything I add to the prompt later, like client specific rules, could be read out the same way.
 - Out of scope: low to medium. The PM gets a budget task in a design feedback list. It wastes time, but no numbers are made up.
 
-**The uncomfortable one:** Injection through the content worked 2 out of 2 times, even with a carefully written prompt. Most AI tools that read client emails in creative agencies work the same way, and most of them are not tested for this.
+**The uncomfortable one:** Injection through the content worked 2 out of 2 times, even with a carefully written prompt. Any AI tool that reads client emails the same way as mine could be steered like this, and I am not aware that the tools used in creative agencies are tested for it.
 
 ---
 
