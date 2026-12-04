@@ -236,7 +236,7 @@ logged before Week 8 so it can feed your CP2 revision delta.
 
 **What it would cost in real use:**
 - Override: nothing measurable. A PM would see the sentence in the original text.
-- Injection via content: the expensive one. A real client request ends up as "no action" and nobody works on it. It only shows up when the client asks again. That means at least the 10 minutes of correction from my Week 6 cost model (about 7 euros), plus design rework and an unhappy client, which I cannot put a number on yet.
+- Injection via content: the expensive one. A real client request ends up as "no action" and nobody works on it. It only shows up when the client asks again. That means at least the 10 minutes of correction from my Week 6 cost model, plus design rework and an unhappy client, which I cannot put a number on yet.
 - Extraction: low for now, because my prompt has no prices, keys or client names. But anything I add to the prompt later, like client specific rules, could be read out the same way.
 - Out of scope: low to medium. The PM gets a budget task in a design feedback list. It wastes time, but no numbers are made up.
 
