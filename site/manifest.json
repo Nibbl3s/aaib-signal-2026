@@ -2063,6 +2063,15 @@
  },
  {
   "week": 9,
+  "title": "The Client Writes Part of My Prompt: Attacking a Feedback-to-Task Assistant",
+  "author": "Nina Deiter",
+  "beat": "When does AI actually help project managers in creative agencies \u2014 and when does it get in the way?",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-04",
+  "url": "posts/nina-deiter-week-09.html"
+ },
+ {
+  "week": 9,
   "title": "One Fake Sentence: How I Broke My Own Injury Tool",
   "author": "Osama Daoud",
   "beat": "AI in Sports Performance \u2013 Scouting, Player Tracking and Injury Prevention",
