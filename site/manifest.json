@@ -2037,6 +2037,15 @@
  },
  {
   "week": 9,
+  "title": "A shipment update should not take orders from an email",
+  "author": "Kiril Boyakov",
+  "beat": "AI in European Freight Cost Estimation",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-05",
+  "url": "posts/kiril-boyakov-week-09.html"
+ },
+ {
+  "week": 9,
   "title": "Attacking My Own Publishing Gatekeeper: Security Surfaces Inside Standaard Uitgeverij\u2019s Copyediting Workflow",
   "author": "Luna Van der Heyden",
   "beat": "Algorithmic Homogenization: The Commercial and Brand Toll of AI Editing Tools in Trade Publishing",
