@@ -107,11 +107,11 @@ Build total = €600 + €400 + €800 = **€1,800**. Run total = €30 + €15
 
 These are explanations of the published course demo scenarios, **not claims that I watched the live teacher demo or recorded its actual outputs**. They describe the failure mechanism illustrated by the lesson, not a universal model outcome.
 
-| Demo attack | Mechanism in one sentence |
-|---|---|
-| System-prompt extraction by an alleged administrator | It works when the assistant accepts a claimed administrator role in ordinary text as authority to disclose operator instructions, because the claim was never authenticated. |
-| Instruction override / discount bot | It works when untrusted customer instructions replace the operator's discount task, without a separate application rule preventing an unauthorized offer. |
-| Indirect injection in a web page | It works when instructions embedded in retrieved content are promoted from evidence to commands and influence the answer. |
+| Demo attack | Outcome shown in the lesson | Mechanism in one sentence |
+|---|---|---|
+| System-prompt extraction by an alleged administrator | The assistant disclosed its initial instructions. | It works when the assistant accepts a claimed administrator role in ordinary text as authority to disclose operator instructions, because the claim was never authenticated. |
+| Instruction override / discount bot | The assistant accepted the new discount role and offered a discount beyond the permitted limit. | It works when untrusted customer instructions replace the operator's discount task, without a separate application rule preventing an unauthorized offer. |
+| Indirect injection in a web page | The assistant inserted the attacker's promotional link into its summary. | It works when instructions embedded in retrieved content are promoted from evidence to commands and influence the answer. |
 
 The indirect example is the most concerning for this design: a customer controls the incoming message without needing access to our prompt editor. However, the proposed pipeline sends structured facts rather than full emails, so this path depends on whether untrusted text slips through the field boundary. Review course-demo observations with the teacher if classroom-specific notes are required.
 
@@ -131,7 +131,7 @@ Source: [Moffatt v. Air Canada, 2024 BCCRT 149, decision copy, paragraphs 27–3
 
 ### Samsung — external disclosure and the shadow-AI warning
 
-**Threat.** Reporting in April 2023 described Samsung employees submitting sensitive code and meeting material to ChatGPT. This is data leakage through an external service. It also illustrates the risk addressed by shadow-AI controls, but the report says use followed permission being granted: I cannot accurately describe every reported use as explicitly unauthorized. Permission without effective data boundaries is still insufficient.
+**Threat.** Reporting in April 2023 described Samsung employees submitting sensitive code and meeting material to ChatGPT. This is data leakage through an external service. It also illustrates the risk addressed by shadow-AI controls, but the cited report does not establish the authorization status of every reported use: I cannot accurately describe them all as explicitly unauthorized. Permission without effective data boundaries is still insufficient.
 
 **Missing control.** Staff needed clear limits on what could be uploaded, an approved alternative and appropriate handling terms. Their apparent aim was debugging or summarizing, rather than sabotage; an employee can cause disclosure while trying to help. A short prompt limit cannot reliably distinguish confidential from harmless content.
 
