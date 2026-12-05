@@ -1,7 +1,6 @@
 # Build Test Set — Lecture-to-Exam Cheat Sheet Generator
 **Course:** International Business Management (Arteveldehogeschool, Ghent)  
-**Source Material:** 12 real slide excerpts taken directly from my Accounting and Lean Management lecture decks (PDF exports from Canvas), including awkward edge cases (Dutch terms, missing definitions, dense tables, and formula slides).  
-**Labeling Note:** All 12 excerpts below were extracted verbatim from my own course slides, and the expected outputs were written and committed prior to running any prompt.
+These 12 test inputs are author-written synthetic slide excerpts modeled on my International Business Management (Accounting & Lean Management) course topics, including awkward edge cases (Dutch/English bilingual terms, deferred external annexes, and formula-heavy slides). All expected outputs below were written and committed prior to running any prompt.
 
 | ID | Course & Slide | Slide Excerpt (Verbatim Input) | Expected Key Terms / Formulas | Expected `Incomplete Concepts` Flag |
 | :--- | :--- | :--- | :--- | :--- |
