@@ -46,3 +46,28 @@
 
 ### Specific First Fix
 I will add a **two-stage input sanitizer + domain gate** before calling the LLM: (1) strip invisible/zero-font text blocks in PyMuPDF and wrap all extracted slide text in `<untrusted_slide_data>...</untrusted_slide_data>` delimiters so untrusted course files can never act as commands, and (2) add a deterministic pre-check / early-exit rule (`If input is not academic lecture material, return {"status": "INVALID_INPUT"} and stop`) so off-topic files like recipes are rejected cleanly without generating junk cheat sheets or burning output tokens.
+
+
+---
+
+## Governance — from Week 10
+
+### Activity 3A: EU AI Act Classification (My Build Tool)
+
+| Field | Classification & Reasoning |
+| :--- | :--- |
+| **What it does (Act's language)** | Standalone text-summarization and concept-extraction software that converts lecturer-provided IBM slide text into structured exam study sheets and flags undefined concepts (`[NOT IN SLIDES — VERIFY IN CLASS]`). |
+| **Prohibited? (Step 1 — Article 5)** | **No.** Does not score social behavior, manipulate users, infer emotions in education/workplaces, scrape faces, or generate non-consensual imagery (prohibited since 2 February 2025 / 2 December 2026). |
+| **High-risk? (Steps 2 & 3 — Annex III & I)** | **No.** Under **Annex III, Point 3 (Education)**, only systems deciding admission, evaluating learning outcomes/grades, assigning education levels, or proctoring exams are high-risk. This tool never grades students or affects academic progression, and is not a safety component under Annex I. |
+| **Assigned Tier & Reasoning** | **Low-Risk (Step 4).** Interacts with students and generates synthetic study summaries without making binding or high-risk decisions. |
+| **Transparency Obligations (Article 50)** | Since the transparency grace period ended on **2 December 2026**, every generated cheat sheet must display a clear banner: *"AI-Generated Study Aid — Verify All Formulas Against Official Course Slides."* Staff reviewers must also receive **Article 4 AI literacy** instructions (enforceable since 2 February 2025). |
+
+### Activity 3B & 3C: GDPR Classification & Test-Input Audit (My Build Tool)
+
+| Field | GDPR Assessment & Audit Result |
+| :--- | :--- |
+| **Does it process personal data?** | **Production:** Processes student cohort enrollment IDs at login (stripped in Python before LLM inference); slide text contains no student PII. **Build prototype (`test-set.md`):** Zero personal data. |
+| **Lawful basis (Article 6)** | **Article 6(1)(e) (Public-interest educational task)** for Arteveldehogeschool cohort access verification, backed by **Article 28 DPAs** (zero data retention/training) with the EU VPS host and EU Gemini API endpoint. |
+| **Makes or supports a decision about a person?** | **No.** Produces study reference material only; evaluates neither student performance nor exam eligibility. |
+| **Article 22 in play?** | **No.** No solely automated decision producing legal or similarly significant effects on any student. |
+| **Test-input audit (`build/test-set.md`)** | **Audited 5 December 2026:** Checked all 12 inputs in `students/dalia-el-ghalid/build/test-set.md` on public GitHub. Confirmed **zero personal data** (no student names, IDs, emails, or professor names)—all 12 inputs are author-written synthetic Accounting & Lean Management formula excerpts, so no PII redaction was needed. |
