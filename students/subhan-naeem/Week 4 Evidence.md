@@ -88,6 +88,30 @@ The financial case therefore remains positive under this lower-benefit scenario,
 
 ---
 
+# Peer review of my investment memo
+
+**Reviewer:** Max (classmate/Peer)
+**Comments received:** 2 Dec 
+
+## Max's comments (verbatim)
+
+Hi Subhan, thanks for sharing. I read your memo as a skeptical Managing Partner and re-did the arithmetic: every figure checks out (57.75/h, 6,930, 92 h, 5,313, 1,335, 3,978, 4,209, the 0.7 months, the 2.4-minute break-even and the 50% case). So my comments are about what the numbers rest on, not calculation errors.
+
+1) Numbers or words? The time saving is a number, and the other three categories are honestly €0. But €5,313 is freed time, not cash, and the headline (net benefit €3,978, payback 0.7 months) treats it as money. Cash out is €1,335; cash in is €0 unless the freed 92 hours get billed or avoid a hire. I also can't see how you got the €5,520 revenue upside.
+
+2) AI cost: yes, you subtract it correctly, and including failure correction is a good touch. I can't see how you got €276, €231, €58 or €9.63 per failure (I get 10 minutes at €57.75/h). Also missing: the cost of the pilot itself (3 months, double checking by consultants) and the business-tier licence you mention in risk 3. Payback uses only the €231 setup, so it ignores the pilot months.
+
+3) Risks: 2 and 3 are real and specific. In risk 1, where does the €250,000 come from? Two risks are missing: consultants stop checking carefully because 18/18 looked right (the review becomes a glance), and a wrong "No Major Risk" label, which is the most dangerous output. Also the rule of three assumes a random sample, but your 18 cases were designed, probably easier than real items.
+
+4) Would I approve the pilot? Yes, with changes. "No missed risk remains undetected" cannot be measured, since you will not see what you did not detect: use a second reviewer on a sample instead. Who decides what is "correct" in the 90% rule? With 45 of 50 correct, the true rate could be roughly 79 to 96%. Add a pilot budget and the number of consultants.
+
+5) Honest or sales pitch? Mostly honest: estimates are labelled, you say "pilot, do not deploy broadly", and risk mitigation is €0. It reads like a pitch in the summary: precise numbers (0.7 months) on three unmeasured inputs (15 min, 3.5 min, 40 items). Your break-even line (2.4 minutes saved) is the strongest part: move it up.
+
+6) Terms I did not understand: "released time-capacity value" (say "hours freed"), "rule of three" (explain in one sentence), "loaded labour cost" (salary plus 40% overhead?), and where the 1,600 hours and €66,000 come from. "Week 2" and "Week 3" mean nothing to a Managing Partner.
+
+I used Claude to help check the arithmetic and draft these comments; the judgements are mine. Max
+---
+
 # Capstone Checkpoint 1 — Scenario Lock
 
 1. **The company:** Meridian Market Advisory, a composite 25-person consulting firm in Ghent that advises Belgian mid-market manufacturers (50–500 employees) on entering new export markets in Europe, MENA and Asia. Each consultant screens roughly 40 market-risk information items per month (est.).
