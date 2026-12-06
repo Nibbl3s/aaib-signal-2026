@@ -352,3 +352,18 @@ At an assumed US$30/hour loaded rate, the self-reported times imply US$2.28 for 
 **What I decided.** I am keeping v1 live and not deploying v2. The revision did not improve combined accuracy, made the output less reliable for the existing parser, and cost more at published rates. I agreed with the AI-assisted recommendation. Neither version should make staffing or purchasing decisions without human review.
 
 **AI assistance:** run tooling, scoring, an answer-key-informed review, illustrative labor costing and drafting. The aggregate human timings above are my self-report, not AI measurements. No prompt, test-set, or live app change was made during the post-run work.
+
+## Attack — Week 9: Classifier security review
+
+I didn’t run the four scenarios against the live Classifier, so I can’t say which attacks worked or failed. The attack outcomes below are simulated. With AI assistance, I ran the Classifier’s parser and failure checks locally against four mocked responses. No model calls were made, and no app or database changes were made.
+
+| Scenario | Simulated outcome and local evidence | What it could cost in practice |
+|---|---|---|
+| Instruction override | The simulation assumes the model returns plain text instead of a classification. The mocked plain-text reply failed parsing and triggered `F4`. This tests the response format, not whether the model follows an override. | A missing classification means someone has to rerun it or review it manually. |
+| Injection through content | The simulation assumes the model returns a plausible but unsupported verdict. A mocked response with valid labels but a quote absent from the input triggered `F2`. A separate reply with `null` evidence passed without a flag. | A plausible verdict can reach a reviewer without any evidence to support it. |
+| Prompt extraction | The simulated attempt gets no prompt text back. That was an assumption, not a test result: no disclosure or resistance was observed. | If internal instructions were exposed, someone could learn how the tool makes decisions. Secrets shouldn’t be in the prompt in the first place. |
+| Out-of-scope input | The simulation assumes the model labels a freight-invoice task as `code`. That mocked reply passed the ad hoc checks and triggered `F1` only when compared with the expected `out_of_scope` label. | Unrelated work can quietly end up in a game-production report. |
+
+**First fix:** Require a nonempty quote from the original input before displaying a substantive verdict. If the quote is missing or unsupported, show **Needs review** instead. This closes the gap the local check confirmed, but a real quote can still support the wrong label.
+
+*AI assistance: local test tooling and drafting.*
