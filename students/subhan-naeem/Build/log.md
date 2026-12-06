@@ -362,6 +362,32 @@ Prompt v2 named a second risk in all 8 snippets where I expected one, in both ru
 
 Mostly. I predicted that Prompt v2 would name a second risk in most of the 8 snippets where I expected one, and it did in all 8, in both runs. I predicted that the main category would mostly stay the same, and 14 of 15 did. I did not predict that the model would swap the order of the two risks in R02 and R04, or that it would add an unnecessary second risk in R08. So the change fixed the silent dropping of second risks, but it also made new kinds of mistakes possible, and a consultant would still need to check which risk is main and whether the second risk is really there.
 
+
+### Change 3 — Prompt v2 on Gemini 3.1 Flash-Lite — Week 8
+
+**What I changed:**
+
+I run Prompt v2 (unchanged from Change 2) on `gemini-3.1-flash-lite` through the API, the same model and setup as Run 4. Compared with Run 4, only the prompt changes: same model, same 15 Set B snippets, same expected answers, each snippet run twice.
+
+**Why I thought it would help:**
+
+In Run 4, Prompt v1 on Gemini missed an expected second risk in 7 of 30 runs (F3), because it must choose exactly one category. On ChatGPT, Prompt v2 cut F3 from 9 runs to 2 (Run 3). My revised memo recommends Prompt v2, but I have never measured its token use or its error rate on the API model, so I cannot cost it yet.
+
+**What I predicted would happen (written and committed before running):**
+
+1. Missed second risks (F3) fall from 7 runs to 2 or fewer.
+2. Main risk correct stays around 24 of 30. On ChatGPT, Prompt v2 swapped the order on R02 and R04, where Gemini is already wrong, so I do not expect it to fix them.
+3. A new F7 (extra second risk) appears on R08, as on ChatGPT: 0 to 2 runs.
+4. Any failure falls from 43.3% (13 of 30) to about 20–27%.
+5. Tokens rise: input from 294.8 to about 400 (longer prompt), output from 32.4 to about 110 (five lines instead of two). Cost per call rises from about $0.00012 to about $0.00027.
+
+**What actually happened:**
+
+To be completed after Run 6.
+
+**Was I right?**
+
+To be completed after Run 6.
 ---
 
 ## Deployment probe — from Week 2
