@@ -2055,6 +2055,15 @@
  },
  {
   "week": 9,
+  "title": "A Customer Review Can Become an Instruction: Attacking Maison Nord's AI Workflow",
+  "author": "Ksenija Maruscaka",
+  "beat": "AI in Marketing and Consumer Personalization",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-06",
+  "url": "posts/ksenija-maruscaka-week-09.html"
+ },
+ {
+  "week": 9,
   "title": "Attacking My Own Publishing Gatekeeper: Security Surfaces Inside Standaard Uitgeverij\u2019s Copyediting Workflow",
   "author": "Luna Van der Heyden",
   "beat": "Algorithmic Homogenization: The Commercial and Brand Toll of AI Editing Tools in Trade Publishing",
