@@ -247,6 +247,8 @@ The pilot must document actual costs, times, error types and correction effort b
 
 **Framing:** All figures are annual per consultant unless stated otherwise. Figures marked (est.) are planning assumptions, not measured business results. Failures are treated as costs, not as reductions in gross benefit.
 
+> **Update 6 December 2026:** this table is my original Week 4 work and is kept unchanged. The revised memo above replaces the 16.7% failure assumption with rates measured on 15 real snippets (6.7% to 43.3%) and the "ChatGPT Plus" label with a ChatGPT Business seat (same €23 a month).
+
 ## 1. Benefit Quantification
 
 ### A. Annual Benefits
