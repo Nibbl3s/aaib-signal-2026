@@ -2064,6 +2064,15 @@
  },
  {
   "week": 9,
+  "title": "I Attacked My Own Fact-Checker. It Resisted Every Injection, Then Recited Its Rules on Request",
+  "author": "Kirill Kyryllov",
+  "beat": "The Fake Analyst: When AI-Generated Business Reports Get It Wrong",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-06",
+  "url": "posts/kirill-kyryllov-week-09.html"
+ },
+ {
+  "week": 9,
   "title": "A Customer Review Can Become an Instruction: Attacking Maison Nord's AI Workflow",
   "author": "Ksenija Maruscaka",
   "beat": "AI in Marketing and Consumer Personalization",
