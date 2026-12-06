@@ -1,4 +1,5 @@
 # INVESTMENT MEMO — AI CANDIDATE: AI Market-Entry Risk Detector
+> **Original version (15 October 2026), kept unchanged.** The revised memo after peer review is further down in this file.
 
 **TO:** Managing Partner, Meridian Market Advisory  
 **FROM:** Subhan Naeem, Business Analyst  
@@ -110,6 +111,118 @@ Hi Subhan, thanks for sharing. I read your memo as a skeptical Managing Partner 
 6) Terms I did not understand: "released time-capacity value" (say "hours freed"), "rule of three" (explain in one sentence), "loaded labour cost" (salary plus 40% overhead?), and where the 1,600 hours and €66,000 come from. "Week 2" and "Week 3" mean nothing to a Managing Partner.
 
 I used Claude to help check the arithmetic and draft these comments; the judgements are mine. Max
+
+
+## What I changed in response (6 December 2026)
+
+| Max's comment | What I changed in the revised memo |
+|---|---|
+| 1. Freed time shown as money; €5,520 unexplained | The headline now shows hours freed and says cash in is €0 unless hours are billed or avoid a hire. The €5,520 is shown with its formula (92 h × 50% × €120) and marked as not counted. |
+| 2. Cost figures without source; no pilot cost or business licence; payback ignores pilot | Every cost has its calculation. The licence is now a ChatGPT Business seat. A separate pilot budget of about €785 is added. The 0.7-month payback is removed. |
+| 3. €250,000 source; two missing risks; rule of three on designed cases | €250,000 is labelled as an illustrative figure I chose. Added risk 4 (checks become a glance) and risk 5 (wrong "No Major Risk"). The 16.7% from designed cases is replaced by rates measured on 15 real snippets. |
+| 4. Unmeasurable pass rule; who decides "correct"; pilot size | "No missed risk undetected" is replaced by a second reviewer on a 20% sample. A named senior consultant decides disagreements. The 81-95% range for 65 of 72 is stated. Pilot: 3 consultants, 3 months, 360 items. |
+| 5. Summary reads like a pitch | Precise payback removed from the summary. The break-even (1.4 to 5.1 minutes) is now in the second paragraph. |
+| 6. Unclear terms | "Hours freed" used. Rule of three and loaded labour cost explained in one sentence each, with the source of €66,000 and 1,600 hours (my assumptions). "Week 2" and "Week 3" removed. |
+
+*AI use: Max's comments are copied as he sent them. Claude (Anthropic) drafted this table from the revised memo; I chose to act on all six comments.*
+
+---
+
+# REVISED INVESTMENT MEMO: AI Market-Entry Risk Detector
+
+**TO:** Managing Partner, Meridian Market Advisory
+**FROM:** Subhan Naeem, Business Analyst
+**DATE:** 6 December 2026 (revision of the memo of 15 October 2026, after peer review)
+**SUBJECT:** Recommendation: pilot the AI Market-Entry Risk Detector
+
+## Executive summary
+
+I recommend a three-month pilot of the AI Market-Entry Risk Detector, with 3 consultants, a second reviewer checking a sample, and a budget of about €785. The tool sorts market-entry information into risk categories. I now recommend the version that names a main and a secondary risk (Prompt v2), because the first version could show only one risk.
+
+The case depends on one number: the minutes saved per item. I estimate 11.5 (15 minutes by hand against 3.5 with the tool and review). Neither figure has been measured. The tool's ongoing cost is still covered if it saves only 1.4 to 5.1 minutes per item, depending on how often it makes mistakes (range below). The pilot exists to measure these numbers.
+
+## The problem
+
+Consultants sort market-entry information into risk categories by hand. I assume 15 minutes per item and 40 items per month (assumptions, not measured), which is 120 hours a year, or €6,930 at a loaded labour cost of €57.75 per hour.
+
+*Loaded labour cost* means salary plus overhead per productive hour: €66,000 assumed salary × 1.4 (assumed 40% overhead) ÷ 1,600 productive hours (assumed: about 200 working days × 8 hours) = €57.75.
+
+## The proposal
+
+The tool reads a piece of information and returns a main risk (Political, Economic, Legal/Regulatory, Operational or No Major Risk), a secondary risk, a reason for each, and why one ranks first. The consultant checks every answer against authoritative sources and stays responsible for the final assessment. The pilot compares actual times, errors and costs with the manual process.
+
+## What the tests showed
+
+I tested on 15 real snippets from published sources (country-risk reports, a news article, a government page), each run twice (30 answers). I wrote the expected answers before running anything.
+
+| Test | Main risk wrong | Any failure (wrong main risk, second risk missed or added) |
+|---|---:|---:|
+| Prompt v1, ChatGPT | 6.7% (2 of 30) | 36.7% (11 of 30) |
+| Prompt v1, Gemini 3.1 Flash-Lite | 20.0% (6 of 30) | 43.3% (13 of 30) |
+| Prompt v2, ChatGPT | 13.3% (4 of 30) | 26.7% (8 of 30) |
+
+Prompt v2 named a second risk in all 8 snippets where I expected one, and missed second risks fell from 9 of 30 answers to 2. It also swapped the order of the two risks on 2 snippets and added an unneeded second risk on 1. So the consultant sees both risks but must still decide which is main. A model running on my own laptop did worse (main risk correct in 19 of 30, against 24 of 30 for Gemini on the same prompt).
+
+These tests are small: 15 snippets I chose, marked against my own expected answers. My first version of this memo used a 16.7% failure rate calculated from 18 test cases I had designed myself (the *rule of three*: if 18 of 18 tests pass, the true failure rate could still be as high as 3 ÷ 18). Designed cases are probably easier than real items, so I replaced that figure with the range above, **6.7% to 43.3%**.
+
+## Costs and benefit, per consultant, per year
+
+Base case: 40 items a month, 480 a year.
+
+| Item | Value | Basis |
+|---|---|---|
+| Hours freed | 92 hours | 480 items × 11.5 minutes saved ÷ 60 |
+| Value of those hours | €5,313 | 92 × €57.75. This becomes cash only if the hours are billed to clients or avoid a hire. Cash in: €0 |
+| Licence (cash out) | €276 | ChatGPT Business standard seat, $25 × 12 months × 0.92 |
+| Setup (hours) | €231 | 4 hours × €57.75, one time |
+| Maintenance (hours) | €58 | about 25% of setup |
+| Failure correction (hours) | €308 to €2,002 | 32 to 208 failures (6.7% to 43.3% of 480) × €9.63, which is 10 minutes at €57.75 per hour |
+| **Year 1 cost** | **€873 to €2,567** | |
+| **Year 1 net value of hours** | **€2,746 to €4,440** | €5,313 minus Year 1 cost |
+| **Year 2+ net value of hours** | **€2,977 to €4,671** | €5,313 minus €642 to €2,336 ongoing costs |
+
+In hours: after setup, maintenance and corrections, about **52 to 82 hours** a year are still freed.
+
+**Not counted:** a possible revenue upside of €5,520 if half of the freed hours were billed to clients (92 hours × 50% × €120 assumed billing rate). I leave it out because I have no evidence the hours would be billed, and counting it next to the €5,313 would count the same hours twice. Risk mitigation is also €0, because I claim no reduction.
+
+**Break-even.** Ongoing costs are covered when the tool saves at least 1.4 minutes per item (low failure rate) or 5.1 minutes per item (high failure rate). That means AI-assisted review could take up to about 10 to 13.6 minutes per item before the case turns negative.
+
+**If benefits are 50% lower** (gross €2,656.50): Year 1 net is €1,784 at the low failure rate and about €90 at the high failure rate. With high failures and low savings together, the case only just breaks even. It is therefore not safe without measuring.
+
+## Pilot
+
+- **Who:** 3 consultants, 3 months, 40 items a month each (360 items).
+- **Second reviewer:** checks 20% of items (72 items) independently, without seeing the tool's answer.
+- **Cost, about €785:** 3 Business seats × $25 × 3 months × 0.92 = €207; setup 4 hours × €57.75 = €231; second reviewer 72 items × 5 minutes = 6 hours × €57.75 = €346.50. The 20% sample and 5 minutes per check are my assumptions.
+- **What I will measure:** time per item with and without the tool, failure types, correction time, and the second reviewer's agreement.
+
+## Risks and mitigations
+
+1. **Missed or misclassified risks.** An uncaught error could contribute to a poor client recommendation. With an illustrative cost of €250,000 (a figure I chose to show scale, not from a real case), the Year 1 net value would be wiped out if the yearly chance of such an event exceeded about 1.1% to 1.8% per consultant. *Mitigation:* mandatory consultant check, second reviewer sample, and a log of every failure by type.
+2. **Unproven estimates.** 15 minutes by hand, 3.5 with the tool and 40 items a month are not measured, and the failure rates come from 15 snippets. *Mitigation:* measure all of them in the pilot.
+3. **Client confidentiality.** My tests used public text on a free ChatGPT account. The pilot uses ChatGPT Business, where OpenAI states it does not train on workspace data. I have not yet checked the data-processing agreement or where data is stored. *Mitigation:* confirm GDPR safeguards before any client information is entered.
+4. **Reviewers stop checking carefully.** If early results look good, the check may shrink to a glance. *Mitigation:* the second reviewer's sample, and tracking time per item.
+5. **A wrong "No Major Risk" label.** This is the most dangerous output, because nothing prompts a second look. In my tests the local model labelled the Dutch climate law "No Major Risk" and was wrong on that snippet in both runs. *Mitigation:* the second reviewer checks every "No Major Risk" label, not only the sample.
+
+## Recommendation
+
+**Pilot, do not deploy broadly.** Proceed to wider use only if the pilot shows all of the following:
+
+- **At least 90% correct on the second reviewer's sample (72 items).** "Correct" means the main risk matches the one chosen independently by the second reviewer. A named senior consultant decides disagreements. If 65 of 72 are correct (90%), the true rate is probably about 81% to 95%.
+- **No wrong "No Major Risk" label** found in the second reviewer's checks.
+- **AI-assisted assessment and review averages five minutes or less per item.**
+- **Business-tier plan, confidentiality and GDPR safeguards confirmed** before any client information is processed.
+
+The pilot must document actual costs, times, error types and correction effort before the final investment decision.
+
+## Revision note
+
+**What the peer review changed:** the headline now shows hours freed instead of cash, every cost figure has its calculation, and the pilot has a budget, a size and defined pass rules (a second reviewer replaces "no missed risk undetected").
+**Also from the peer review:** two new risks, plain-language terms, the source of the €5,520 upside, and the break-even moved up into the summary. Max's comments and the full list of changes are in the section above.
+
+**Also updated (not from the peer review):** the 16.7% failure assumption is replaced by the range measured on 15 real snippets (Set B), and the memo now recommends Prompt v2.
+
+*AI use: Claude (Anthropic) recalculated the revised figures from my test results and drafted the revised text in response to Max's comments. Claude proposed the 20% review sample and 5 minutes per check, and found the ChatGPT Business price on OpenAI's help centre. I chose the pilot size (3 consultants), the recommendation of Prompt v2 with human checking, and which of Max's comments to act on (all six).*
 ---
 
 # Capstone Checkpoint 1 — Scenario Lock
