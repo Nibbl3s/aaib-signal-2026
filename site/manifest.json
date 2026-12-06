@@ -2007,6 +2007,15 @@
  },
  {
   "week": 9,
+  "title": "A Customer Email Can Change What My Odoo Classifier Does",
+  "author": "Bentil Benoah Boakye",
+  "beat": "AI in ERP and Business Process Automation",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-06",
+  "url": "posts/bentil-benoah-week-09.html"
+ },
+ {
+  "week": 9,
   "title": "Kojima Productions: A Read-Only AI Can Still Move the Schedule",
   "author": "Daniel Stefirta",
   "beat": "AI in Game Production",
