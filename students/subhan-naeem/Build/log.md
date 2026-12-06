@@ -439,11 +439,11 @@ In Run 4, Prompt v1 on Gemini missed an expected second risk in 7 of 30 runs (F3
 
 **What actually happened:**
 
-To be completed after Run 6.
+See Run 6. Compared with Run 4 (same model, Prompt v1): missed second risks (F3) fell from 7 runs to 1; main category correct rose from 24 to 26 of 30 (R05 now correct; R02 and R04 swapped, as predicted); a new failure appeared, extra second risks (F7) in 10 runs on 5 snippets (R03, R08, R10, R11, R13); any failure rose from 43.3% to 50.0%. Tokens per call rose from 294.8 / 32.4 to 522.8 / 91.2, and cost per call from about $0.000122 to $0.0002675.
 
 **Was I right?**
 
-To be completed after Run 6.
+Partly. Right on F3 (predicted 2 or fewer, got 1), on the main category (predicted about 24, got 26, with the R02 and R04 swaps I expected) and on the cost per call (predicted about $0.00027, got $0.0002675). Wrong on F7: I predicted 0 to 2 runs on R08 only, and got 10 runs on 5 snippets. Because of that I was also wrong on any failure: I predicted it would fall to 20–27%, and it rose to 50.0%. Wrong on input tokens too (predicted about 400, got 522.8; I underestimated how much longer Prompt v2 is), while output was lower than predicted (91.2 against 110). The change fixed the failure it was aimed at, but on Gemini it traded a silent failure (a missed risk) for a visible one (an extra risk).
 ---
 
 ## Deployment probe — from Week 2
