@@ -174,7 +174,7 @@ My Week 2 test (Set A, 18 cases I wrote myself) gave 0 errors in 36 runs, but th
 
 I count two kinds of error:
 - **Main category wrong (F1):** the model chose a different main risk from my expected answer. This happened in 2 of 30 runs (R04, both runs).
-- Prompt v2 (Build log, Run 3) gave a wrong main category in 4 of 30 runs (13.3%, all swaps of main and secondary risk) and any failure (F1, F3 or F7) in 8 of 30 runs (26.7%), but I have not measured its token usage.
+- **Any failure (F1 or F3):** the main category was wrong, or a second risk I expected was missing from the reason. This happened in 11 of 30 runs.
 
 **Who fixes an error:** a consultant at the firm using the tool.
 
@@ -198,7 +198,10 @@ I assume a missing second risk takes the same 10 minutes to correct. That is a s
 
 My Week 4 planning assumption of 16.7% (Rule of Three on 18 clean results) sits between the two measured rates. At the 90 analyses a month used in Section 2, 6.7% would mean 6 errors a month (€57.75) and 36.7% would mean 33 errors a month (about €318). Both are far above the €9.99 subscription price. The error-rate break point from Section 2.5 is about 1.15%, so the milder measured rate is almost 6 times higher and the stricter one about 32 times higher.
 
-Prompt v2 (Build log, Run 3) gave a wrong main category in 4 of 30 runs (13.3%, all swaps of main and secondary risk) and any failure in 8 of 30 runs (26.7%), but I have not measured its token usage.
+Prompt v2 (Build log, Run 3) gave a wrong main category in 4 of 30 runs (13.3%, all swaps of main and secondary risk) and any failure (F1, F3 or F7) in 8 of 30 runs (26.7%), but I have not measured its token usage.
+
+> **Update 6 December 2026 (after Week 7):** I ran the same 15 snippets twice on Gemini 3.1 Flash-Lite with Prompt v1 unchanged (Build log, Run 4). Main category wrong: 20.0% (6 of 30). Any failure: 43.3% (13 of 30). At 40 analyses a month that is 8.0 errors (€77.00 a month) and 17.3 errors (€166.83 a month), about 17 and 38 times the 1.15% break point. Average tokens over the 30 calls were 294.8 input and 32.4 output (about $0.000122 per call), close to the 316 and 32 used in this file, so I keep 316 and 32 as a slightly conservative baseline. The conclusion below does not change: the error rate decides, and on both models it is far above break-even.
+
 
 ### 3.4 Conclusion
 
