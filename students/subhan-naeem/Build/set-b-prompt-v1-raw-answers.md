@@ -1,3 +1,8 @@
+# Set B, Prompt v1: raw answers from all three models
+
+Snippet text is in `test-set.md`. Expected answers were committed before any run. Model 1 (ChatGPT) is Run 2 in `log.md`, Model 2 (Gemini) is Run 4 and Model 3 (llama3.2) is Run 5.
+
+## Model 1: ChatGPT (GPT-6, free tier), 29 November 2026
 ## Run A (Set B, Prompt v1)
 
 | ID | Category | Reason |
