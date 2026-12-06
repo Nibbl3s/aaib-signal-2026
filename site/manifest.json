@@ -2025,6 +2025,15 @@
  },
  {
   "week": 9,
+  "title": "How Could My Drewes Integration Be Attacked?",
+  "author": "Janis Krainis",
+  "beat": "AI and Communication Automation in European Freight Forwarding",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-06",
+  "url": "posts/janis-krainis-week-09.html"
+ },
+ {
+  "week": 9,
   "title": "I Asked My Sanctions Tool to Clear a Sanctioned Bank. One Model Did.",
   "author": "Jasper Derieuw",
   "beat": "EU and China Trade Compliance in the AI Era",
