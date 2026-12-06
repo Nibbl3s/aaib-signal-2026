@@ -5,9 +5,13 @@
 ## Lab: Cost-at-scale one-pager — AI Market-Entry Risk Detector at Meridian Market Advisory
 
 **What is costed:** Prompt v2 (main and secondary risk) on `gemini-3.1-flash-lite` through the API, as measured in Build Run 6 (6 December 2026).
+
 **Price:** $0.25 input / $1.50 output per 1M tokens. Sources: AI Pricing Reference (course snapshot, 7 September 2026) and the Gemini Developer API pricing page (last updated 2 June 2026, read 3 December 2026). Exchange rate $1 = €0.92.
+
 **Measured per call:** 522.8 input + 91.2 output tokens = **$0.0002675 (€0.000246)** (Run 6, average of 30 calls).
+
 **Measured error rates (Run 6, 15 real snippets × 2):** main risk wrong **13.3%** (4/30); any failure, including an extra or missed second risk, **50.0%** (15/30).
+
 **Cost per error:** €9.625 (10 minutes of consultant time at €57.75 an hour).
 
 ### Growth path (my assumption)
