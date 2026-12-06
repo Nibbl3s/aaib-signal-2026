@@ -24,7 +24,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Cost literacy",
   "date": "2026-10-02",
-  "url": "posts/bentil-benoah-week-01.html"
+  "url": "posts/bentil-benoah-week-01.html",
+  "meta": {
+   "week": "1",
+   "title": "What Does AI Actually Cost?",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Cost literacy",
+   "date": "2026-10-02"
+  }
  },
  {
   "week": 1,
@@ -304,7 +312,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Capability skepticism",
   "date": "2026-10-02",
-  "url": "posts/bentil-benoah-week-02.html"
+  "url": "posts/bentil-benoah-week-02.html",
+  "meta": {
+   "week": "2",
+   "title": "When AI Is Not the Right Tool",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Capability skepticism",
+   "date": "2026-10-02"
+  }
  },
  {
   "week": 2,
@@ -566,7 +582,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Vendor claim detection",
   "date": "2026-10-09",
-  "url": "posts/bentil-benoah-week-03.html"
+  "url": "posts/bentil-benoah-week-03.html",
+  "meta": {
+   "week": "3",
+   "title": "Real Value or FOMO? Odoo's AI Invoice Automation",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Vendor claim detection",
+   "date": "2026-10-09"
+  }
  },
  {
   "week": 3,
@@ -801,7 +825,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Value quantification",
   "date": "2026-10-16",
-  "url": "posts/bentil-benoah-week-04.html"
+  "url": "posts/bentil-benoah-week-04.html",
+  "meta": {
+   "week": "4",
+   "title": "Is AI in ERP Actually Worth the Money?",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Value quantification",
+   "date": "2026-10-16"
+  }
  },
  {
   "week": 4,
@@ -1054,7 +1086,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Market mechanism thinking",
   "date": "2026-10-23",
-  "url": "posts/bentil-benoah-week-05.html"
+  "url": "posts/bentil-benoah-week-05.html",
+  "meta": {
+   "week": "5",
+   "title": "Can AI Find Odoo? A GEO Audit",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Market mechanism thinking",
+   "date": "2026-10-23"
+  }
  },
  {
   "week": 5,
@@ -1488,7 +1528,8 @@
   "beat": "",
   "skill": "",
   "date": "",
-  "url": "posts/bentil-benoah-week-06.html"
+  "url": "posts/bentil-benoah-week-06.html",
+  "meta": {}
  },
  {
   "week": 6,
@@ -1714,7 +1755,8 @@
   "beat": "",
   "skill": "",
   "date": "",
-  "url": "posts/bentil-benoah-week-07.html"
+  "url": "posts/bentil-benoah-week-07.html",
+  "meta": {}
  },
  {
   "week": 7,
@@ -1759,7 +1801,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Design defense",
   "date": "2026-11-27",
-  "url": "posts/bentil-benoah-week-08.html"
+  "url": "posts/bentil-benoah-week-08.html",
+  "meta": {
+   "week": "8",
+   "title": "Can a small local AI model handle customer enquiries in Odoo?",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Design defense",
+   "date": "2026-11-27"
+  }
  },
  {
   "week": 8,
@@ -2012,7 +2062,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Attack surface thinking",
   "date": "2026-12-06",
-  "url": "posts/bentil-benoah-week-09.html"
+  "url": "posts/bentil-benoah-week-09.html",
+  "meta": {
+   "week": "9",
+   "title": "What Happens When a Customer Tries to Trick My Classifier?",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Attack surface thinking",
+   "date": "2026-12-06"
+  }
  },
  {
   "week": 9,
