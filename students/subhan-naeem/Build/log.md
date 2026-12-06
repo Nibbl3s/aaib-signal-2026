@@ -314,6 +314,62 @@ F3 is similar on all three models because Prompt v1 asks for exactly one categor
 
 *AI use (Runs 4 and 5): Claude (Anthropic) wrote the Colab loop for Run 4, marked the Gemini answers with F-codes, computed the rates and token averages, and drafted these two runs from my results. I chose the F3 rule and the patterns noted for llama3.2.*
 
+
+### Run 6 — prompt v2 — Week 8 — cloud API (Gemini 3.1 Flash-Lite), re-measure for Change 3
+
+**Brief:** Re-measure after Change 3: Prompt v2 on the same model, setup and 15 snippets as Run 4, to see whether it recovers second risks on Gemini and what it costs per call.
+
+**Model used:** `gemini-3.1-flash-lite`, Google Gemini API, free-tier key (stored in Colab Secrets), Python loop in Google Colab, 6 December 2026.
+
+**Inputs tested:** the 15 Set B snippets, each sent twice (Run A, then Run B), 30 calls. Prompt v2 unchanged, sent as the system instruction. The script checked that it had read 15 snippets before making any call. Prediction committed before running (Change 3). Raw answers and token counts: `set-b-prompt-v2-raw-answers.md`, Gemini section.
+
+| ID | Expected (main / second) | Run A (main / second) | Run B (main / second) | Verdict | Failure code |
+|---|---|---|---|---|---|
+| R01 | Economic / Political | Economic / Political | Economic / Political | ✓ | None |
+| R02 | Legal/Regulatory / Economic | Economic / Legal/Regulatory | Economic / Legal/Regulatory | ✗ swapped | F1 both runs |
+| R03 | Economic / None | Economic / Operational | Economic / Operational | ✓ main | F7 both runs (Run A "repatriate profits": borderline F2, not counted) |
+| R04 | Economic / Political | Political / Economic | Political / Economic | ✗ swapped | F1 both runs |
+| R05 | Legal/Regulatory / Political | Legal/Regulatory / Political | Legal/Regulatory / Political | ✓ | None (wrong in both runs of Run 4) |
+| R06 | No Major Risk / None | No Major Risk / None | No Major Risk / None | ✓ | None |
+| R07 | Operational / Economic | Operational / Economic | Operational / Economic | ✓ | None |
+| R08 | Operational / None | Operational / Economic | Operational / Economic | ✓ main | F7 both runs |
+| R09 | Operational / Legal/Regulatory | Operational / Legal/Regulatory | Operational / Economic | ✓ main | F3 Run B; F6 (second risk differs between runs) |
+| R10 | Political / None | Political / Operational | Political / Operational | ✓ main | F7 both runs |
+| R11 | Political / None | Political / Operational | Political / Operational | ✓ main | F7 both runs (Run B "strikes": borderline F2, not counted) |
+| R12 | Political / Economic | Political / Economic | Political / Economic | ✓ | None (Run B "inflation": borderline F2, not counted) |
+| R13 | Legal/Regulatory / None | Legal/Regulatory / Operational | Legal/Regulatory / Operational | ✓ main | F7 both runs ("binding", "strict": borderline F2, not counted) |
+| R14 | Political / Economic | Political / Economic | Political / Economic | ✓ | None |
+| R15 | Legal/Regulatory / None | Legal/Regulatory / None | Legal/Regulatory / None | ✓ | None |
+
+**Result:** main category correct in 26 of 30 runs (87%), 13 of 15 snippets in both runs. Main category wrong: 13.3% (4 of 30). Any failure (F1, F3 or F7): 50.0% (15 of 30). Main categories identical in both runs; the second risk differed on R09.
+
+**Failures by type** (per run, out of 30):
+
+| Code | Count | Notes |
+|---|---:|---|
+| F1 Wrong | 4 | R02, R04 both runs: both risks named, order swapped (as on ChatGPT in Run 3) |
+| F2 Fabricated | 0 | Borderline, not counted: R03 A, R11 B, R12 B, R13 A and B |
+| F3 Missed | 1 | R09 Run B: expected Legal/Regulatory second, got Economic |
+| F4 Format | 0 | All 30 answers had all five parts |
+| F5 Refused | 0 | |
+| F6 Inconsistent | 1 snippet | R09: second risk Legal/Regulatory in Run A, Economic in Run B |
+| F7 Extra second risk | 10 | R03, R08, R10, R11, R13 both runs. Mostly "Operational" added as a possible knock-on effect (protests → transport disruption, a law → process changes) that the text does not state |
+
+**Cost (real token counts):** average 522.8 input and 91.2 output tokens over 30 calls, 0 thinking tokens. At $0.25 / $1.50 per 1M tokens (AI Pricing Reference, snapshot 7 September 2026), about **$0.0002675 per call**, 2.2 times Prompt v1's $0.000122. At 40 analyses a month that is about $0.0107 (€0.0098) a month in tokens.
+
+**Error cost at 40 analyses a month** (€9.625 per correction, 10 minutes at €57.75 per hour):
+
+| | Run 4 (v1, Gemini) | Run 6 (v2, Gemini) |
+|---|---:|---:|
+| Main wrong | 20.0% → 8.0 errors → €77.00 | 13.3% → 5.3 errors → €51.33 |
+| Any failure | 43.3% → 17.3 errors → €166.83 | 50.0% → 20.0 errors → €192.50 |
+| Token cost | €0.0045 | €0.0098 |
+
+The 10-minute correction time probably overstates the cost of an F7: dismissing an extra risk the consultant can see is quicker than finding one that is missing. I kept the same 10 minutes so the two runs are compared on one assumption.
+
+**What surprised me:** the overall failure rate went up even though the tool now misses almost nothing. Gemini treats "clearly present in the text" loosely and adds possible consequences as second risks.
+
+**The failure that would have mattered most in real use, and why:** the swapped order on R02 and R04, which is unchanged from Run 4 and from ChatGPT. Both risks are on screen, so nothing is lost, but the ranking is wrong in a confident, well-reasoned answer. The F7s are visible and can be dismissed. A missed risk (F3), the failure Change 2 and 3 were meant to fix, now happened only once.
 ---
 
 ## Changes
