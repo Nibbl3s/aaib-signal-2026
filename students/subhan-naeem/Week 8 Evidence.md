@@ -28,6 +28,9 @@
 | **Month 12** | €0.20 | 106.7 errors → €1,026.67 | 400 errors → €3,850.00 | **€1,027 – €3,850** |
 | **Month 12 × 3** | €0.59 | 320 errors → €3,080.00 | 1,200 errors → €11,550.00 | **€3,081 – €11,551** |
 
+
+**Second reviewer (governance, from the memo's pilot design):** 20% of analyses checked blind at 5 minutes each, €57.75 an hour. Month 1: 24 checks, 2 hours, €115.50. Month 6: 80 checks, 6.7 hours, €385.00. Month 12: 160 checks, 13.3 hours, €770.00. Month 12 × 3: 480 checks, 40 hours, €2,310.00. This is a fixed share of volume, so it grows with use just like the error cost.
+
 **Per analysis:** tokens €0.00025; expected correction €1.28 (13.3% × €9.625) to €4.81 (50% × €9.625). Against that, each analysis frees an estimated 11.5 minutes (€11.07, not measured). At Month 12, that is about €8,855 of consultant time a month against €1,027 to €3,850 of correction.
 
 **For comparison:** if Meridian used ChatGPT Business seats instead of the API ($25 per user per month, OpenAI help centre, read December 2026), Month 12 would cost 20 × €23 = **€460 a month** in seats, over 2,000 times the €0.20 of API tokens. Seats are a fixed cost; tokens scale with use.
