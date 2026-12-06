@@ -263,19 +263,21 @@ Mostly. I predicted that Prompt v2 would name a second risk in most of the 8 sni
 
 |                                                                       |                                                                                                             |
 | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| Machine(s) I expect to use, and why                                   | CNC wood cutter, because the sign is a flat wooden piece that can be cut from 2D drawing, so it can be made in fablab. |
-| The artifact I'm aiming for                                           |A small wooden desk sign reading "AI suggests. You decide.", placed on a consultant's desk next to the screen where the Risk Detector is used.  |
-| Which weekly session or OPEN block I'll visit for file-prep, and when | My drawing file (SVG) is ready. I will visit on Monday 30 November, during the fablab's open hours |
+| Machine(s) I expect to use, and why                                   | Laser cutter (FabCreator, 300 × 600 mm bed, materials up to 4 mm), because the sign is a flat piece of wood that can be cut and engraved from a 2D drawing. My first plan said "CNC wood cutter"; the fablab staff showed me the laser cutter is the right machine for this. |
+| The artifact I'm aiming for                                           | A small wooden desk sign reading "AI suggests. You decide.", placed on a consultant's desk next to the screen where the Risk Detector is used. |
+| Which weekly session or OPEN block I'll visit for file-prep, and when | Visited on Monday 30 November 2026, during the fablab's open hours. |
 
 **When the artifact exists — the deployment observation:**
 
-**What I deployed:** Not yet decided or completed.
+**What I deployed:** A two-part desk sign in 4 mm poplar plywood: a 120 × 70 mm panel engraved with "AI suggests." / "You decide.", and a 100 × 60 mm base with a slot the panel stands in. Process: I asked the fablab staff how the laser cutter works and what the file needs, made the SVG with help from AI using their instructions, uploaded it to the fablab's OneDrive, measured the size and thickness of the wood, and the machine cut and engraved it. The sign is with me and ready to stand beside a screen.
 
-**What the physical context showed that the chat window could not:** To be completed after the artifact is produced and tested in its intended physical context.
+**What the physical context showed that the chat window could not:** My first SVG, made with AI before I had the machine's instructions, was not usable: the base was not aligned. The file only worked once it was built on the fablab's real rules and the real thickness of the wood, which I had to get from a person and measure with my own hands. After that, the cut was quick and precise. The AI could draw a file that looked right, but only the machine and the material could show whether it was right. This is the same pattern as my Build: the output looks finished, and a human with real-world information has to check it.
 
-**What it cost (time, materials, revisions):** To be recorded after the deployment probe.
+**What it cost (time, materials, revisions):** About 1.5 to 2 hours at the fablab (instructions from staff, file preparation, measuring, cutting). One revision: the first SVG was replaced because the base was misaligned and it did not follow the machine's instructions. Material: one piece of 4 mm poplar plywood (cost not recorded).
 
-**Feeds which failure class or memo section:** To be completed after observing the deployment.
+**Feeds which failure class or memo section:** Memo risk 4, "Reviewers stop checking carefully". The sign is a physical prompt at the point of use, reminding the consultant that the tool suggests and the consultant decides. The misaligned first file also illustrates why the memo keeps a human check on every answer: an AI output that looks complete can still be missing the real-world facts it depends on.
+
+*AI use: Claude (Anthropic) helped me make the SVG file from the fablab's instructions and drafted this section from my description of the visit.*
 
 ---
 
