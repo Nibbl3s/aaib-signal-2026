@@ -485,3 +485,19 @@ Complete these at the relevant checkpoints.
 **The failure that would matter most:** A second risk silently dropped while the answer still looks correct, so a consultant has no reason to check it and a client recommendation could leave out a risk.
 
 **What I'd change first:** Write Prompt v2 so the tool gives a main risk and a second risk (or "none"), then run it on the same 15 real snippets twice and compare its answers against my committed expected answers. (Done, see Change 2 and Run 3.)
+
+### Checkpoint 2 — Week 8
+
+**What it does now:** First-pass classification of market-entry information into a main risk and a secondary risk (Prompt v2), each with a reason, on a cloud API model (`gemini-3.1-flash-lite`).
+
+**The revision:** Change 3: Prompt v2 instead of Prompt v1 on Gemini, with the reason and a five-point prediction committed before running.
+
+**Re-measured on the same test set (15 real snippets, each run twice):** Run 4 (v1) → Run 6 (v2): main correct 24 → 26 of 30; F3 missed second risk 7 → 1; F7 extra second risk 0 → 10; any failure 43.3% → 50.0%.
+
+**Costed with real token counts:** $0.000122 → $0.0002675 per call (522.8 input, 91.2 output tokens). At 40 analyses a month: tokens about €0.01, error correction €51.33 (main wrong) to €192.50 (any failure). Error cost is still thousands of times the token cost.
+
+**The delta, explained:** Prompt v2 fixed the silent failure (missed second risks) but Gemini now adds second risks the text does not state. Prediction right on F3, main category and cost per call; wrong on F7, any failure and input tokens.
+
+**Dominant failure type now:** F7 Extra second risk.
+
+**What I'd change next:** tighten instruction 2 in the prompt so a secondary risk must be stated in the text, not a possible consequence of it, then re-run the same 30 calls with a new prediction written first.
