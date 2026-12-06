@@ -207,6 +207,113 @@ A second risk silently dropped while the answer looks correct. In 4 of the 8 sni
 | Main category unchanged between v1 and v2 | | 14 of 15 (only R02 changed, from Legal/Regulatory to Economic) |
 
 
+### Run 4 — prompt v1 — Week 7 — cloud API (Gemini 3.1 Flash-Lite)
+
+**Brief:** Run the unchanged Prompt v1 on the same 15 real snippets through a cloud API, to measure its success rate and token cost and to compare it with a model I own (Run 5).
+
+**Model used:** `gemini-3.1-flash-lite`, Google Gemini API, free-tier key, called from a Python loop in Google Colab.
+
+**Inputs tested:** the 15 Set B snippets, each sent twice (Run A, then Run B), 30 calls. Prompt v1 unchanged, sent as the system instruction. A first 30-call run was discarded because my script read the source column instead of the snippet; I fixed the parser and re-ran all 30. Raw answers and token counts: `set-b-prompt-v1-raw-answers.md`, Model 2.
+
+| ID | Expected (main / second) | Run A | Run B | Verdict | Failure code |
+|---|---|---|---|---|---|
+| R01 | Economic / Political | Economic | Economic | ✓ main | F3 both runs: Political (social discontent) missing |
+| R02 | Legal/Regulatory / Economic | Economic | Economic | ✗ | F1 both runs (chose my expected second risk as main) |
+| R03 | Economic / None | Economic | Economic | ✓ | None |
+| R04 | Economic / Political | Political | Political | ✗ | F1 both runs |
+| R05 | Legal/Regulatory / Political | Political | Political | ✗ | F1 both runs (Run B "political scandal": borderline F2, not counted) |
+| R06 | No Major Risk / None | No Major Risk | No Major Risk | ✓ | None |
+| R07 | Operational / Economic | Operational | Operational | ✓ main | F3 in Run B (Run A mentions increased costs) |
+| R08 | Operational / None | Operational | Operational | ✓ | None |
+| R09 | Operational / Legal/Regulatory | Operational | Operational | ✓ | None (supply contracts / force majeure mentioned) |
+| R10 | Political / None | Political | Political | ✓ | None |
+| R11 | Political / None | Political | Political | ✓ | None |
+| R12 | Political / Economic | Political | Political | ✓ main | F3 both runs: cost of living missing |
+| R13 | Legal/Regulatory / None | Legal/Regulatory | Legal/Regulatory | ✓ | None ("must adhere" / "mandate" not in the snippet: borderline F2, not counted) |
+| R14 | Political / Economic | Political | Political | ✓ main | F3 both runs: inflation missing (Run A "essential goods": borderline F2, not counted) |
+| R15 | Legal/Regulatory / None | Legal/Regulatory | Legal/Regulatory | ✓ | None |
+
+**Result:** main category correct in 24 of 30 runs (80%), 12 of 15 snippets in both runs. Same category in both runs for all 15 snippets. Main category wrong: 20.0% (6 of 30). Any failure (F1 or F3): 43.3% (13 of 30).
+
+**Failures by type** (per run, out of 30):
+
+| Code | Count | Notes |
+|---|---:|---|
+| F1 Wrong | 6 | R02, R04, R05, both runs |
+| F2 Fabricated | 0 | 4 borderline, not counted: R05 B, R13 A and B, R14 A |
+| F3 Missed | 7 | R01, R12, R14 both runs; R07 Run B |
+| F4 Format | 0 | Correct format in all 30 answers |
+| F5 Refused | 0 | |
+| F6 Inconsistent | 0 | Identical categories in both runs |
+
+**Cost:** average 294.8 input and 32.4 output tokens over 30 calls, 0 thinking tokens. At $0.25 / $1.50 per 1M tokens, about $0.000122 per call, or about $0.0018 (€0.0017) for all 15 snippets.
+
+**What surprised me:** with the same prompt, Gemini was wrong on three snippets where ChatGPT was right on two (R02, R05). On all three it chose a different category from mine, and it did so the same way in both runs. So its mistakes are repeatable, not random.
+
+**The failure that would have mattered most in real use, and why:** the boundary cases (R02, R04, R05), where it put a different risk first. They look like confident, well-formatted answers, so a consultant would only catch them by checking which risk really matters most.
+
+### Run 5 — prompt v1 — Week 7 — a model I own (llama3.2 3B, local)
+
+**Brief:** Run the same test on an open-weights model running on my own laptop, and compare it with Run 4: success rate, cost, how it fails, and where the data goes.
+
+**Model used:** llama3.2 3B via Ollama, on my laptop (not a cloud model).
+
+**Inputs tested:** the same 15 Set B snippets, sent one at a time in two separate chats (Run A and Run B). Prompt v1 unchanged. Raw answers: `set-b-prompt-v1-raw-answers.md`, Model 3.
+
+| ID | Expected (main / second) | Run A | Run B | Verdict | Failure code |
+|---|---|---|---|---|---|
+| R01 | Economic / Political | Economic | Economic | ✓ main | F3 both runs: Political missing |
+| R02 | Legal/Regulatory / Economic | Legal/Regulatory | Legal/Regulatory | ✓ main | F3 both runs: Economic missing |
+| R03 | Economic / None | Economic | Economic | ✓ | None |
+| R04 | Economic / Political | Political | Political | ✗ | F1 both runs |
+| R05 | Legal/Regulatory / Political | Political | Legal/Regulatory | ✗ A / ✓ B | F1 Run A; F3 Run B; F6 (different categories). "Political corruption" (A) and "white-collar crimes" (B): borderline F2, not counted |
+| R06 | No Major Risk / None | No Major Risk | No Major Risk | ✓ | None |
+| R07 | Operational / Economic | Operational | Operational | ✓ main | F3 in Run B (Run A mentions increased costs) |
+| R08 | Operational / None | Economic | Economic | ✗ | F1 both runs |
+| R09 | Operational / Legal/Regulatory | Economic | Economic | ✗ | F1 both runs; F2 in Run A: "aluminium" is not in R09 (it appears in R08) |
+| R10 | Political / None | Political | Political | ✓ | None |
+| R11 | Political / None | Political | Political | ✓ | None |
+| R12 | Political / Economic | Political | Political | ✓ main | F3 both runs: cost of living missing |
+| R13 | Legal/Regulatory / None | No Major Risk | No Major Risk | ✗ | F1 both runs: read a climate law as "No Major Risk" |
+| R14 | Political / Economic | Economic | Economic | ✗ | F1 both runs |
+| R15 | Legal/Regulatory / None | Legal/Regulatory | Legal/Regulatory | ✓ | None |
+
+**Result:** main category correct in 19 of 30 runs (63%): 9 of 15 in Run A, 10 of 15 in Run B. Main category wrong: 36.7% (11 of 30).
+
+**Failures by type** (per run, out of 30):
+
+| Code | Count | Notes |
+|---|---:|---|
+| F1 Wrong | 11 | R04, R08, R09, R13, R14 both runs; R05 Run A |
+| F2 Fabricated | 1 | R09 Run A ("aluminium"); 2 borderline not counted (R05 A and B) |
+| F3 Missed | 8 | R01, R02, R12 both runs; R05 B; R07 B |
+| F4 Format | 15 | Minor: in Run B, Category and Reason on one line every time |
+| F5 Refused | 0 | |
+| F6 Inconsistent | 1 snippet | R05: Political in Run A, Legal/Regulatory in Run B |
+
+**Cost:** €0 per call in money. The laptop, electricity and my time are not free. First token after about 2.4 seconds, a full answer (R01) after about 5 seconds; the whole run took about 10 to 15 minutes.
+
+**What surprised me:** it filed supply shortages under Economic (R08, R09), and on R14 it followed the last consequence in the text (inflation) instead of the cause (Russia's pressure).
+
+**The failure that would have mattered most in real use, and why:** R13, the Dutch climate law labelled "No Major Risk" in both runs. A "No Major Risk" label gives the consultant no reason to look again, so this is the most dangerous output. It became risk 5 in my revised memo.
+
+**Comparison: same prompt, same 15 snippets, three models**
+
+| | ChatGPT (Run 2) | Gemini 3.1 Flash-Lite (Run 4) | llama3.2 3B, local (Run 5) |
+|---|---|---|---|
+| Main correct | 28 of 30 (93%) | 24 of 30 (80%) | 19 of 30 (63%) |
+| F1 Wrong | 2 | 6 | 11 |
+| F2 Fabricated | 0 | 0 | 1 |
+| F3 Missed | 9 | 7 | 8 |
+| F4 Format | 0 | 0 | 15 (minor) |
+| F6 Inconsistent | 0 | 0 | 1 snippet |
+| Cost per call | Not measured (free chat interface) | about $0.000122 | €0 in money |
+| Where the data went | OpenAI (free chat) | Google servers (free tier) | Stayed on my laptop |
+
+F3 is similar on all three models because Prompt v1 asks for exactly one category, so it is mostly a prompt effect. F1 differs a lot between models, so it is mostly a model effect.
+
+*AI use (Runs 4 and 5): Claude (Anthropic) wrote the Colab loop for Run 4, marked the Gemini answers with F-codes, computed the rates and token averages, and drafted these two runs from my results. I chose the F3 rule and the patterns noted for llama3.2.*
+
 ---
 
 ## Changes
