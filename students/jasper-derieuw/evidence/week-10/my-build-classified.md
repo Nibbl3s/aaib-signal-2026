@@ -69,7 +69,7 @@ date: 2026-10-14
 
 **What the importer should do now:** run the AI literacy training, write the legitimate interest assessment, do the impact assessment, check that Anthropic's processing agreement, which applies automatically under its Commercial Terms, covers the EU transfer, and set a retention period, update the suppliers' privacy notice, and review the classification once a year.
 
-## 4. Compliance cost (year 1)
+## 4. Compliance cost (year 1): first estimate, 14 October (replaced on 16 November, see below)
 
 | Item | Formula | € |
 |---|---|---:|
@@ -81,7 +81,7 @@ date: 2026-10-14
 | Check of the processing agreement and retention period | Already counted in the Week 9 mitigations (€690) | 0 |
 | **Total** | | **1,800** |
 
-Together with the Week 9 security work (€4,947 after the [advisory memo](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/evidence/week-09/advisory-memo.md)), this exceeds my Week 8 contingency (€4,869) by €1,878, so **the year-1 system cost rises from €37,329 to €39,207 (est.)**. For scale: if the tool were high-risk, the course's worked example puts compliance at €95,000–€240,000, roughly 2.4 to 6 times my entire year-1 system cost. Getting step 2 right is worth more than any other line in this file.
+On 14 October, together with the Week 9 security work (€4,947 after the [advisory memo](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/evidence/week-09/advisory-memo.md)), this raised my year-1 system cost estimate from €37,329 to €39,207 (est.). Both figures are now superseded: the capstone memo (revision 2, 23 November) puts year 1 all-in, including the analysts' time, at €86,168–€104,750. For scale: if the tool were high-risk, the course's worked example puts compliance at €95,000–€240,000. Getting step 2 right is worth more than any other line in this file.
 
 **Updated 16 November:** after asking how classification is done in practice, my [regulatory impact assessment](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/evidence/week-10/regulatory-impact-assessment.md) adds a classification file "as if high-risk" and outside counsel: **€3,120–€3,720 in year 1 (est.)**, which replaces the €1,800 above.
 
