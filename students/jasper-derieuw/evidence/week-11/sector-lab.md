@@ -58,6 +58,24 @@ Volume basis: 12,000 parts × 250 working days = **3.0 million parts a year** (e
 
 **Four business functions.** My beat sits in operations (document processing): "misclassification; data leakage". From lowest to highest AI risk I rank marketing, operations, finance, HR: error cost, regulation and bias all rise in that order, and HR is where people's livelihoods are decided.
 
+## 5. My answers to the class questions (7 December)
+
+Answered on 7 December 2026, ahead of the class on 14 December that I cannot attend.
+
+**Pooling sentence (Activity 2), on my own:** "In manufacturing, the decisive question turned out to be how many different part types the line makes, because every new type needs new labelling and retraining; the skill that nearly failed me was market mechanism thinking."
+
+| Transfer test (Activity 3) | My answer |
+|---|---|
+| Marketing → HR, same company and same model | Bias and the GDPR change everything: screening applicants is employment (Annex III point 4), so the same model becomes **high risk** |
+| My use case moved to healthcare: a hospital screening its medicine suppliers | Medicine safety rules break first: a miss no longer only means a fine, it can endanger patients |
+| Cross-function: resume screening (HR) used in my beat's sourcing | It shifts from legally high-risk bias and rights issues to supplier-selection bias and financial error cost. Regulation would mostly drop away |
+
+**Check your understanding:**
+- **Most sector-specific risk dimension:** regulation. The same screening tool is high-risk in hiring.
+- **Most universal:** attack surface. Every AI system has inputs and integrations that can be manipulated, whatever the sector.
+- **One hour to prepare for a new industry, first row to study:** regulation. It sets what you can automate and where a human must stay in the loop, and it is the hardest row to guess.
+- **Highest regulatory burden:** HR has the highest AI-specific burden, because employment AI is classed as high-risk; finance may be heavier overall. **Lowest error cost:** marketing content generation, since mistakes are cheap to reverse.
+
 ---
 
-*AI disclosure: I chose the sector and did the field work in the built-in browser with Claude; the companies, the vendor claim and the legal text are cited from their sources as read on 16 November 2026. The estimates marked (est.) and the transfer reflection are mine.*
+*AI disclosure: I chose the sector and did the field work in the built-in browser with Claude; the companies, the vendor claim and the legal text are cited from their sources as read on 16 November 2026. The estimates marked (est.) and the transfer reflection are mine. The answers in section 5 are mine, given on 7 December; Claude formatted them.*
