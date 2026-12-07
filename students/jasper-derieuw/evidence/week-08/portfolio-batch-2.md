@@ -32,7 +32,7 @@ date: 2026-11-16
 - Build Checkpoint 2: [prompt v2](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/build/prompt.md) · [prediction, Runs 3 and 4, checkpoint summary](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/build/log-v1.md)
 - [6 ECTS: a practitioner breaks my design, and the revised architecture](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/evidence/week-08/practitioner-review.md)
 - [Signal post 8](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/posts/week-08.md)
-- Critique forms (Activity 5, 23 November): [the critique I gave](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/evidence/week-08/critique-given.md) of the other group's Northwind design, completed after the fact on 28 November because no form was filled in during class; we did not receive the other group's critique form.
+- Critique forms (Activity 5, 23 November): [the critique I gave](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/evidence/week-08/critique-given.md) of the other group's Northwind design, completed after the fact on 28 November because no form was filled in during class; [the critique we received](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/evidence/week-08/critique-received.md) from the other group arrived on 7 December, with our response.
 - Team set (Northwind board defense pack and presentation, 23 November): submitted on Canvas.
 
 ## Contribution
