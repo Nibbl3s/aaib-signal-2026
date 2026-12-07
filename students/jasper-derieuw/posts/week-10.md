@@ -17,7 +17,7 @@ Sanctions screening sounds like law enforcement, and law enforcement is high-ris
 
 ## The use case
 
-This is the system I designed in post 8 and attacked in post 9. An Antwerp importer of Chinese electronic components screens about 1,500 supplier invoices a month against the EU sanctions list. Claude Sonnet 5.5 proposes five fields (supplier, origin, HS code, value, a warning flag), a bought service matches names, rules route each invoice, and an analyst decides every one. It is not hypothetical: a trade-compliance specialist at a large international company told me they classify exactly this kind of AI tool before it touches customs or sanctions.
+This is the system I designed in post 8 and attacked in post 9. An Antwerp importer of Chinese electronic components screens about 1,500 supplier invoices a month against the EU sanctions list. Claude Sonnet 5.5 proposes five fields (supplier, origin, HS code, value, a warning flag), a bought service matches names, rules route each invoice, and an analyst decides every one. It is not hypothetical: a trade-compliance specialist at a large company told me they classify exactly this kind of tool before it touches customs.
 
 ## The classification
 
@@ -27,7 +27,7 @@ This is the system I designed in post 8 and attacked in post 9. An Antwerp impor
 
 **Step 3, Annex I:** an invoice reader is not a safety component of a machine, vehicle or medical device. Out.
 
-**Step 4:** it processes some personal data, because invoices name directors and sole traders. **Result: low risk.** I first wrote "minimal" and corrected it in class: my own step 4 answer was yes. Transparency (Art. 50) does not apply in practice: only two analysts see the output, and they know it is AI. The one AI Act duty left is AI literacy (Art. 4). The step that decided everything was reading who an Annex III point applies to, not only what it covers.
+**Step 4:** it processes some personal data, because invoices name directors and sole traders. **Result: low risk.** I first wrote "minimal", but my own step 4 answer was yes. Transparency (Art. 50) does not apply in practice: only two analysts see the output, and they know it is AI. The one AI Act duty left is AI literacy (Art. 4). The step that decided everything was reading who an Annex III point applies to, not only what it covers.
 
 ## The GDPR overlap, and what Week 9 changes
 
