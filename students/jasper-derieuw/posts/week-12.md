@@ -29,7 +29,7 @@ First, the supplier writes the input. A free local model cleared a sanctioned ba
 
 ## The insight
 
-The number that decided my case was never the AI's. Tokens, accuracy, even the AI Act class (minimal risk; the binding duties come from sanctions, customs and data protection law) mattered less than one human number: how long an honest check takes. I assumed two minutes; a practitioner said five to ten. I would measure it in week 2, not week 12. Every case I built this term was decided by the cost of being wrong. And to another consultant: test on inputs your prompt was not written for. Mine scored 24 of 24 on its own set and 77.8% on a stranger's; only the second belongs in a business case.
+The number that decided my case was never the AI's. Tokens, accuracy, even the AI Act class (low risk; the binding duties come from sanctions, customs and data protection law) mattered less than one human number: how long an honest check takes. I assumed two minutes; a practitioner said five to ten. I would measure it in week 2, not week 12. Every case I built this term was decided by the cost of being wrong. And to another consultant: test on inputs your prompt was not written for. Mine scored 24 of 24 on its own set and 77.8% on a stranger's; only the second belongs in a business case.
 
 ## What's next
 
