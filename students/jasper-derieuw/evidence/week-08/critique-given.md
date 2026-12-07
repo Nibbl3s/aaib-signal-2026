@@ -28,7 +28,7 @@ date: 2026-11-28
 
 **My condition for a full yes:** results from the test phase: how much time is saved; how much cost is saved, and after how long; whether it is worth it at all; and whether that changes with a different AI model.
 
-**Critique received:** we did not receive the other group's critique form.
+**Critique received:** a written critique from a classmate in the other group arrived on 7 December 2026 (verdict Conditional, 4 of 5 on every criterion). Her critique and our response: [critique received](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/evidence/week-08/critique-received.md).
 
 ---
 
