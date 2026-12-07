@@ -401,7 +401,21 @@ Same prompt and test set on a model I own: `llama3.2` 3B via Ollama on my own PC
 
 ## Regulatory, from Week 10
 
-To be completed in Week 10.
+**My own tool, classified (first on 14 October, re-walked in class on 7 December 2026): low risk under the EU AI Act.**
+
+- **Step 1, prohibited:** no. It reads invoices and company names, not people's behaviour, faces or emotions.
+- **Step 2, Annex III:** no. Points 6 (law enforcement) and 7 (border control) cover systems used "by or on behalf of" public authorities; the importer screens its own suppliers for itself. Point 5(b) covers natural persons' creditworthiness, not suppliers.
+- **Step 3, Annex I product:** no.
+- **Step 4:** it processes some personal data (directors and sole traders on invoices), so low risk. Transparency (Art. 50) does not apply in practice: only two analysts see the output and know it is AI. The remaining AI Act duty is AI literacy (Art. 4).
+- **Correction:** on 14 October I wrote "minimal risk" although my own step 4 answer was yes; corrected on 7 December.
+
+**GDPR, separately:** legitimate interest (Art. 6(1)(f)); Article 22 stays out only while the analyst really reads. A rubber-stamp check would make the machine the decision-maker for suppliers who are natural persons.
+
+**Test inputs:** all 35 (12 own, 8 practitioner-pattern, 10 swap, 5 attacks) name companies or "Supplier 1–8" only: no personal data (checked 14 October, re-checked 7 December). Real invoices, if they arrive, stay in private/ until anonymised.
+
+**What it means for the Build:** two design rules keep the tool in its class, and both already exist. The strictest-of routing rule means the AI never clears an invoice alone, so it stays a preparatory task (Art. 6(3)); the deliberate confirmation keeps a real person deciding, so Article 22 stays out. The class flips if the AI clears invoices without a person, if the tool is used for or on behalf of customs, if it is used to assess sole traders, or if the Commission adds trade screening to Annex III.
+
+Full workings: [my Build classified](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/evidence/week-10/my-build-classified.md) · [Lab B runway plan](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/evidence/week-10/lab-b-runway-plan.md)
 
 ## Checkpoint summaries
 
