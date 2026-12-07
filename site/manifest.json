@@ -2092,6 +2092,15 @@
  },
  {
   "week": 9,
+  "title": "How Could a Claims Inbox Be Attacked? One Sentence Was Enough",
+  "author": "Guillaume Vandenweghe",
+  "beat": "What AI really costs in the insurance sector, with a focus on claims handling and customer service",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-07",
+  "url": "posts/guillaume-vandenweghe-week-09.html"
+ },
+ {
+  "week": 9,
   "title": "How Could My Drewes Integration Be Attacked?",
   "author": "Janis Krainis",
   "beat": "AI and Communication Automation in European Freight Forwarding",
