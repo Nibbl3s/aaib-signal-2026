@@ -39,7 +39,7 @@ Third, **the ground moves**. Documents conflict on origin when goods are transsh
 
 ## The insight
 
-The framework is a set of questions, and they travel. What does not travel is which question decides. In my beat it is liability: who answers when the AI is wrong. In the factory it is the asymmetry between a €40 false reject and a recall worth €100,000 or more, 2,500 times as much. A consultant who walks into a factory asking my beat's deciding question will be polite, thorough and wrong. One principle did hold everywhere: price the mistake before you price the unit. Every case I have built this term was decided by the cost of being wrong, never by the cost of the AI.
+The framework is a set of questions, and they travel. What does not travel is which question decides. In my beat it is liability: who answers when the AI is wrong. In the factory it is variety: every new part type needs new labels and retraining, and each one reopens the gap between a €40 false reject and a recall worth €100,000 or more, 2,500 times as much. A consultant who walks into a factory asking my beat's deciding question will be polite, thorough and wrong. One principle did hold everywhere: price the mistake before you price the unit. Every case I have built this term was decided by the cost of being wrong, never by the cost of the AI.
 
 ## The question
 
