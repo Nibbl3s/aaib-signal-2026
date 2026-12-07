@@ -38,7 +38,10 @@ date: 2026-10-14
 - *Step 1:* "My tool is not banned because it looks at supplier invoices and company names in incoming emails, not at people's behaviour, faces or emotions. It does none of the banned things: no social scoring, emotion recognition, biometrics, manipulation, crime prediction or deepfakes."
 - *Step 2:* "Sanctions screening sounds like law enforcement, but point 6 only covers systems used by or on behalf of the police, customs or other public authorities. My importer is a private company screening its own suppliers for itself, not for customs, so point 6 does not apply. That makes it not high-risk, but it does not make it free of rules."
 - *Steps 3 and 4:* not part of any regulated product; its output is only seen by the importer's own analysts, so it lands at step 4 as low risk.
-- *Pair stress-test (Step D):* not done in pairs; each topic was discussed with the teacher in class.
+- *Pair stress-test (Step D), 7 December, with a classmate.* One way only: he reviewed my reasoning, but his own classification was not finished, so I could not review his.
+  - **His verdict:** the reasoning holds, and he agreed with low risk.
+  - **His challenge:** "low risk, but still a risk", because invoice data can be leaked, hacked or stolen. **My answer:** that risk is real, but it is a security and GDPR risk, not an AI Act class. It sits in my Week 9 review (DL-1, invoice data to Anthropic) and in the processing-agreement check. It is the same mix-up I made on scenario 9.
+  - **The flip he finds most likely:** invoices get approved before the analyst really reads them. That is my Week 9 top risk (CW-1, the rubber stamp). The AI would then in effect clear invoices, Article 22 would apply, and the tool would stop being a preparatory task. It confirms the deliberate confirmation as my first fix.
 - *My beat system, first guess (Step E):* "My beat is low risk because we don't let AI go rogue: it is a minimal procedure to help cut time and save time for what matters." That is a reason about oversight, not about the tree; the tree is walked properly in my [Lab B runway plan](https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/jasper-derieuw/evidence/week-10/lab-b-runway-plan.md).
 
 ## 2. GDPR, separately
