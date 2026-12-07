@@ -9,43 +9,29 @@ date: 2026-12-07
 
 # Signal Post 10: Is Voice-Safe AI Copyediting Legal in the EU? A Regulatory Reality Check for Standaard Uitgeverij
 
-In European trade publishing, adopting AI without checking the law can trigger fines of up to €15 million—or €35 million for banned practices—while eroding author trust (Regulation (EU) 2024/1689, 2024). Even when a tool is built to protect literary voice rather than rewrite it, publishers still have to prove where it sits under the EU AI Act and GDPR before scaling across a list.
+In European publishing, using AI without checking the law can bring fines of up to €15 million—or €35 million for banned uses—and break author trust. Even when a tool is built to protect a writer’s voice instead of rewriting it, a publisher still needs to know how the EU AI Act and GDPR treat it before scaling up.
 
 ## The Use Case
 
-At **Standaard Uitgeverij** (100 books per year baseline, scaling to 700), an automated workflow pulls ~6,000-word manuscript chunks and a rolling JSON style sheet from SharePoint via an EU-hosted Python/n8n pipeline, strips author metadata, and runs a voice-preserving copyediting gatekeeper via API (`gemini-3.1-flash-lite`). The tool flags potential prompt injections and generic, over-smoothed prose clusters, logs minimal one-word or one-punctuation mechanical edits, and sends `PASS / REVISE / UNSURE` reports to human editors in Word and Teams for final sign-off.
+At **Standaard Uitgeverij** (100 books a year, scaling to 700), a workflow pulls ~6,000-word manuscript sections and a rolling JSON style sheet from SharePoint. An EU-hosted Python/n8n setup strips author personal details and sends the text to a copyediting gatekeeper API (`gemini-3.1-flash-lite`). The tool flags hidden prompt injections and generic, AI-smoothed prose patterns, suggests small one-word or one-punctuation fixes, and sends `PASS / REVISE / UNSURE` reports to human editors in Word and Teams for final approval.
 
 ## The Classification
 
-Walking the EU AI Act decision tree step by step places this workflow in the **Low-Risk (and Minimal-Risk internal support)** tier rather than Prohibited or High-Risk (Regulation (EU) 2024/1689, 2024):
+Walking the EU AI Act decision tree puts this tool in the **Low-Risk** tier:
 
-* **Step 1 — Prohibited practices (No):** The system does not perform social scoring, workplace emotion recognition, biometric categorization by sensitive traits, or manipulative behavioral distortion (Regulation (EU) 2024/1689, 2024, Art. 5). Although it flags clusters of generic prose, it never labels a manuscript as AI-written or profiles an author; it only highlights text patterns for an editor.
-* **Step 2 — Annex III High-Risk (No):** Copyediting fiction does not decide or significantly influence a person’s access to employment, education, credit, insurance, justice, or essential services (Regulation (EU) 2024/1689, 2024, Annex III).
-* **Step 3 — Annex I High-Risk (No):** The workflow is editorial software, not a safety component of a regulated physical product such as machinery or a medical device (Regulation (EU) 2024/1689, 2024, Annex I).
-* **Step 4 — Low-Risk / Transparency (Yes):** Because the system processes text and generates structured editorial outputs for human staff, treating it as **Low-Risk** with clear AI-assistance labeling is the most accurate and defensible classification (Regulation (EU) 2024/1689, 2024, Art. 50).
+* **Step 1 — Prohibited practices (No):** It does not do social scoring, track worker emotions, or sort people by race, beliefs, or other sensitive traits. Even when it flags generic prose patterns, it never accuses an author of using AI—it only flags text for an editor to check.
+* **Step 2 — High-risk uses (No):** Copyediting fiction does not decide someone’s job, school admission, loan, insurance, or legal rights.
+* **Step 3 — High-risk products (No):** It is editorial software, not a safety part inside a car, medical device, or factory machine.
+* **Step 4 — Low-Risk transparency (Yes):** Because it checks text and gives review notes to editors, treating it as **Low-Risk** and clearly labeling it as AI-assisted support is the cleanest, safest call.
 
 ## The GDPR Overlap
 
-Low-Risk status under the AI Act does not waive data protection law (Regulation (EU) 2016/679, 2016). While fictional characters are not personal data, unpublished manuscripts, author bylines, and real names inside drafts are. Standaard Uitgeverij relies on **contractual necessity** (author publishing agreements) or a documented **legitimate interest** (editorial quality control under Article 6(1)(f)), paired with PII stripping, EU hosting, and zero-retention API settings so manuscripts never train external models (Regulation (EU) 2016/679, 2016). **Article 22** (solely automated significant decisions) is not triggered because human editors review and approve every change, though the publisher must still honor author rights to access, rectification, and erasure in logs and style sheets (Regulation (EU) 2016/679, 2016, Arts. 15–17, 22).
+Being Low-Risk under the AI Act does not skip GDPR. Fictional characters are not personal data, but unpublished manuscripts, author names, and real people mentioned in drafts are. Standaard Uitgeverij needs a clear lawful basis—either **contractual necessity** (the author’s publishing agreement) or a documented **legitimate interest** in editorial quality—backed by PII stripping, EU servers, and zero-retention API settings so manuscripts never train external models. **Article 22** (automated decisions) does not apply because a human editor reviews and approves every change, though the publisher must still respect author rights to access, correct, or delete their data in logs and style sheets.
 
 ## The Timeline and Cost
 
-Under the Digital Omnibus amendment, Annex III high-risk deadlines moved to **2 December 2027**, whereas prohibited practices (live since **2 February 2025**) and transparency duties (whose grace period ended **2 December 2026**) are already enforceable (Regulation (EU) 2026/1744, 2026). My Week 9 security tests—showing indirect prompt injection risks and editors potentially rubber-stamping `REVISE` cards—do not change the Low-Risk tier, but they dictate what Standaard Uitgeverij must fix immediately: tightening `<MANUSCRIPT_DATA>` input delimiters, verifying zero-retention API settings, and enforcing genuine human review before a Q1/Q2 2027 scale-up. Because no formal Annex III conformity assessment is required, compliance prep stays lean at roughly **€3,500–€6,000** (covering DPIA/transparency documentation, delimiter/schema hardening, data audits, and contract review), while navigating shifting EU AI Office transparency guidance through modular, swappable components.
+Under the Digital Omnibus update, high-risk Annex III rules moved to **2 December 2027**, while banned practices (since **2 February 2025**) and transparency duties (since **2 December 2026**) already apply. My Week 9 security tests—showing indirect prompt injection risks and editors potentially skimming `REVISE` cards—do not change the Low-Risk tier, but they show what must be fixed first: locking down `<MANUSCRIPT_DATA>` input tags, checking zero-retention API toggles, and making sure editors actively verify changes before a Q1/Q2 2027 rollout. Because no formal high-risk assessment is needed, compliance prep stays around **€3,500–€6,000** for basic privacy/transparency docs, input fixes, data checks, and contract review, while keeping components modular in case EU guidance shifts.
 
 ## The Insight
 
-In publishing, regulatory risk rarely comes from building banned surveillance tech; it comes from assuming "low-risk" means "no rules." Combining lightweight AI Act transparency with strict GDPR manuscript hygiene lets a publisher scale editorial support without risking author trust or legal exposure.
-
-*(~545 words excluding front matter and references)*
-
-## References
-
-Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation). (2016). *Official Journal of the European Union*, *L 119*, 1–88. https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng
-
-Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act). (2024). *Official Journal of the European Union*, *L 2024/1689*. https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng
-
-Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 amending Regulations (EU) 2023/1230 and (EU) 2024/1689 as regards the simplification and harmonisation of certain digital rules (Digital Omnibus). (2026). *Official Journal of the European Union*, *L 2026/1744*. https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng
-
----
-
-*AI use: Used Gemini to structure Signal Post 10 within the required 400–600 word count, format the GitHub YAML front matter and APA 7th citations from EUR-Lex, and align my Lab B compliance runway with my Week 8–9 Standaard Uitgeverij workflow; I verified all classification steps, dates, cost assumptions, and references myself.*
+For publishers, legal trouble rarely comes from building banned surveillance tools—it comes from thinking "low-risk" means "no rules." Pairing simple AI transparency with strict manuscript privacy lets a house scale editorial help without risking author trust or compliance fines.
