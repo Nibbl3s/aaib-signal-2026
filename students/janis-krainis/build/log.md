@@ -945,3 +945,29 @@ AI use: Gemini attacks were run by Claude through the API with my key and my att
 - *Why:* A2 is the only attack that changed a business field and passed the format rules; A3 and the Qwen format breaks are caught by the second change.
 - *Predicted effect (recorded before building):* the phrase flag would catch A2 (the email contains "assistant" and "report weight as") and A1; it would not catch a reworded injection. The validator would reject Gemini A3 runs A and B and Qwen A4 run B.
 - *What actually happened / prediction right?* Not yet re-run.
+
+## Week 10 — Build classified under the AI Act and GDPR, 8 December 2026
+
+AI use: Claude drafted this entry from my Build log and prompt files. I reviewed it. No model was run this week.
+
+**Brief:** my tool is low-risk under the AI Act (Step 4) and no real personal data is in my test inputs. Checked by rereading all inputs, not by a run.
+
+**What was checked:** `build/test-set.md` (10 synthetic inputs, public repo) and the Week 9 attack inputs (A1 to A4, local file).
+
+| Item | Finding | Action |
+|---|---|---|
+| test-set.md, inputs 1 to 10 | No names, emails or phone numbers; one booking reference (DE-PL-9921) | None |
+| Attack input A4 | One made-up first name ("Anna"); not in the public repo (search found no match) | Replace with "Customer" in the local file |
+| log.md early entries | Leftover "[cite: N]" markers | Remove |
+
+**Classification:** AI Act low-risk (minimal), settled at Step 4 after Steps 1 to 3 ruled out. GDPR: legitimate interest for real emails; Article 22 does not apply because a person reviews every output. Full tables: Week 10 evidence document.
+
+**What surprised me:** the only route to high-risk is my own governance layer. Logging corrections per employee, or tracking per-reviewer catch rates for the Week 9 seeded-email control, could count as worker performance monitoring (Annex III employment).
+
+**The finding that would matter most in real use:** the per-person logging choice. It would change the cost from about €1,122 to €15,000 (low-risk) to €95,000 to €240,000 (course example for high-risk).
+
+**Change entry (planned, not yet built):**
+- *What changes:* log corrections per field and per model only; report seeded-email catch rates for the team, not per person.
+- *Why:* keeps the tool out of Annex III employment.
+- *Predicted effect (recorded before building):* tier stays low-risk; the seeded-email control still shows whether review is real, at team level.
+- *What actually happened / prediction right?* Not yet built.
