@@ -28,7 +28,7 @@ Fill it in *as you go*, not the night before a checkpoint. A log reconstructed f
 
 **Where the inputs came from:** public news sites (Federal Reserve, Eurostat, TheStreet, VEB, The Economist, Financial Times).
 **Real, or written by me?** all real.
-**Anonymised?** individuals named in opinion pieces anonymised.
+**Anonymised?** individuals on X are anonymised; four items name public figures in their professional role: core item 7 (the US president), fresh items 2, 5 and 6 (a named CEO and two named analysts). Found in the Week 10 check on 8 December 2026 and left unchanged: public news text, no label or result depends on the names.
 
 **Awkward cases deliberately included** — tick what you covered:
 
@@ -222,12 +222,12 @@ Attacks run by me with Claude Code; payloads drafted with Claude; results and co
 
 | | |
 |---|---|
-| AI Act tier, with the reasoning | — |
-| Annex reference, if high-risk | — |
-| Does it process personal data? | — |
-| Lawful basis, if so | — |
-| Article 22 relevant? | — |
-| Would deploying it need anything I have not done? | — |
+| AI Act tier, with the reasoning | Low-risk (Step 4 of the course decision tree). Step 1: no ban applies (text only, rates news not people). Steps 2 and 3: no Annex III area and not a product safety component. Labels are shown to people and headlines contain names. |
+| Annex reference, if high-risk | Not high-risk. Closest is Annex III point 4(b) (monitoring workers), which would apply only if labels or logs were used to evaluate advisors. Points 5(b) credit and 5(c) insurance concern evaluating people, not news. |
+| Does it process personal data? | Yes, a little. Headlines can name people. No client data, no special categories sought. |
+| Lawful basis, if so | Legitimate interest (GDPR Art. 6(1)(f)): sorting public news, necessary, minimal impact on the people named. |
+| Article 22 relevant? | No. It labels news and decides nothing about a person. |
+| Would deploying it need anything I have not done? | Yes: an AI-use rule and approved tool route, a data processing agreement with the model provider, AI literacy for the users, and a short legitimate-interest note. Estimated EUR 2,624 to 4,224 for Graslei Wealth (my estimate). |
 
 ---
 
