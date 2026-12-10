@@ -1,4 +1,4 @@
-# Week 9 — Attack surface thinking
+# Week 9  Attack surface thinking
 
 **Beat:** AI in Business Consulting · **Author:** Subhan Naeem
 
