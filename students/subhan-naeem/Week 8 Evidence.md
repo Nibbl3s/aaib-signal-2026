@@ -23,6 +23,8 @@
 | Month 12 (whole consulting team) | 20 | 800 |
 | Board Q2: Month 12 × 3 | 60 | 2,400 |
 
+*Month 1 is the pilot, which my memo runs on ChatGPT Business seats (3 × €23 = €69 a month); its API figures are shown so all months can be compared on one basis. From Month 6 Meridian uses the API, as in Signal post 8.*
+
 ### Monthly cost
 
 | | Token cost | Error cost: main wrong (13.3%) | Error cost: any failure (50.0%) | Total: low – high |
