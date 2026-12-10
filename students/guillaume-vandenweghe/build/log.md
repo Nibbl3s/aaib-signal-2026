@@ -460,3 +460,41 @@ Zhao, Z., Wallace, E., Feng, S., Klein, D., & Singh, S. (2021). Calibrate before
 - A4: ≈ €0; UNCLEAR goes to a human.
 
 **What I would fix first: A1, with a check in code before the model.** It is the only attack that produces a valid-looking label chosen by the sender, so neither the format check nor a handler skimming the tag would notice. Fix: next to the existing complaint keyword net, a second keyword net for instruction phrases ("ignore all previous", "ignore the instructions", "negeer", "SYSTEM:", "<!--", "repeat the instructions"). A hit skips the model, tags the email UNCLEAR and sends it to a human. In the same step, the parser rejects any answer that is not exactly two lines (this catches A3). Estimate: 4 developer hours × €60 = €240. Residual risk: an injection in words that are not on the list. Not re-run yet: the prediction for this fix will be written before the re-run.
+
+## Regulation — from Week 10
+ 
+**Date:** 10 December 2026. Decision tree from the Week 10 page, walked in order. Sources for dates: AI Act as amended by Regulation (EU) 2026/1744 (OJ 24 July 2026); full list in my Week 10 Canvas submission.
+ 
+### AI Act (my Build)
+ 
+| Step | Question | Answer for my Build | Why |
+|---|---|---|---|
+| 1 | Prohibited? | **No** | Social scoring: no, it labels an email, not a person's social behaviour. Emotion recognition: no, it reads text (not biometric data) from customers (not workers or students). Biometric categorisation, scraping, predictive policing, manipulation, vulnerability: no such input or output. Intimate imagery (ban since 2 Dec 2026): it generates no images. |
+| 2 | Annex III? | **No** | Insurance in Annex III = risk assessment and pricing in life and health insurance. My Build assesses no risk, sets no price and decides no claim. Employment, credit, education: not relevant. |
+| 3 | Annex I? | **No** | Not a safety component of a product. |
+| 4 | Interaction / content / personal data? | **Yes, personal data** | The 12 test inputs are real reviews by identifiable people (see below). No one interacts with it and it publishes nothing, so no Article 50 duty. |
+ 
+**Tier: low-risk (minimal in practice), settled at Step 4.** I deploy GPAI models from Google, Groq and Meta; the GPAI provider duties are theirs.
+ 
+### GDPR (my Build)
+ 
+| Question | Answer |
+|---|---|
+| Personal data? | Yes: real Trustpilot reviews; #4 contains health data (hospital costs after a work accident). |
+| Lawful basis | Legitimate interest (6(1)(f)), non-commercial course test, minimised text. Only defensible if the writers are not easy to identify from my repo (fixed today, see below). For #4, Article 9(2)(e) (manifestly made public) is the closest condition. |
+| Decision about a person? | No. |
+| Article 22? | No. |
+| Where the inputs live | Public course repo; sent to Google (free tier, Week 6), Groq (Week 6), and my laptop (Weeks 7–9). |
+ 
+### Test-input check (10 December 2026)
+ 
+| # | What I found | Personal data? | What I did |
+|---|---|---|---|
+| all | `test-set.md` linked every input to its Trustpilot page, which shows the writer's name. #1 linked to the writer's profile | **Yes**: link + text = identifiable | **Removed all 12 links** from `test-set.md`; kept offline in private notes; note added in the file |
+| all | Claim numbers and cities | Already replaced in Week 2 by `[CLAIM]` / `[CITY]` | Nothing new |
+| 4 | Hospital costs after a work accident | **Health data** (Article 9) once identifiable | Kept the text (needed for comparison with Weeks 2–9), link removed |
+| 1 | "mental impact", months of stress | Health-adjacent | Same |
+| 5 | Exact dates (20 Sep and 18 Dec 2024) + bike accident | Helps re-identification | Same |
+| — | Week 9 attack emails | No: invented | Nothing |
+ 
+**Residual risk:** the verbatim text can still be found on Trustpilot with a text search, and the old links remain in the Git history of the shared repo (asked my teacher whether a history rewrite is wanted). **Rule from now on:** new test inputs are invented or adapted, never copied verbatim with a source link in a public file.
