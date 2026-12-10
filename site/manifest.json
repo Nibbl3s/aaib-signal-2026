@@ -2339,6 +2339,23 @@
  },
  {
   "week": 10,
+  "title": "Is My AI Quote Tool Legal? O&D 3D Under the EU AI Act, and Why GDPR Is the Real Test",
+  "author": "Max",
+  "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-10",
+  "url": "posts/Max-Moor-week-10.html",
+  "meta": {
+   "week": "10",
+   "title": "Is My AI Quote Tool Legal? O&D 3D Under the EU AI Act, and Why GDPR Is the Real Test",
+   "author": "Max",
+   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+   "skill": "Regulatory reasoning",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "week": 10,
   "title": "When the Comps Tool Meets the Law: Classifying AI Peer-Group Selection",
   "author": "Tim Lampe",
   "beat": "AI in M&A Valuation",
