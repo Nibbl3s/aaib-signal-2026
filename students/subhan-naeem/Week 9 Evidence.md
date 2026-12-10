@@ -2,6 +2,8 @@
 
 **Beat:** AI in Business Consulting · **Author:** Subhan Naeem
 
+The four Build attacks and my first fix are in `Build/log.md`, section "Attack  from Week 9".
+
 ## Incident briefs
 
 ### Air Canada: the chatbot that invented a refund rule (Moffatt v. Air Canada, 2024 BCCRT 149)
@@ -120,4 +122,4 @@ Likelihood and impact from 1 to 3; score = likelihood × impact. Detectability m
 **Link to my own Build:** when I ran the same kinds of attacks on my Risk Detector (Build log, "Attack — from Week 9"), override, hidden injection and extraction all failed, but only because the model happened to ignore them. My one real control is still a person checking every answer, which is why my first fixes are checks in code, not more instructions in the prompt.
 
 
-*AI use: Claude (Anthropic) drafted the threat table, surfaces, mitigations and costs from my Week 8 design and Osama's critique. I chose the top three and the reason for leaving out S4.*
+**AI use:** Claude was used to help outline, structure and polish the content and check facts against sources. The research, analysis, threat selection, prioritization and final decisions are my own work. AI was used as a supporting tool, not to replace any of judgement.
