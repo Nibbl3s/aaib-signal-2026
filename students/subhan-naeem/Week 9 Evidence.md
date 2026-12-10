@@ -122,4 +122,4 @@ Likelihood and impact from 1 to 3; score = likelihood × impact. Detectability m
 **Link to my own Build:** when I ran the same kinds of attacks on my Risk Detector (Build log, "Attack — from Week 9"), override, hidden injection and extraction all failed, but only because the model happened to ignore them. My one real control is still a person checking every answer, which is why my first fixes are checks in code, not more instructions in the prompt.
 
 
-**AI use:** Claude was used to help outline, structure and polish the content and check facts against sources. The research, analysis, threat selection, prioritization and final decisions are my own work. AI was used as a supporting tool, not to replace any of judgement.
+**AI use:** Claude was used to help outline, structure and polish the content and check facts against sources. The research, analysis, threat selection, prioritization and final decisions are my own work. AI was used as a supporting tool, not to replace my judgement.
