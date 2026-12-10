@@ -77,3 +77,22 @@ GOVERNANCE    Log of every draft + staff decision · Power BI dashboard         
 | S8 | [CW] | A stale TMS copy (up to 15 minutes old) is shown as current status. | Show the "as of" time on every draft and make no draft at all if the data is older than 30 minutes. |
 | S9 | [PI] [CW] | My Risk Detector gets a hidden instruction or off-topic text and tags it "No Major Risk" (my Build attacks A2 and A4). | My Build fixes: a "Not market information" answer that is never stored as "No Major Risk", and an instruction-phrase flag. |
 | S10 | [CW] | The reply is drafted in the wrong language. | The language comes from the Salesforce field, not from a guess, and is shown on the approval card. |
+
+### Part 4: Scoring
+
+Likelihood and impact from 1 to 3; score = likelihood × impact. Detectability moves the priority: a weak point nobody notices ranks above a worse one that alerts someone at once.
+
+| # | Likelihood | Impact | Score | Detectable? | Priority | Why |
+|---|:-:|:-:|:-:|---|---|---|
+| S1 | 2 | 3 | 6 | No | **High** | A GDPR breach that only surfaces if the wrong client complains. |
+| S2 | 3 | 2 | 6 | No | **High** | Happens almost daily, and nobody ever sees it. |
+| S3 | 2 | 3 | 6 | No | **High** | No log at all; the Samsung pattern. Today's outage shows the trigger is real. |
+| S4 | 2 | 3 | 6 | Partly | Med | Same score, but it is a switch I control: keeping it off costs nothing. |
+| S5 | 2 | 2 | 4 | Partly | Med | The reviewer can catch it, if they read the whole draft. |
+| S7 | 2 | 2 | 4 | No | Med | Invisible, but the damage only happens if the log itself leaks. |
+| S6 | 1 | 2 | 2 | Partly | Low | Few clients would try it, and a person approves every draft. |
+| S8 | 2 | 1 | 2 | Yes | Low | The "as of" time makes it visible. |
+| S9 | 2 | 1 | 2 | Partly | Low | Planner hints only, never sent to clients. |
+| S10 | 1 | 1 | 1 | Yes | Low | Staff see the wrong language at once. |
+
+**Top three: S1, S2, S3.** All three score 6 and none of them can be detected, which is why they rank above S4: S4 scores the same but is partly visible, and I control it with a rule (auto-send stays off), not with money.
