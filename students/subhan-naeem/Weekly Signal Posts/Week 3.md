@@ -47,3 +47,8 @@
 I would not hire PwC for a large AI transformation based only on its landing page. PwC describes several possible benefits of AI consulting, but I would request a specific proposal, measurable targets, client examples and a full cost estimate first. A small pilot would help determine whether the service delivers enough value before making a larger investment.
 
 The main lesson is that businesses should not buy AI consulting simply because they fear falling behind competitors. They should identify a real business problem and check whether the proposed solution is worth the cost.
+
+
+---
+
+*AI use: I used AI to help structure this post and improve the wording. The claims are quoted from PwC Belgium's landing page; the tags, the FOMO answers and the verdict are my own.*
