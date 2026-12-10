@@ -1,4 +1,4 @@
-# Week 7 — Lock-in detection
+# Week 7  Lock-in detection
 
 **Beat:** AI in Business Consulting · **Author:** Subhan Naeem
 
