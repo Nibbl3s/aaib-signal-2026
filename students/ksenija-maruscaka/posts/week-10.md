@@ -1,42 +1,40 @@
 ---
 week: 10
-title: "Is a Three-Label Retail Review Classifier Legal? The AI Act Is Only Half the Answer"
+title: "Is Loop Earplugs' AI Advertising Legal? A Real-World EU AI Act Check"
 author: "Ksenija Maruscaka"
 beat: "AI in Marketing and Consumer Personalization"
 skill: "Regulatory reasoning"
 date: 2026-12-10
 ---
 
-# Is a Three-Label Retail Review Classifier Legal? The AI Act Is Only Half the Answer
+# Is Loop Earplugs' AI Advertising Legal? A Real-World EU AI Act Check
 
-## Why classification matters
+## A real marketing use case
 
-A review classifier may appear legally harmless. But the EU AI Act classifies its *use*, while GDPR governs any personal data in customer reviews.
+AI advertising can look like a low-risk shortcut until a synthetic person appears in a realistic video. **Loop Earplugs**, the real Belgian brand in my Capstone, provides a useful case because its AI creative work is publicly documented.
 
-## The use case
+Google reports that Loop used AI-powered advertising products and tools for creative production and localisation. A Google Cloud case describes Loop's use of **Veo 3** and **Gemini image generation** to make advertising videos faster. Klaviyo separately documents Loop's customer segmentation and personalised CRM channels. These are vendor case studies, not my independent audit; they do **not** prove that Loop sends CRM profiles into video-generation models.
 
-My Week 8–9 design is a **proposal for Maison Nord, a fictional Belgian retailer**, not a real deployment. It imports read-only Shopify reviews to EU staging, minimizes identifiers and uses a replaceable model adapter to suggest one label: `Product Quality`, `Shipping`, or `Neutral/Other`. Staff approve labels in Teams before Power BI reporting; failures enter a manual queue. My actual Build runs locally on Llama 3.2; cloud Gemini remains conditional.
+## Classification: walk the EU AI Act decision tree
 
-## Walk the AI Act decision tree
+**Step 1: Prohibited under Article 5?** Not on the documented facts. Creating product advertisements is not social scoring, prohibited emotion recognition or sensitive biometric categorisation. However, manipulating viewers through harmful techniques, or producing unlawful non-consensual synthetic imagery, could change the assessment. I would inspect an actual campaign before giving final clearance.
 
-**Step 1 — Prohibited?** No, for the defined use. It does not perform Article 5 social scoring, workplace emotion recognition or sensitive biometric categorisation.
+**Step 2: Annex III high-risk?** No obvious listed use. Creating and localising adverts does not decide access to employment, education, credit, insurance or essential public services. Separately, audience targeting raises privacy questions but does not automatically make creative generation an Annex III system.
 
-**Step 2 — Annex III high-risk?** No identified Annex III category applies. It does not decide access to jobs, education, credit, insurance or public benefits; repurposing would require reclassification.
+**Step 3: Annex I product safety?** No. Video production is not an AI safety component of Loop's physical products or other regulated equipment.
 
-**Step 3 — Annex I product safety?** No. Marketing analytics is not a regulated-product safety component.
+**Step 4: Transparency and other controls?** This is a **lower-risk creative AI use**, not a high-risk conformity-assessment case. **Article 50(2)** concerns provider-side machine-readable marking of synthetic output. Under **Article 50(4)**, Loop as a deployer should assess whether any realistic generated scene constitutes a *deepfake* requiring disclosure; evidently artistic or fictional content has a tailored disclosure rule. Not every AI-assisted advertisement is automatically a deepfake. Human approval should verify product claims, visual authenticity, localisation and permission to use identifiable likenesses.
 
-**Step 4 — Other obligations?** The **proposed live classifier is low-risk** under the course decision tree because review text may contain personal data; the local synthetic/public-text-only Build is closer to **minimal-risk**. Neither requires Annex III conformity assessment or registration. Article 4 AI-literacy duties remain relevant. Article 50(1) targets systems **interacting directly** with people; neither my internal classifier nor its separate Google Form is an AI chatbot. A customer-facing AI agent would change that assessment.
+## GDPR: do not confuse two workflows
 
-## GDPR is a separate test
+A fully synthetic product scene may have no identifiable person. Actual photographs, a recognisable face or voice, and some performer reference images **can** be personal data; processing then needs an **Article 6** basis and suitable notices, permissions, processor controls and deletion procedures. Loop's separately documented **Klaviyo** segmentation uses customer and preference information. Its lawful basis must be assessed by purpose, including direct-marketing and ePrivacy requirements; consent or legitimate interests cannot simply be assumed. **GDPR Article 22** generally does not apply to a reviewed creative or a normal marketing message because neither alone makes a solely automated, legally or similarly significant individual decision.
 
-Real review text can contain names, phone numbers or order IDs. For quality analytics, **Article 6(1)(f) legitimate interests is a candidate**, requiring purpose, necessity and balancing checks. Before cloud transfer, minimise text, review processor terms, limit retention and enable applicable access, erasure and objection rights. These are **inference**, not model-training, inputs. My public test sentences and synthetic attacks show no obvious direct identifiers, unlike potentially identifying live reviews. **Article 22 appears inapplicable**: reviewed topic labels do not make legally or similarly significant automated decisions about people.
+## Dates, money and my Week 9 lesson
 
-## Timeline, cost and what Week 9 changed
+EU AI Act transparency rules have applied since **2 August 2026**; the transition for some earlier synthetic-content providers ended **2 December 2026**. The Annex III **2 December 2027** and Annex I **2 August 2028** dates are not deadlines for this creative use. I would plan a **four-week, pre-campaign governance check**, with an illustrative **€4,560** for rights/provenance, AI labelling, GDPR and processor review, claims checks, staff training and sign-off—not a reported Loop bill.
 
-Official EU sources checked **10 December 2026** confirm AI-literacy and Article 5 duties from **2 February 2025**, relevant Article 50 duties from **2 August 2026**, Annex III high-risk rules from **2 December 2027**, and Annex I from **2 August 2028**. The 2027–28 dates **do not postpone duties for this lower-risk use**. Before any pilot with real reviews, I would reserve an illustrative **€3,600**: €1,080 legal/processor review, €960 minimisation testing, €720 rights and data mapping, €480 notices/retention, and €360 staff training. All figures are estimates.
+My Week 9 Ollama tests were on a **different, fictional Maison Nord review classifier**: three of four attacks produced deviations, including a leaked set of classification rules. They do **not** test Loop's tools. They teach the transferable need for controlled inputs, human approval and audit logs. My Capstone remains Loop's proposed **60-day, human-reviewed localisation/copy pilot**; the public AI-video case supplies real context, not proof that my proposed copy workflow is already operating.
 
-Week 9 found **three deviations in four local attacks**: a wrong-but-valid label for injected review text, a response revealing classification rules, and a wrong out-of-domain label; causation of the wrong label was not proven. My first action is to protect the review-to-model boundary and retain meaningful human checking. **Lower-risk does not mean safe, lawful by default, or ready to deploy.**
+**Sources (checked 10 December 2026):** [Google's Loop localisation case](https://business.google.com/uk/accelerate/resources/articles/loop-earplugs-global-business-expansion-with-the-power-pack-ai-creative-dubbing-tools/); [Google Cloud on Loop's AI videos](https://cloud.google.com/customers/loop-earplugs); [Klaviyo on Loop's CRM](https://www.klaviyo.com/uk/customers/case-studies/loop-earplugs); [EU AI Act Article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50?full=1); [EU implementation timeline](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act); [GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng).
 
-**Sources (checked 10 December 2026):** [consolidated AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng), [Commission implementation timeline](https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act), [Article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50?full=1), [GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng), [EDPB legitimate-interests guidance](https://www.edpb.europa.eu/documents/guideline/guidelines-12024-on-processing-of-personal-data-based-on-article-61f-gdpr_en).
-
-**AI use:** ChatGPT helped verify source dates, structure the decision-tree analysis and check the illustrative calculation. The deployed architecture, practitioner review and compliance approval are not claimed as completed.
+**AI use:** ChatGPT helped verify sources, structure this legal reasoning and calculate an illustrative budget. No actual Loop legal sign-off, practitioner interview, creative audit, customer-data access or deployment of my student Build is claimed.
