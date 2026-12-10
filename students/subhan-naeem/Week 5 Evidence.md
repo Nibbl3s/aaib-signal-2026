@@ -98,3 +98,8 @@ ML6 is an AI engineering firm headquartered in Ghent. It sells enterprise AI eng
 ML6 is **AI-Present (12/18)**: an AI will often name it, but not necessarily first. Its biggest gaps are technical. The site's structured data covers only navigation, so machines have limited structured confirmation of what ML6 is, and heading levels are inconsistent. The company also has few independent editorial sources, which may help explain why ChatGPT ranked it sixth, behind global consultancies with more third-party coverage.
 
 A generic AI-consulting query still returned ML6 as a Belgian specialist, so it can appear in a recommendation, but as one of several options. The most important technical fix to test is adding `Organization` and `Service` JSON-LD (name, founding date, Ghent address, services, and `sameAs` links to LinkedIn, GitHub and Hugging Face). This would improve the structured-data criterion that ML6 can directly control.
+
+
+---
+
+*AI Disclaimer: This work is my own. I used AI only to polish the wording, improve clarity, and refine the presentation.*
