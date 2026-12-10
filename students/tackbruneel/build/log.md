@@ -115,6 +115,99 @@ Failure codes: **F1** wrong · **F2** fabricated · **F3** missed · **F4** form
 **The failure that would matter most now:**
 > T06 on Haiku, both runs: `on_site`, although the prompt now says that a "yes" without saying what is there is `unknown`. The form ticks "Ja" for gear but lists nothing. It's the one dangerous error v2 didn't fix (2/30 = 7%), and no code check catches it because `on_site` is an allowed value. That's why my Week 8 design shows the gear field to me on every draft, whatever the model.
 
+### Run 3 — prompt v2, pre-registered before/after on 20 inputs — Dec 2026
+
+*Added after Lennart's Checkpoint 1 feedback ("Needs supervision": test set and results were committed together). This run is built so the order can be audited in git: each step below is its own commit.*
+
+| Step | What | Commit |
+|---|---|---|
+| 1 | 5 fresh real inputs T16–T20 + expected answers + my judgment calls (`test-set.md`, last section) | `0b3db58` "add fresh test inputs T16-T20" |
+| 2 | Prediction below, agreed 1 Dec 2026, before any run on T16–T20 | `468f285` "pre-registered prediction" |
+| 3 | Raw runs (v2 × 20 inputs × 2, Haiku 4.5) + scores | `c72a051` "run prompt v2 2x on T01-T20" |
+| 4 | Result vs prediction + cost from one real API call | the commit after `c72a051` |
+
+**Prompt:** v2 exactly as in `prompt.md` (26 Nov 2026), unchanged. **Model:** Claude Haiku 4.5, one fresh session per output that sees only the prompt and one input, as in Week 8. **Inputs:** T01–T20 × 2 runs = 40 outputs. **Scoring:** same all-10-fields rule; expected answers for T01–T15 from 1 Oct 2026, for T16–T20 from 1 Dec 2026.
+
+**Prediction (agreed 1 Dec 2026, before the run):**
+- **T01–T15:** ≈ **22/30** again. v2 already ran on these on 26 Nov (22/30, both runs identical), so this half is a repeat check, not a test. Lennart's suggested "15 → about 24/30" is the v1 → v2 jump on these 15; we already know it came out at 22.
+- **T16–T20 (fresh):** ≈ **4/10**.
+  - T16 ✓✓ (gear named on site, "weet ik nog niet" like T08).
+  - T20 ✓✓ (the e-mail's light & sound request should win under the "remark beats tick box" rule).
+  - T17 ✗✗: light & sound "Nee" → `unknown` (the leftover from T05/T06/T09), and controller "Ja" with nothing listed → `on_site` (T06 again).
+  - T18 ✗✗: the same "Nee" error, and `dj_gear` = `unknown` where I want `on_site` (my answer uses knowledge the prompt doesn't have).
+  - T19 ✗✗: too many contradictions in one input; I expect the start time (18:00 or 22:00 instead of 18:30) or light & sound (`unknown`) to go wrong.
+- **Total:** ≈ **26/40 (65%)**.
+- **Dangerous gear error** (`on_site` where I must bring decks or nobody knows what's there): **4/40** — T06 and T17, both runs.
+- **Biggest risk to this prediction:** T19 and T20 combine a form and an e-mail in one input, a format the prompt never saw in T01–T15. If the model reads only the form part, T20 drops to ✗✗ as well.
+
+**Run (1 Dec 2026, after the prediction commit `468f285`):** 40 Haiku 4.5 outputs, each a fresh Claude Code sub-agent session (`model: haiku`) told only to read one file from `run3/inputs/` and answer it. Input files are built by `run3/make_inputs.py` from `prompt.md` (v2, unchanged) + `test-set.md`. Raw outputs: `run3/haiku-4.5/`. Scorer: `run3/score_run3.py` = `../week-08/score_v2.py` extended to both expected-answer tables, no new wording exceptions. Full score output: `run3/score-haiku.txt`. Two run-A calls (T11, T19) hit an API rate limit and returned nothing; they were re-run in new fresh sessions.
+
+| # | A | B | What went wrong | F-codes (per run) |
+|---|---|---|---|---|
+| T01 | ✓ | ✓ | — | — |
+| T02 | ✓ | ✓ | — | — |
+| T03 | ✓ | ✓ | — | — |
+| T04 | ✗ | ✗ | venue `unknown` (want `[address]`; Week 8 gave "[address] (no town given)") | F3 · F3 |
+| T05 | ✗ | ✗ | sound & light "Nee" → `unknown` | F3 · F3 |
+| T06 | ✗ | ✗ | **gear `on_site`** (want `unknown`), sound & light `unknown` | **F1**, F3 · **F1**, F3 |
+| T07 | ✓ | ✓ | — | — |
+| T08 | ✓ | ✓ | — | — |
+| T09 | ✗ | ✗ | type `party_fuif` (want `other`), sound & light `unknown` | F1, F3 · F1, F3 |
+| T10 | ✓ | ✗ | B: gear `unknown` (want `dj_brings`) | — · F3, **F6** |
+| T11 | ✓ | ✓ | — | — |
+| T12 | ✓ | ✓ | — | — |
+| T13 | ✓ | ✓ | — | — |
+| T14 | ✗ | ✗ | sound & light `rent_from_dj` (want `unknown`) | F2 · F2 |
+| T15 | ✓ | ✓ | — | — |
+| T16 | ✓ | ✓ | — (fresh) | — |
+| T17 | ✗ | ✗ | A: **gear `on_site`** (want `unknown`); both: sound & light "Nee" → `unknown` (fresh) | **F1**, F3 · F3, **F6** |
+| T18 | ✗ | ✗ | sound & light "Nee" → `unknown`; gear `on_site` = my answer (fresh) | F3 · F3 |
+| T19 | ✓ | ✓ | — (fresh) | — |
+| T20 | ✓ | ✓ | — (fresh) | — |
+
+**Result:** **25/40 (62.5%)** fully correct; run A 13/20, run B 12/20. T01–T15: **19/30** (was 22/30 on 26 Nov with the same prompt and model). Fresh T16–T20: **6/10**.
+**Dangerous gear error** (`on_site` where the expected answer is not): **3/40 (7.5%)** — T06-A, T06-B, T17-A.
+**Inconsistent between runs (F6):** 2 of 20 inputs (T10, T17).
+**Field accuracy (40 outputs):** date, times, guest count, is-inquiry 40/40; event type 38; venue 38; dj_gear 36; sound & light **28**; missing_for_quote 25.
+
+**Result vs prediction (written after the run, 1 Dec 2026):**
+
+| | Predicted (`468f285`) | Measured (`c72a051`) | |
+|---|---|---|---|
+| Total | ≈ 26/40 | **25/40** | close, but for the wrong reasons (below) |
+| T01–T15 (repeat) | ≈ 22/30 | **19/30** | **wrong**: same prompt, same model, 3 fewer |
+| T16–T20 (fresh) | ≈ 4/10 | **6/10** | too pessimistic: T19 ✓✓ |
+| Dangerous gear error | 4/40 (T06, T17) | **3/40** (T06 ×2, T17-A) | T17-B said `unknown` |
+
+Where the prediction was wrong:
+1. **I treated 22/30 as a fixed fact.** On 26 Nov both runs agreed on all 15 inputs, so I expected the same again. Instead T04 lost its venue in both runs (`unknown` instead of `[address]`) and T10-B dropped the gear to `unknown`. 22/30 was one sample, not a property of v2. Run-to-run agreement on one day says nothing about the next session.
+2. **T19 was easier than I thought.** I expected a form plus a contradicting e-mail to break something. Both runs took the e-mail's date (19 Feb), the 18:30 start and `rent_from_dj`. When the free text explicitly corrects the form ("de juiste datum is … ipv …"), the "remark beats tick box" rule works. The risk I named (the model reads only the form part) did not happen on T19 or T20.
+3. **T18 came out "right" on gear for the wrong reason.** I want `on_site` because I know the venue. The model said `on_site` because the tick box says "Ja", which is exactly the behaviour that is wrong on T06 and T17-A. On "Ja, but nothing (or nothing useful) listed" the model said `on_site` in 5 of 6 outputs, whatever my prompt says. So this does not show that the gear rule works. It shows the model ignores it.
+
+Where it was right: T16, T20 ✓✓; T17 and T18 ✗ on the "Nee" light & sound reading; the gear error stayed on T06.
+
+**The biggest error is still my own key against my own prompt.** `sound_and_light` is wrong in 12 of 40 outputs: 10 times a "Nee" to "rent light & sound via Thorax?" read as `unknown` (T05, T06, T09, T17, T18), twice T14's invented `rent_from_dj`. My expected answers read "Nee" as `not_needed`; prompt v2 defines `not_needed` as "the venue or the client already has them", and "no, I don't want to rent" doesn't say that. Same pattern as Run 1: the model follows the prompt, I mark it wrong. It's a cheap fix, but it's a v3 change, so it gets its own prediction first. Not fixed here.
+
+**What this means for the dangerous error:** 3/40 = 7.5%, against 2/30 = 7% in Week 8 and 4/30 = 13% with v1. v2 did not get it below 7% on new data. The Week 9 fix (code compares the model's `dj_gear` with the form's tick box and the gear text, and flags any `on_site` without named gear) stays the first thing to build.
+
+**Cost of v2, from one real API call (1 Dec 2026):** `run3/api_call_v2.py` sent prompt v2 + T09 to `gemini-3.1-flash-lite`, the same model and input as Week 6 (raw response with Google's `usageMetadata`: `run3/api/v2-T09.json`).
+
+| | Prompt v1 (Week 6, T09) | Prompt v2 (today, T09) |
+|---|---|---|
+| Tokens in / out (measured) | 949 / 157 | **1,349 / 153** (+42% in) |
+| Cost per call, Gemini 3.1 Flash-Lite ($0.25 / $1.50 per 1M) | $0.00047 | **$0.00057** |
+| Cost per call, Haiku 4.5 ($1 / $5 per 1M)* | $0.0017 | **$0.0021** |
+| Per year at ~35 inquiries (Haiku) | $0.06 | **$0.07** |
+
+\*Haiku cost = the measured Gemini token counts × Haiku's price. Anthropic's tokenizer counts a little differently, so this is an estimate, not a Haiku measurement. I have no Anthropic API key; the Haiku runs went through Claude Code sub-agents, which don't report token counts. Prices as in Weeks 6 and 8. Latency: 1.5 s. Side note (n = 1, not a result): Gemini answered T09 with `not_needed`, the reading I want, where Haiku said `unknown` 4 times out of 4.
+
+**Conclusion:** v2 costs about 1 cent more a year than v1. The token cost doesn't matter. What still decides whether the tool is worth it is the 7.5% gear error, at about €300 per miss.
+
+**What I decided** *(Thor, own words, picked from two drafts on 1 Dec 2026):*
+> I picked the 5 fresh inputs, wrote every judgment call myself (T18 on_site because I know the venue, T19 18:30 + rent, T20 rent) and kept the prediction at 26/40 although the old 15 were already known.
+
+*AI use (Run 3): Claude found the candidate inquiries in my booking-form sheet and Gmail, anonymised them, built the input files, ran the 40 Haiku calls as fresh sub-agent sessions, wrote the scorer and API script, and drafted this section. I chose the five inputs, made every judgment call and agreed to the prediction before the run; I ran the API call with my own key.*
+
 ---
 
 ## Changes

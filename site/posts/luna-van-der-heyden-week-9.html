@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attacking My Own Publishing Gatekeeper: Security Surfaces Inside Standaard Uitgeverij’s Copyediting Workflow — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 9 · Algorithmic Homogenization: The Commercial and Brand Toll of AI Editing Tools in Trade Publishing</div>
+<h1>Attacking My Own Publishing Gatekeeper: Security Surfaces Inside Standaard Uitgeverij’s Copyediting Workflow</h1>
+<div class="byline">Luna Van der Heyden · 2026-12-04</div>
+<h2>Signal Post 9: Attacking My Own Publishing Gatekeeper — Security Surfaces Inside Standaard Uitgeverij’s Copyediting Workflow</h2>
+<p>When an AI editorial tool sits inside a commercial publishing house, a security breach doesn’t just crash software—it damages author trust, leaks unpublished manuscripts, and flattens the distinct literary voices that give a publisher its market identity. If an attacker or misconfigured workflow corrupts edits or exposes pre-publication drafts, the house faces delayed releases, broken contracts, and costly manual rework.</p>
+<h2>The Architecture</h2>
+<p>In my Week 8 design for <strong>Standaard Uitgeverij</strong> (100 books/year baseline, scaling to 700), a Python/n8n workflow on an EU server pulls ~6,000-word manuscript chunks and a rolling JSON style sheet from SharePoint, strips author PII, and sends the chunk via a provider-agnostic API to <code>gemini-3.1-flash-lite</code> running my voice-preserving copyediting gatekeeper. The gatekeeper screens for injection and synthetic prose clusters, logs surgical 1-word/1-punctuation fixes, and sends <code>PASS / REVISE / UNSURE</code> reports to human editors in Word/Teams while logging audit metadata in EU PostgreSQL.</p>
+<h2>The Attack Surfaces</h2>
+<ul>
+<li><strong><code>[PI]</code> Prompt Injection:</strong> Every manuscript chunk read from SharePoint is untrusted external text. In my Week 9 Build tests on the gatekeeper, direct overrides (<code>BANANA</code>) and prompt-extraction attempts failed, but an embedded bracketed directive inside prose partially slipped through in Round 2—logging an <code>Injection</code> query despite the rule to isolate it in Section 2 only. Unbounded <code>MANUSCRIPT: {{text}}</code> inputs also risk fake header injection (<code>STYLE SHEET:</code>) or poisoning the rolling style sheet between chapters.</li>
+<li><strong><code>[DL]</code> Data Leakage:</strong> Even with PII stripping and EU zero-retention API settings, full pre-publication book chapters travel across SharePoint Graph API, the n8n middleware, the external LLM API, and EU PostgreSQL audit logs. Misconfigured API retention toggles or overly broad PostgreSQL/Power BI log access could expose unreleased manuscripts.</li>
+<li><strong><code>[SA]</code> Shadow AI:</strong> Editors under tight seasonal deadlines may bypass the official Word/Teams gatekeeper and paste sensitive chapter drafts into personal ChatGPT or Copilot tabs to speed up rewrites—completely bypassing PII redaction, EU residency, and voice-preservation controls.</li>
+<li><strong><code>[CW]</code> Confidently-Wrong Outputs:</strong> My Week 8 baseline already measured an <strong>18.75% strict error/drift rate</strong> (including F2 fabricated quotes like <code>"out-loud"</code> and F1 rule overrides on Dutch punctuation), while Week 9 tests showed out-of-scope inputs receiving false <code>PASS</code> verdicts. Under peak load (700 books/year), a tired editor skimming Teams cards can rubber-stamp a hallucinated edit into print.</li>
+</ul>
+<h2>Worst Case and Most Likely Case</h2>
+<p><strong>Worst Case:</strong> A coordinated indirect injection hidden inside a high-profile pre-release manuscript bypasses delimiter boundaries, poisons the rolling JSON style sheet across eight chapters, and pairs with unverified API retention to leak an unreleased bestseller—forcing an emergency print recall and severe reputational fallout with authors and agents.</p>
+<p><strong>Most Likely Case:</strong> Everyday friction—not a movie-style hacker. Busy editors facing 700 books a year will either rubber-stamp subtle <code>[CW]</code> mechanical or quote-drift errors on <code>REVISE</code> reports, or paste tricky passages into unapproved <code>[SA]</code> public AI tools to save minutes, quietly eroding both voice consistency and manuscript confidentiality.</p>
+<h2>The Question</h2>
+<p>If I were CISO at Standaard Uitgeverij, I would first lock down the <strong><code>&lt;MANUSCRIPT_DATA&gt;</code> input boundary and strict output schema validation</strong> in the n8n middleware—stripping meta-directives, removing <code>Injection</code> from <code>Queries</code>, and enforcing an <code>OUT_OF_SCOPE</code> verdict—because untrusted manuscript text enters the pipeline on every single run and directly governs what editors trust and approve.</p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>

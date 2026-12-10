@@ -122,9 +122,7 @@ Jönköpings Kommun
 Arbetsgivare
 Holy Greens AB
 https://jobb.holygreens.se
-Kontakt
-Jenny Landén
-jenny.landen@holygreens.se
+
 Sök jobbet
 Sista ansökningsdag: 18 mars (om 168 dagar)
 Ange referens: teamtailor-8405273-2205251 i din ansökan
@@ -362,7 +360,7 @@ Som undersköterska är du oerhört viktig!
 
 Din uppgift är att ge livskvalitet. Med hjälp av dig kan våra boende behålla sitt levnadssätt och sina vanor. Du ser varje person och tolkar vad de behöver. Samtidigt lär du dig mycket om omvårdnad, åldrande och hur man bemöter människor.
 
-”Det handlar framför allt om möten med människor, att kunna anpassa och läsa vad människor behöver. Du får kollegor och lär dig mycket om samarbete! Det händer ofta mycket roliga saker, aktiviteter och utflykter. Det är ett jobb med mycket skratt.” Jirapinya Muangsiri
+”Det handlar framför allt om möten med människor, att kunna anpassa och läsa vad människor behöver. Du får kollegor och lär dig mycket om samarbete! Det händer ofta mycket roliga saker, aktiviteter och utflykter. Det är ett jobb med mycket skratt.” 
 
 Du står närmast den boende och har därmed en nyckelroll i teamet med sjuksköterska, arbetsterapeut och fysioterapeut. Du medverkar också vid vårdplanering och skriver social dokumentation.
 
@@ -380,7 +378,7 @@ Kunskap: Hos oss reflekterar vi, lär av varandra och tar tillvara allas kompete
 
 Tillsammans jobbar vi kontinuerligt med att säkra att värdegrunden genomsyrar vårt bemötande, både till varandra och alla som bor hos oss.
 
-”Här finns bra och tydliga värderingar och mål som har guidat mig hela vägen för att kunna utföra mitt arbete på bästa sätt.” Raquel Castaneda
+”Här finns bra och tydliga värderingar och mål som har guidat mig hela vägen för att kunna utföra mitt arbete på bästa sätt.” 
 
 Din erfarenhet och kunskap
 
@@ -396,7 +394,7 @@ Vi tror att du:
 
 Övrigt
 
-Lön: Vi tillämpar individuell lönesättning  Tillträdesdatum: efter överenskommelsen Sista ansökningsdag: 11/10-2026 Registerkontroll: Utdrag ur belastningsregister skall uppvisas vid en eventuell anställning. Som en del av vårt arbetsmiljöarbete kan slumpmässiga drogtester förekomma. Har du frågor? Kontakta gärna: gordana.rajkovic@vardaga.se , hanna.kerold@vardaga.se eller lena.johnsson@vardaga,se Observera att det inte går att ansöka via E-post. Om du vill veta mer om hur det är att jobba på Vardaga så läs gärna mer och träffa några av våra medarbetare här.
+Lön: Vi tillämpar individuell lönesättning  Tillträdesdatum: efter överenskommelsen Sista ansökningsdag: 11/10-2026 Registerkontroll: Utdrag ur belastningsregister skall uppvisas vid en eventuell anställning. Som en del av vårt arbetsmiljöarbete kan slumpmässiga drogtester förekomma. Har du frågor? Observera att det inte går att ansöka via E-post. Om du vill veta mer om hur det är att jobba på Vardaga så läs gärna mer och träffa några av våra medarbetare här.
 
 Facklig kontakt: Kommunal, kommunal.se
 
@@ -494,7 +492,7 @@ Anställningen är tillsvidare. Befattningen är placerad i säkerhetsklass och 
 
 Är du intresserad?
 
-Vill du veta mer om jobbet och vad vi erbjuder, kontakta Åsa Finnström som är administrativ chef. Du är också välkommen att kontakta HR-handläggare Carl Garellick. Fackliga kontaktpersoner är Karl Bratt Rosén för Saco och Karina Åbom-Engberg för ST. Du når samtliga via Regeringskansliets växel, 08-405 10 00. Vi tar gärna emot samtal från dig som är intresserad av jobbet men vi tackar nej till dig som säljer annonser och rekryteringstjänster.
+Vi tar gärna emot samtal från dig som är intresserad av jobbet men vi tackar nej till dig som säljer annonser och rekryteringstjänster.
 
 Välkommen att registrera din ansökan i vårt rekryteringsverktyg senast den 21 oktober 2026.
 
@@ -537,7 +535,6 @@ Varaktighet: 6 månader – upp till 12 månader
 Anställningsform: Tidsbegränsad anställning
 Sök jobbet
 Sista ansökningsdag: 30 okt. (om 29 dagar)
-Ansök via mail:vinay@hykmann.com
 Om jobbet
 ** Sweden Visa/valid work authorization is mandatory and no visa sponsorship is available for this role
 
@@ -624,7 +621,7 @@ Arbetsgivare
 Hykmann Global Business Solutions AB
 Sök jobbet
 Sista ansökningsdag: 30 okt. (om 29 dagar)
-Ansök via mail:vinay@hykmann.com
+
 
 </details>
 
@@ -697,7 +694,6 @@ Tillträdesdatum: Snarast enligt överenskommelse
 
 För upplysningar om befattningen eller rekryteringsprocessen kontakta:
 
-Izabelle Lagnered HR-chef Amf 4 mailto:izabelle.lagnered@mil.se
 
 Fackliga företrädare
 
@@ -749,7 +745,7 @@ Varaktighet: Tills vidare
 Anställningsform: Tillsvidareanställning (inkl. eventuell provanställning)
 Sök jobbet
 Sista ansökningsdag: 15 nov. (om 45 dagar)
-Ansök via mail:lindathomassen.ab@outlook.com
+
 Om jobbet
 UTESÄLJARE TILL KAGON AB
 
@@ -807,15 +803,12 @@ Vi erbjuder
 
 Din ansökan
 
-Vi samarbetar med Linda Thomassen AB i denna rekrytering varpå vi önskar alla ansökningar via email direkt till adressen lindathomassen.ab@outlook.com. Skicka in din ansökan med CV och ett personligt brev. Urval och intervjuer sker löpande, så vänta inte med att höra av dig. 
+Skicka in din ansökan med CV och ett personligt brev. Urval och intervjuer sker löpande, så vänta inte med att höra av dig. 
 
 
 
 Skicka din ansökan senast 15 november 2026.
 
-
-
-Vid frågor om tjänsten vänligen kontakta VD Stefan Lind, tlf 070 – 392 7804.
 
 
 
@@ -889,7 +882,6 @@ Anställningsform: Tidsbegränsad anställning
 Sök jobbet
 Sista ansökningsdag: 29 okt. (om 28 dagar)
 Ange referens: Lärare i 7-9 i din ansökan
-Ansök via mail:shannon.lehnberg@kristnaskolanoasen.se
 Om jobbet
 Lärare i matematik, NO och teknik för årskurs 7–9
 
@@ -928,7 +920,6 @@ Har vi väckt din nyfikenhet? Är du en engagerad lärare som vill vara med och 
 
 Välkommen att skicka ditt personliga brev och CV till:
 
-shannon.lehnberg@kristnaskolanoasen.se
 
 Urval sker löpande, så vänta inte med din ansökan.
 
@@ -956,14 +947,8 @@ Sundsvalls Kommun
 Arbetsgivare
 Kristna Skolan Oasen Ideella Fören
 http://www.kristnaskolanoasen.se
-Kontakt
-Shannon Lehnberg
-Rektor
-shannon.lehnberg@kristnaskolanoasen.se
-0736252929
 Sök jobbet
 Sista ansökningsdag: 29 okt. (om 28 dagar)
 Ange referens: Lärare i 7-9 i din ansökan
-Ansök via mail:shannon.lehnberg@kristnaskolanoasen.se
 
 </details>

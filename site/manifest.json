@@ -24,7 +24,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Cost literacy",
   "date": "2026-10-02",
-  "url": "posts/bentil-benoah-week-01.html"
+  "url": "posts/bentil-benoah-week-01.html",
+  "meta": {
+   "week": "1",
+   "title": "What Does AI Actually Cost?",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Cost literacy",
+   "date": "2026-10-02"
+  }
  },
  {
   "week": 1,
@@ -304,7 +312,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Capability skepticism",
   "date": "2026-10-02",
-  "url": "posts/bentil-benoah-week-02.html"
+  "url": "posts/bentil-benoah-week-02.html",
+  "meta": {
+   "week": "2",
+   "title": "When AI Is Not the Right Tool",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Capability skepticism",
+   "date": "2026-10-02"
+  }
  },
  {
   "week": 2,
@@ -566,7 +582,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Vendor claim detection",
   "date": "2026-10-09",
-  "url": "posts/bentil-benoah-week-03.html"
+  "url": "posts/bentil-benoah-week-03.html",
+  "meta": {
+   "week": "3",
+   "title": "Real Value or FOMO? Odoo's AI Invoice Automation",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Vendor claim detection",
+   "date": "2026-10-09"
+  }
  },
  {
   "week": 3,
@@ -801,7 +825,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Value quantification",
   "date": "2026-10-16",
-  "url": "posts/bentil-benoah-week-04.html"
+  "url": "posts/bentil-benoah-week-04.html",
+  "meta": {
+   "week": "4",
+   "title": "Is AI in ERP Actually Worth the Money?",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Value quantification",
+   "date": "2026-10-16"
+  }
  },
  {
   "week": 4,
@@ -1054,7 +1086,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Market mechanism thinking",
   "date": "2026-10-23",
-  "url": "posts/bentil-benoah-week-05.html"
+  "url": "posts/bentil-benoah-week-05.html",
+  "meta": {
+   "week": "5",
+   "title": "Can AI Find Odoo? A GEO Audit",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Market mechanism thinking",
+   "date": "2026-10-23"
+  }
  },
  {
   "week": 5,
@@ -1488,7 +1528,8 @@
   "beat": "",
   "skill": "",
   "date": "",
-  "url": "posts/bentil-benoah-week-06.html"
+  "url": "posts/bentil-benoah-week-06.html",
+  "meta": {}
  },
  {
   "week": 6,
@@ -1714,7 +1755,8 @@
   "beat": "",
   "skill": "",
   "date": "",
-  "url": "posts/bentil-benoah-week-07.html"
+  "url": "posts/bentil-benoah-week-07.html",
+  "meta": {}
  },
  {
   "week": 7,
@@ -1759,7 +1801,15 @@
   "beat": "AI in ERP and Business Process Automation",
   "skill": "Design defense",
   "date": "2026-11-27",
-  "url": "posts/bentil-benoah-week-08.html"
+  "url": "posts/bentil-benoah-week-08.html",
+  "meta": {
+   "week": "8",
+   "title": "Can a small local AI model handle customer enquiries in Odoo?",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Design defense",
+   "date": "2026-11-27"
+  }
  },
  {
   "week": 8,
@@ -1998,12 +2048,65 @@
  },
  {
   "week": 9,
+  "title": "Attack Surface Thinking \u2014 Attacking Workplace AI at TechCorp Belgium",
+  "author": "Andreea Simion",
+  "beat": "The Psychology of AI Adoption in the Workplace",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-02",
+  "url": "posts/andreea-simion-week-09.html"
+ },
+ {
+  "week": 9,
+  "title": "What Happens When a Customer Tries to Trick My Classifier?",
+  "author": "Bentil Benoah Boakye",
+  "beat": "AI in ERP and Business Process Automation",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-06",
+  "url": "posts/bentil-benoah-week-09.html",
+  "meta": {
+   "week": "9",
+   "title": "What Happens When a Customer Tries to Trick My Classifier?",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Attack surface thinking",
+   "date": "2026-12-06"
+  }
+ },
+ {
+  "week": 9,
+  "title": "Kojima Productions: A Read-Only AI Can Still Move the Schedule",
+  "author": "Daniel Stefirta",
+  "beat": "AI in Game Production",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-06",
+  "url": "posts/daniel-stefirta-week-09.html"
+ },
+ {
+  "week": 9,
   "title": "The Team Name My Scouting AI Obeyed",
   "author": "Gaetan Werbrouck",
   "beat": "How Football Clubs Use Data to Find Undervalued Players",
   "skill": "Attack surface thinking",
   "date": "2026-11-30",
   "url": "posts/gaetanwerbrouck-week-09.html"
+ },
+ {
+  "week": 9,
+  "title": "How Could a Claims Inbox Be Attacked? One Sentence Was Enough",
+  "author": "Guillaume Vandenweghe",
+  "beat": "What AI really costs in the insurance sector, with a focus on claims handling and customer service",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-07",
+  "url": "posts/guillaume-vandenweghe-week-09.html"
+ },
+ {
+  "week": 9,
+  "title": "How Could My Drewes Integration Be Attacked?",
+  "author": "Janis Krainis",
+  "beat": "AI and Communication Automation in European Freight Forwarding",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-06",
+  "url": "posts/janis-krainis-week-09.html"
  },
  {
   "week": 9,
@@ -2028,6 +2131,51 @@
  },
  {
   "week": 9,
+  "title": "A shipment update should not take orders from an email",
+  "author": "Kiril Boyakov",
+  "beat": "AI in European Freight Cost Estimation",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-05",
+  "url": "posts/kiril-boyakov-week-09.html"
+ },
+ {
+  "week": 9,
+  "title": "I Attacked My Own Fact-Checker. It Resisted Every Injection, Then Recited Its Rules on Request",
+  "author": "Kirill Kyryllov",
+  "beat": "The Fake Analyst: When AI-Generated Business Reports Get It Wrong",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-06",
+  "url": "posts/kirill-kyryllov-week-09.html"
+ },
+ {
+  "week": 9,
+  "title": "A Customer Review Can Become an Instruction: Attacking Maison Nord's AI Workflow",
+  "author": "Ksenija Maruscaka",
+  "beat": "AI in Marketing and Consumer Personalization",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-06",
+  "url": "posts/ksenija-maruscaka-week-09.html"
+ },
+ {
+  "week": 9,
+  "title": "How One Fake Review Can Blind a Restaurant's AI: Attacking My \u20ac10.5K Architecture",
+  "author": "Levente Sinka",
+  "beat": "",
+  "skill": "",
+  "date": "2026-12-06",
+  "url": "posts/levente-sinka-week-09.html"
+ },
+ {
+  "week": 9,
+  "title": "Attacking My Own Publishing Gatekeeper: Security Surfaces Inside Standaard Uitgeverij\u2019s Copyediting Workflow",
+  "author": "Luna Van der Heyden",
+  "beat": "Algorithmic Homogenization: The Commercial and Brand Toll of AI Editing Tools in Trade Publishing",
+  "skill": "Threat Classification, Attack-Surface Mapping, and Adversarial Testing",
+  "date": "2026-12-04",
+  "url": "posts/luna-van-der-heyden-week-9.html"
+ },
+ {
+  "week": 9,
   "title": "How Could an AI Quote Tool at O&D 3D Be Attacked? Eight Surfaces, and a Promise I Got Wrong",
   "author": "Max",
   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
@@ -2042,6 +2190,24 @@
    "skill": "Attack surface thinking",
    "date": "2026-11-30"
   }
+ },
+ {
+  "week": 9,
+  "title": "The Client Writes Part of My Prompt: Attacking a Feedback-to-Task Assistant",
+  "author": "Nina Deiter",
+  "beat": "When does AI actually help project managers in creative agencies \u2014 and when does it get in the way?",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-04",
+  "url": "posts/nina-deiter-week-09.html"
+ },
+ {
+  "week": 9,
+  "title": "One Fake Sentence: How I Broke My Own Injury Tool",
+  "author": "Osama Daoud",
+  "beat": "AI in Sports Performance \u2013 Scouting, Player Tracking and Injury Prevention",
+  "skill": "Attack surface thinking",
+  "date": "2026-12-02",
+  "url": "posts/osama-daoud-week-09.html"
  },
  {
   "week": 9,
@@ -2079,25 +2245,97 @@
   "url": "posts/viktor-de-ganck-week-09.html"
  },
  {
+  "week": 9,
+  "title": "Week 9",
+  "author": "andreea-simion",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/andreea-simion-week-09-evidence.html"
+ },
+ {
+  "week": 9,
+  "title": "Week 9",
+  "author": "dalia-el-ghalid",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/dalia-el-ghalid-week-09.html"
+ },
+ {
+  "week": 9,
+  "title": "Week 9",
+  "author": "lander-rutten",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/lander-rutten-week-09.html"
+ },
+ {
+  "week": 9,
+  "title": "Week 9",
+  "author": "lima-de-raeve",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/lima-de-raeve-week-09.html"
+ },
+ {
+  "week": 9,
+  "title": "Week 9",
+  "author": "simon-helgeroth",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/simon-helgeroth-week-09.html"
+ },
+ {
   "week": 10,
-  "title": "My Sanctions Tool Is Legal Under the AI Act. That Was the Easy Part.",
+  "title": "When Workplace AI Support Touches HR: A Regulatory Reality Check",
+  "author": "Andreea Simion",
+  "beat": "The Psychology of AI Adoption in the Workplace",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-08",
+  "url": "posts/andreea-simion-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "Is My Drewes Email Tool Legal? Classifying It Under the EU AI Act",
+  "author": "Janis Krainis",
+  "beat": "AI and Communication Automation in European Freight Forwarding",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-08",
+  "url": "posts/janis-krainis-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "My Sanctions Screening System Is Low Risk Under the AI Act. That Was the Easy Part.",
   "author": "Jasper Derieuw",
   "beat": "EU and China Trade Compliance in the AI Era",
   "skill": "Regulatory reasoning",
-  "date": "2026-11-16",
+  "date": "2026-12-07",
   "url": "posts/jasper-derieuw-week-10.html",
   "meta": {
    "week": "10",
-   "title": "My Sanctions Tool Is Legal Under the AI Act. That Was the Easy Part.",
+   "title": "My Sanctions Screening System Is Low Risk Under the AI Act. That Was the Easy Part.",
    "author": "Jasper Derieuw",
    "beat": "EU and China Trade Compliance in the AI Era",
    "skill": "Regulatory reasoning",
-   "date": "2026-11-16",
-   "verdict": "Minimal risk on paper; document it as if it were high-risk",
-   "stamp": "AI ACT: MINIMAL RISK \u00b7 GDPR: APPLIES NOW",
-   "kpis": "Minimal | AI Act risk class of my Build ; \u20ac3,120\u2013\u20ac3,720 | compliance cost, year 1 (est.) ; \u20ac95k\u2013\u20ac240k | the cost if it were high-risk",
+   "date": "2026-12-07",
+   "verdict": "Low risk on paper; document it as if it were high-risk",
+   "stamp": "AI ACT: LOW RISK \u00b7 GDPR: APPLIES NOW",
+   "kpis": "Low | AI Act risk class of my beat system ; \u20ac3,120\u2013\u20ac3,720 | compliance cost, year 1 (est.) ; \u20ac95k\u2013\u20ac240k | the cost if it were high-risk",
    "takeaways": "Read who an Annex III point applies to, not only what it covers ; In sanctions screening the obligations that bite come from sanctions, customs and data protection law ; In practice, doubt pushes a system up a risk class, not down"
   }
+ },
+ {
+  "week": 10,
+  "title": "Is Voice-Safe AI Copyediting Legal in the EU? A Regulatory Reality Check for Standaard Uitgeverij",
+  "author": "Luna Van der Heyden",
+  "beat": "Algorithmic Homogenization: The Commercial and Brand Toll of AI Editing Tools in Trade Publishing",
+  "skill": "Regulatory Reasoning, EU AI Act Classification, and GDPR Overlap Analysis",
+  "date": "2026-12-07",
+  "url": "posts/luna-van-der-heyden-week-10.html"
  },
  {
   "week": 10,
@@ -2115,6 +2353,33 @@
    "skill": "Regulatory reasoning",
    "date": "2026-11-20"
   }
+ },
+ {
+  "week": 10,
+  "title": "My AI News Desk Is Not High-Risk. One Logging Choice Would Make It High-Risk.",
+  "author": "Viktor De Ganck",
+  "beat": "AI as a retail investor's research desk",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-08",
+  "url": "posts/viktor-de-ganck-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "Week 10",
+  "author": "andreea-simion",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/andreea-simion-week-10-evidence.html"
+ },
+ {
+  "week": 10,
+  "title": "Week 10",
+  "author": "dalia-el-ghalid",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/dalia-el-ghalid-week-10.html"
  },
  {
   "week": 11,

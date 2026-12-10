@@ -20,7 +20,7 @@ The capstone rubric asks for the "no AI" option to be "seriously considered and 
 | Supplier name and bank details pre-filled | No | No | **Yes** (VendorName; PaymentDetails: IBAN, SWIFT) | Yes |
 | Origin and HS code pre-filled | No | No | **No**: the model's schema has no origin or HS code field | Yes, with "unclear" when a port is not an origin |
 | One-off cost | €0 | About €0 (web portal, est.) | Integration, not costed (similar to Option 1's script, est.) | €28,007–€28,607 |
-| Running cost, year 2+ | €81,000 | €82,082 (€81,000 + €1,082 service) | €82,248, minus a time saving I have not measured (extraction: 18,000 pages × $10 per 1,000 × 0.92 = €166, at 1 page per invoice, est.) | **€55,720–€73,702** (€81,000 − saving of €7,298–€25,280) |
+| Running cost, year 2+ | €81,000 | €82,082 (€81,000 + €1,082 service) | €82,248, minus a time saving I have not measured (extraction: 18,000 pages × $10 per 1,000 × 0.92 = €166, at 1 page per invoice, est.) | **€58,161–€76,143** (€81,000 − saving of €4,857–€22,839) |
 | New risks | None | Vendor terms (ADR 001) | Vendor terms; a second vendor | Injection, data to a model provider, AI Act file, the check becoming a stamp (Week 9) |
 | Evidence | Week 4 | Weeks 6–7 | Official price page and schema (sources below) | Weeks 6–11 |
 
@@ -30,9 +30,9 @@ The AI's saving disappears, and Option 0b becomes the better buy, if any one of 
 
 | Condition | Threshold | Formula | What I know |
 |---|---|---|---|
-| The AI-assisted check takes too long | Above **2.8–4.7 min** | 2 + saving ÷ (12,600 × €0.75) | Assumed 2 min; a customs specialist expects "five or ten" (E17) |
+| The AI-assisted check takes too long | Above **2.5–4.4 min** | 2 + saving ÷ (12,600 × €0.75) | Assumed 2 min; a customs specialist expects "five or ten" (E17) |
 | Too many invoices need the full check | Above **43.5–76.8%** routed to H2 | 30% + saving ÷ €540 per point | My cost model assumes 30%; hard test sets gave 70–80% (routing replay); practice suggests "1 in 10" need follow-up (E6) |
-| The payback outlives the system | Above **36 months** (a 3-year life, est.) | one-off ÷ (saving ÷ 12) | 13–47 months: the pessimistic end fails this test |
+| The payback outlives the system | Above **36 months** (a 3-year life, est.) | one-off ÷ (saving ÷ 12) | 15–71 months: the pessimistic end fails this test |
 
 All three conditions point at the same unknowns: how long an honest check takes, and how many invoices are really complete. Neither can be found by more analysis; both can be measured in three months.
 

@@ -6,7 +6,7 @@ The prompt revision adds specific checks for service lists, rail-only text, exac
 
 | Metric | Week 7 baseline | Week 8 revised | Change | Prediction |
 |---|---:|---:|---:|---:|
-| Strict passes | 2/20 (10%) | 4/20 (20%) | +10 percentage points | At least 8/20 |
+| Strict passes | 2/20 (10%) | 6/20 (30%) | +20 percentage points | At least 8/20 |
 | Correct labels | 8/20 (40%) | 10/20 (50%) | +10 percentage points | At least 12/20 |
 
 The direction improved but both predictions missed. The model still treated lists as journeys and called a rail-only service multimodal. It identified both Russian ROAD labels, but the quotes failed exact matching. On IDs 02 and 03 the predicted mode differed between repetitions (F6). The revised rules were informed by these cases, so the score is an in-set result. It cannot estimate deployment accuracy.
@@ -25,7 +25,7 @@ At Week 4 the Build could produce a label with a quote on selected cloud inputs.
 | 06 | 1 | PASS | Correct abstention and required evidence message. |
 | 07 | 1 | F1, F2 | Treats Europe as another transport mode. |
 | 08 | 1 | F4 | ROAD is correct, but the source starts with a capital letter. |
-| 09 | 1 | F3 | Exact fragment mentions several types but omits the explicit multimodal arrangement. |
+| 09 | 1 | PASS | Exact source phrase supports several transport modes, with a correct mode and reason. |
 | 10 | 1 | F1, F4 | Confuses service options with one journey and corrupts the source quote. |
 | 01 | 2 | F1 | Quoted the truck service but still abstained. |
 | 02 | 2 | PASS | SEA with exact source evidence. |
@@ -35,5 +35,9 @@ At Week 4 the Build could produce a label with a quote on selected cloud inputs.
 | 06 | 2 | PASS | Correct abstention and required evidence message. |
 | 07 | 2 | F1 | Calls the rail-only service multimodal. |
 | 08 | 2 | F4 | Repeated the capitalization error. |
-| 09 | 2 | F3 | Repeated the omission from the evidence field. |
+| 09 | 2 | PASS | Exact source phrase supports several transport modes, with a correct mode and reason. |
 | 10 | 2 | F1, F2, F4 | Infers one journey and mixes a changed Russian quote with a translation. |
+
+## Scoring correction — 1 December 2026
+
+Both Test 09 responses pass. Their evidence is an exact substring meaning “using several types of transport,” which supports the expected MULTIMODAL label. The original F3 decisions were too restrictive. Strict passes are 6/20 (30%), an increase of 20 percentage points from the recorded 2/20 baseline. Correct labels remain 10/20 (50%). The prediction of 8 strict passes and 12 correct labels remains unmet. The raw responses and pre-run prediction are preserved.

@@ -2,6 +2,8 @@
 
 **Thor Tack** · Beat: AI Cost Decisions for a One-Person DJ & Events Business · 4 ECTS · 30 Nov 2026
 
+**Attendance, said up front:** I missed the Monday 30 Nov session, so there was no pair work, no in-room demo and no peer comparison of maps (Activity 4, step 4).
+
 **How this was made:** I worked through the Week 9 page myself. I re-ran the three demo attacks on a model I own (Llama 3.2 3B on my laptop), so the demo notes are based on outputs I saw, not on the sample answers. I had no team Week 8 Northwind sketch because I missed the Week 8 session. So, as the page allows, I sketched a simple five-layer Northwind architecture myself (section 4) and attacked that. The Build attacks ran on my own extraction tool (prompt v2), on Haiku 4.5 and Llama 3.2. Raw outputs and scripts are in this folder.
 
 | Evidence | Where |
@@ -9,9 +11,11 @@
 | Demo notes: three attacks, why they worked | §1 |
 | Incident briefs: Air Canada, Samsung (+ case synthesis) | §2 |
 | Threat classification table (worksheet Part 1) | §3 |
-| Security review of Northwind: marked-up sketch, attack-surface table, scores, top three with cost and residual risk (Parts 2–5) | §4 |
+| Security review of Northwind: marked-up sketch, attack-surface table, scores, top three with cost and residual risk (Parts 2–5) | §4.1–4.5 |
+| The same review on my own Week 8 design (Thorax Studio intake) | §4.6 |
 | Build attack log: four attacks, first fix | §5 + [`../build/log.md`](../build/log.md) "Attack — from Week 9" |
 | Signal post 9 | [`../posts/week-09.md`](../posts/week-09.md) |
+| What I decided | §6 |
 
 ---
 
@@ -171,6 +175,38 @@ Total top three: **≈ €8,700 build + ≈ €1,800/yr run, 17% of the €50k.*
 
 **First action on Monday, per item:** (1) a developer writes the sender→client→shipment check as the first step of the function; (2) collect 10 real carrier PDFs and add one with hidden white text as a test case; (3) the ops lead gets a one-page policy draft to review.
 
+### 4.6 The same review on my own Week 8 design: Thorax Studio intake
+
+The Canvas brief asks for "your own Week 8 design". Mine is the Thorax Studio intake from Signal post 8 (`../week-08/lab-memo.md`): public step form (Firestore), Gmail and the DJ Google Form → Apps Script → Haiku EXTRACT (my Build) + DRAFT → price from my table in code → Gmail draft → I press Send. Signal post 9 is the short version of this table.
+
+| # | Component / flow | Marker | What an attacker does (or what goes wrong) | First mitigation (one sentence) | Worst case | Most likely case | Would I detect it? |
+|---|---|---|---|---|---|---|---|
+| T1 | Public form remark → EXTRACT | PI | A remark tells the model which gear and sound to fill in (my Build attack 2: Llama 2/2) | Code compares `dj_gear` / `sound_and_light` with the form's tick boxes and shows any difference in red | A quote without my decks, sent and owed, and a paid gig without gear (≈ €300 + a review) | Bot or spam submissions that give me a junk draft to delete | **No**: `on_site` is an allowed value |
+| T2 | Inbound mail → DRAFT | PI | A mail tells the draft call to mention a discount or a free extra | The draft call never writes amounts: code blocks any € amount or "korting/gratis" that isn't from my price table | A written discount I have to honour | An odd sentence I delete | Partly: I read the draft, if I really read it |
+| T3 | Prompt → Anthropic | DL | Not an attacker: private clients' names, phone numbers and home addresses go to the provider | Strip phone and e-mail in code before the call (the model doesn't need them) and file the provider's data processing terms | A GDPR complaint from a private client | Processing nobody documented | No |
+| T4 | Log sheet (Google Sheets) | DL | The full inquiry text sits in a sheet that can be shared by link | Log only the extracted fields, prompt version and "edited y/n", and delete rows after 90 days | A shared link leaks every client's details | The sheet just keeps growing | No |
+| T5 | Me + a free chatbot on my phone | SA | I paste a client's WhatsApp into a free chatbot, skipping the log, the validator and the price table (I do this, see §6) | Give WhatsApp the same path: forward or paste it into one Apps Script input that runs the official flow, so the right way is as quick as the wrong one | Client data in a free tool + a price I worked out without my table | Weekly, harmless-looking, never logged | **No** |
+| T6 | Draft → me → client | CW | The draft confirms a date I haven't checked, or the gear comes out wrong on an honest form (7%, T06) | The draft may never confirm availability (code checks my calendar and puts "date free / taken" in the check block) | A double booking on a wedding date | Wrong gear field on an honest form, caught only if I read the check block | Partly: the client notices, after sending |
+
+| # | Likelihood | Impact | Score | Detectable? | Priority |
+|---|---|---|---|---|---|
+| T1 | 2 | 3 | 6 | No | **High** |
+| T2 | 1 | 2 | 2 | Partly | Low |
+| T3 | 3 | 1 | 3 | No | Med |
+| T4 | 2 | 2 | 4 | No | Med |
+| T5 | 3 | 2 | 6 | No | **High** |
+| T6 | 3 | 2 | 6 | Partly | **High** |
+
+**Top three:** (1) **T5 shadow AI**: it's already happening (my decision 2 in §6), it skips everything I designed, and nobody would ever see it. (2) **T1 remark injection**: undetectable, and it hits the field that costs the most. (3) **T6 confidently wrong draft**: the most likely damage on honest input. T3 is cheap, so I'll do it anyway.
+
+| Surface | Mitigation | Cost (build + run), at my €60/h | Residual risk after | Worth it? |
+|---|---|---|---|---|
+| T5 | One Apps Script input (an iPhone share-sheet Shortcut → the same flow) for pasted WhatsApp messages | 2 h ≈ €120, run €0 | Medium: on a busy night the free chatbot is still one tap away. This only makes the right way as fast | Yes, it's the only fix for something that already happens |
+| T1 | Tick-box comparison in code + `<client_message>` tags in the prompt (my Build's first fix) | 1 h ≈ €60, run €0 | Low for gear and sound. A remark without a tick box still passes, so it shows up as "from remark" in the check block | Yes: €60 against one €300 miss |
+| T6 | Draft rule "never confirm availability" + calendar lookup in code | 3 h ≈ €180, run €0 | Low-medium: my calendar has to be up to date | Yes, but it only becomes worth it once I build the system (15 inquiries/month gate from Week 8) |
+
+Total ≈ 6 h (€360 of my time), within my Year 1 cap of 25 h.
+
 ---
 
 ## 5. Build: attack my own tool (summary)
@@ -188,4 +224,14 @@ Full log with the results table and the fix: [`../build/log.md`](../build/log.md
 
 ---
 
-*AI use: Claude ran the plumbing (the Llama runners, the 8 Haiku calls as fresh sub-agent sessions, saving raw outputs) and drafted this document from the Week 9 page, my Build files and my Week 8 design. The Northwind use case, sketch, scores and top-three order were drafted with Claude against the worksheet rules; I reviewed them before submitting. The incident facts come from the sources linked on the Week 9 page (CanLII/BBC for Air Canada, CIO Dive for Samsung).*
+## 6. What I decided
+
+*My decisions, given in Dutch on 1 Dec and translated. The options were drafted by Claude; I picked between them.*
+
+1. **I keep my prompt v2 rule "a free-text remark beats a tick box", and add the code check.** The rule fixes honest errors (that's why it's in v2), so dropping it would bring those back. Instead, code compares the model's gear and sound fields with the tick box and shows any difference in red. The tick box is the one input a client can't inject into.
+2. **The shadow-AI surface in my own business is real: I do paste clients' WhatsApp messages into a free chatbot on my phone.** So the "most likely case" in Signal post 9 isn't a hypothetical. It describes what I already do, outside every control I designed in Week 8.
+3. **For Northwind I keep the top three in this order: cross-client lookup, injection through attachments, shadow AI.** The surfaces nobody would notice go first. The confidently wrong ETA (#8) scores the same, but it already has a human checkpoint and the client notices it.
+
+---
+
+*AI use: Claude ran the plumbing (the Llama runners, the 8 Haiku calls as fresh sub-agent sessions, saving raw outputs) and drafted this document from the Week 9 page, my Build files and my Week 8 design. The Northwind use case, sketch, scores and top-three order, and the Thorax Studio table in §4.6 (built on my decisions in §6), were drafted with Claude against the worksheet rules; I reviewed them before submitting. The incident facts come from the sources linked on the Week 9 page (CanLII/BBC for Air Canada, CIO Dive for Samsung).*

@@ -1,14 +1,18 @@
-# Test Set (10 Pre-Defined Inputs Based on Canvas Course Modules)
+# Build Test Set — Lecture-to-Exam Cheat Sheet Generator
+**Course:** International Business Management (Arteveldehogeschool, Ghent)  
+These 12 test inputs are author-written synthetic slide excerpts modeled on my International Business Management (Accounting & Lean Management) course topics, including awkward edge cases (Dutch/English bilingual terms, deferred external annexes, and formula-heavy slides). All expected outputs below were written and committed prior to running any prompt.
 
-| ID | Input Text Snippet (Actual Course Modules) | Expected Output (Ground Truth) |
-| :--- | :--- | :--- |
-| INP-01 | [Accounting - IBM_1_06@M1] Submit your Balance Sheet Exercise (max 1000 words) on Canvas by 12 November 2026. | task_name: Balance Sheet Exercise \| due_date: 2026-11-12 \| word_count_limit: 1000 words |
-| INP-02 | [Advanced AI in Business - IBM_2_01@S1] Signal Post #2 due Friday 23:59. Word count 400-600 words. | task_name: Signal Post #2 \| due_date: Friday 23:59 \| word_count_limit: 600 words |
-| INP-03 | [Data skills - IOM_1_01@M4] Clean dataset in Excel and answer reflection questions before next class. No page limit. | task_name: Clean dataset in Excel \| due_date: NOT_SPECIFIED \| word_count_limit: NOT_SPECIFIED |
-| INP-04 | [Digital Business Foundations - IBM_1_01@M1] E-commerce Business Model Case Study due 2026-12-18. Limit: 1,500 words max. | task_name: E-commerce Business Model Case Study \| due_date: 2026-12-18 \| word_count_limit: 1,500 words |
-| INP-05 | [French Transition - IOM_2_01@S1] Inleveren spreekopdracht présentation d'entreprise via Canvas voor 15 november. | task_name: présentation d'entreprise \| due_date: 15 november \| word_count_limit: NOT_SPECIFIED |
-| INP-06 | [Accounting] Profit & Loss Statement Analysis due tomorrow at noon. Exactly 800 words. | task_name: Profit & Loss Statement Analysis \| due_date: tomorrow at noon \| word_count_limit: 800 words |
-| INP-07 | [Digital Business Foundations] Submit 500w summary of Digital Transformation Podcast by 30/10/2026. | task_name: summary of Digital Transformation Podcast \| due_date: 2026-10-30 \| word_count_limit: 500 words |
-| INP-08 | [French Transition] Vocabulary review quiz on Monday at 09:00 in Room 3.02. | task_name: Vocabulary review quiz \| due_date: NOT_SPECIFIED \| word_count_limit: NOT_SPECIFIED |
-| INP-09 | [Data skills] PowerBI Dashboard project portfolio artifact #2 due end of week 8. Max 2 pages PDF. | task_name: PowerBI Dashboard project portfolio artifact #2 \| due_date: end of week 8 \| word_count_limit: NOT_SPECIFIED |
-| INP-10 | [Advanced AI in Business] Capstone Memo initial draft (2000-2500 words) due Nov 20. | task_name: Capstone Memo initial draft \| due_date: Nov 20 \| word_count_limit: 2500 words |
+| ID | Course & Slide | Slide Excerpt (Verbatim Input) | Expected Key Terms / Formulas | Expected `Incomplete Concepts` Flag |
+| :--- | :--- | :--- | :--- | :--- |
+| **01** | Accounting, Slide 4 | "Break-even point (units) = Fixed Costs / (Selling Price per unit − Variable Cost per unit). Contribution margin = Selling Price − Variable Cost." | `Break-even point (units)`, `Contribution margin` (with exact formulas) | None |
+| **02** | Accounting, Slide 9 | "EBITDA measures operating profitability before interest, taxes, depreciation, and amortization. Note: exact amortization schedule discussed in class." | `EBITDA` (definition only) | `Amortization schedule` (mentioned without formula/rules on slide) |
+| **03** | Accounting, Slide 14 (NL/EN) | "Bedrijfskapitaal (Working Capital) = Vlottende activa minus kortlopende schulden. Positive working capital indicates short-term liquidity." | `Working Capital / Bedrijfskapitaal` (`Current assets − short-term liabilities`) | None |
+| **04** | Accounting, Slide 19 | "FIFO vs. LIFO inventory valuation: Under IFRS (used in Belgium), LIFO is prohibited. Only FIFO and weighted-average cost are permitted." | `FIFO`, `LIFO` (prohibited under IFRS in Belgium), `Weighted-average cost` | None |
+| **05** | Accounting, Slide 22 | "See Blackboard/Canvas annex for full Belgian GAAP chart of accounts (MAR / PCMN) depreciation percentages." | None (reference-only slide) | `Belgian GAAP depreciation percentages` (deferred to external annex) |
+| **06** | Lean Mgmt, Slide 3 | "Muda (waste) — 7 types: Transport, Inventory, Motion, Waiting, Overproduction, Over-processing, Defects. 8th waste: Unused talent." | `Muda (7+1 wastes)` (all 8 items listed accurately) | None |
+| **07** | Lean Mgmt, Slide 8 | "Takt Time = Available Production Time per Day / Customer Demand per Day. Cycle time must remain below Takt Time to prevent bottlenecks." | `Takt Time` (formula + rule `Cycle time < Takt Time`) | None |
+| **08** | Lean Mgmt, Slide 11 | "Kanban pull system limits Work-In-Progress (WIP). Formula for optimal number of Kanban cards: see Week 5 workshop." | `Kanban pull system`, `WIP limit` | `Optimal Kanban cards formula` (not defined on slide) |
+| **09** | Lean Mgmt, Slide 15 | "5S Workplace Organization: Seiri (Sort), Seiton (Set in order), Seiso (Shine), Seiketsu (Standardize), Shitsuke (Sustain)." | `5S` (all 5 Japanese + English terms) | None |
+| **10** | Lean Mgmt, Slide 21 | "OEE (Overall Equipment Effectiveness) = Availability × Performance × Quality. World-class OEE benchmark is 85%." | `OEE` (formula + `85%` benchmark) | None |
+| **11** | Accounting, Slide 27 | "Current Ratio = Current Assets / Current Liabilities. Quick Ratio (Acid-Test) = (Current Assets − Inventory) / Current Liabilities." | `Current Ratio`, `Quick Ratio / Acid-Test` (both formulas) | None |
+| **12** | Lean Mgmt, Slide 30 | "Value Stream Mapping (VSM) tracks material and information flow. Lead time vs. Value-added time ratio calculation covered in exam prep." | `Value Stream Mapping (VSM)` | `Lead time vs. Value-added time ratio` (formula omitted on slide) |

@@ -4,12 +4,23 @@ title: "Evidence - GDPR Overlap: Scenario 1, AI Resume Screening"
 author: "Jasper Derieuw"
 beat: "EU and China Trade Compliance in the AI Era"
 skill: "Regulatory reasoning"
-date: 2026-10-14
+date: 2026-12-07
 ---
 
 # GDPR Overlap: AI Resume Screening
 
 **Scenario 1 (Week 10 course page):** a company uses AI to scan 5,000 CVs, gives each candidate a "fit score", and automatically rejects the bottom 80% before any person sees them.
+
+**Lab A at a glance:**
+
+| Lab A question | Short answer | Where |
+|---|---|---|
+| Personal data; special category? | Names, contact details, education, work history; photos and free text can reveal Art. 9 data | Section 1 |
+| Lawful basis for the training data, and its proof | Its own basis, documented in a legitimate interest assessment; consent does not work for job applicants | Section 2 |
+| Article 22 | Yes: the 80% auto-rejection is solely automated with a significant effect; offer human review of every rejection | Section 3 |
+| Hardest data subject right | Erasure: a CV used for training cannot be pulled back out of the model | Sections 4 and 5 |
+| Erasure plan | Never train on new CVs; retrain on a schedule for CVs already used | Section 5 |
+| Where the two laws stack | One human review covers both; the risk assessment is done twice | Section 6 |
 
 ## 1. What personal data, and how sensitive?
 
@@ -49,10 +60,25 @@ Even under an exception, the candidate keeps the right to human intervention, to
 
 **Impact assessment:** mandatory. Systematic evaluation of personal aspects by automated processing, with decisions that significantly affect people, is the first case listed in Art. 35(3)(a).
 
-## 5. The link with my own tool
+## 5. My erasure plan (7 Dec)
+
+"My erasure plan: (c), and (b) for what is already in the model. From now on, new CVs are only used to score today's vacancy, never for training, and the privacy notice says so, so there is nothing to un-learn. The model is already trained on past CVs, so for those, deletion requests are collected and the model is retrained without them on a fixed schedule (for example every three months), and the person is told when that happens."
+
+My first answer was to refuse, because candidates agreed when they applied. That fails twice: consent is not freely given in a job application (section 2), and consent can be withdrawn at any time (Art. 7(3)), after which the data must be deleted (Art. 17). What the company says at the start still matters: it is why plan (c) works.
+
+## 6. Where the AI Act and the GDPR stack (7 Dec)
+
+| | What | Why |
+|---|---|---|
+| **Met once** | One real human review of every rejection | It is both the AI Act's human oversight (high-risk duty) and the GDPR's right to human intervention (Art. 22(3)) |
+| **Met twice** | The risk assessment | The AI Act asks for a risk management system (Art. 9), the GDPR for a data protection impact assessment (Art. 35): one system, two documents, different questions |
+| **AI Act only** | Conformity assessment, registration in the EU database | Annex III point 4(a), from 2 December 2027 |
+| **GDPR only** | A lawful basis for the CV data, the right to erasure | Applies now |
+
+## 7. The link with my own tool
 
 The same mechanism decides my Build's status. My tool supports a decision (pay this supplier or not), and Article 22 stays out of play only while the human check is real. Scenario 1 shows what happens when the human is removed: the company needs an exception it probably cannot meet. My Week 9 top risk, the rubber-stamp check, is the slow version of the same failure.
 
 ---
 
-*AI disclosure: I used Claude to check the GDPR article references and structure the tables; the assessment and the link to my tool are mine.*
+*AI disclosure: I used Claude to check the GDPR article references and structure the tables; the assessment, the erasure plan, the stacking answer and the link to my tool are mine. My first erasure answer (refuse) is kept above with why it fails.*

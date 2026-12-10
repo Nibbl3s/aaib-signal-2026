@@ -3,7 +3,7 @@ title: "The Last Check"
 author: "Jasper Derieuw"
 beat: "EU and China Trade Compliance in the AI Era"
 date: 2026-11-16
-version: 2026-11-23
+version: 2026-12-07
 layout: dossier
 ---
 
@@ -124,7 +124,8 @@ Shipment: computer hardware, Heihe to Antwerp</div>
 <ol class="ls-tree">
 <li><span>Is it a banned use of AI?</span><b>No</b></li>
 <li><span>Is it on the EU's high-risk list? That list covers this kind of screening only when a public authority does it; this importer screens its own suppliers.</span><b>No</b></li>
-<li class="ls-tree-end"><span><b>Minimal risk</b> under the AI Act</span></li>
+<li><span>Does it handle personal data? Invoices can name directors and sole traders.</span><b>Yes</b></li>
+<li class="ls-tree-end"><span><b>Low risk</b> under the AI Act</span></li>
 </ol>
 <p>But three older laws still apply:</p>
 <div class="ls-locks">

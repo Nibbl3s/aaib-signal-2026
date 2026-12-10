@@ -9,7 +9,7 @@ date: 2026-11-23
 
 # AI-Assisted Sanctions Screening: Pilot First, Then Decide
 
-**To:** CFO and Head of Compliance, an Antwerp importer of Chinese electronic components (about 150 employees; realistic composite) · **From:** Jasper Derieuw, junior consultant · **Date:** draft of 23 November 2026 (revision 2) · **Status:** draft for peer review on 4 January 2027
+**To:** CFO and Head of Compliance, an Antwerp importer of Chinese electronic components (about 150 employees; realistic composite) · **From:** Jasper Derieuw, junior consultant · **Date:** draft of 23 November 2026 (revision 2; risk class corrected 7 December) · **Status:** draft for peer review on 4 January 2027
 
 ---
 
@@ -23,7 +23,7 @@ date: 2026-11-23
 
 **The weakest number:** the time of the AI-assisted check. I assumed two minutes; a customs specialist expects "five or ten"; above 2.5–4.4 minutes the saving is gone. It has not been measured yet: my paper test with 10 people timed only the name check (19 seconds with a quick confirmation, 30 with a deliberate one), so the pilot measures the full check first. **If it is too slow, the answer becomes "buy the screening service only"** (section 3.2), which is the first step of this plan anyway.
 
-**Risk class:** minimal risk under the EU AI Act, documented as if it were high-risk until outside counsel confirms. The obligations that bite come from sanctions, customs and data protection law, and they stay with the importer whatever the model says.
+**Risk class:** low risk under the EU AI Act (it processes some personal data), documented as if it were high-risk until outside counsel confirms. The obligations that bite come from sanctions, customs and data protection law, and they stay with the importer whatever the model says.
 
 **Not recommended:** an AI that clears suppliers on its own; a model run on the company's own hardware (it scored 5 of 36 on unseen invoices); signing a screening vendor that will not put three terms in writing.
 
@@ -115,7 +115,7 @@ The importer's attacker is the supplier, who writes the invoice text the model r
 
 ### 3.7 Governance assessment
 
-**EU AI Act: minimal risk.** Not a prohibited practice. Not Annex III: points 6 and 7 cover systems used by or on behalf of public authorities, and the importer screens its own suppliers; even if Annex III applied, the Art. 6(3) exception for a preparatory task would cover pre-filling fields for an analyst. Not a safety component of a regulated product. The remaining duty is AI literacy (Art. 4, softened by Regulation (EU) 2026/1744 to "take measures to support" it). **Transparency (Art. 50): no duty in practice:** only the two analysts use the system, they know it is AI, and its output is internal field data.
+**EU AI Act: low risk.** Not a prohibited practice. Not Annex III: points 6 and 7 cover systems used by or on behalf of public authorities, and the importer screens its own suppliers; even if Annex III applied, the Art. 6(3) exception for a preparatory task would cover pre-filling fields for an analyst. Not a safety component of a regulated product. It processes some personal data (invoices can name directors and sole traders), so it lands at low risk, not minimal. The remaining duty is AI literacy (Art. 4, softened by Regulation (EU) 2026/1744 to "take measures to support" it). **Transparency (Art. 50): no duty in practice:** only the two analysts use the system, they know it is AI, and its output is internal field data.
 
 **GDPR applies now:** invoices name directors and owners. Lawful basis: legitimate interest (Art. 6(1)(f)), documented; information to suppliers (Art. 13/14); a processing agreement (Art. 28); an impact assessment (Art. 35, advisable). A director can ask what the importer holds (Art. 15), answered from the analysts' log, and object (Art. 21), met by the compelling ground that sanctions law requires the check. **Art. 22 stays out only while the human check is real**, which links the weakest number to the legal position as well as the business case.
 

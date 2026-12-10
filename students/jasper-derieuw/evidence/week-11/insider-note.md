@@ -40,6 +40,8 @@ The five questions (my translation): (1) Is a production network really air-gapp
 
 ## 4. Comparative note: my beat and the factory
 
+**The two systems.** In my beat, an Antwerp importer uses a cloud language model to read supplier invoices and propose five fields; rules route each invoice and an analyst decides every one (Weeks 8–10). In the factory, cameras on the line photograph 12,000 parts a day, a vision model on the line flags defects within 400 ms, and doubtful parts go to a control zone where a person looks (course scenario 5 and the insider's reply). Both put a machine in front of a person. Almost everything else differs, and the insider showed me which of my assumptions were about AI and which were only about my beat.
+
 | Assumption I brought from my beat | My beat (sanctions screening at an importer) | The factory (visual inspection) | Local or universal? |
 |---|---|---|---|
 | The provider maintains the model; I maintain a prompt and a test set | True: a cloud model, re-tested monthly (Week 8) | False: the factory owns the model, retraining never stops | **Local** to cloud language models |
@@ -50,8 +52,30 @@ The five questions (my translation): (1) Is a production network really air-gapp
 | Privacy rules are triggered by the data | Names of directors and owners on invoices (GDPR) | Workers in the camera image (GDPR plus collective agreement no. 68) | **Universal question, local trigger** |
 | Errors are asymmetric, and the design follows the expensive one | A missed sanctions match vs a 15-minute recheck | A shipped defect vs about 30 seconds in the control zone | **Universal**, with a much steeper asymmetry in the factory |
 
-**What it changed.** Three of my seven assumptions were local, and all three come from the same root: in my beat someone else owns the model and the input is a document. In a factory the company owns both the model and the physical conditions that feed it, so the running cost sits in upkeep that my framework did not ask about. I add one question to my framework for any new sector: **who maintains the model and its inputs, and what does that cost each year?** It also comes back to my own capstone: the monthly re-test in my governance budget (€2,160 a year, Week 8) is not optional overhead; it is my version of the factory's retraining, and the insider's "geen plug and play" applies to my design as much as to theirs.
+### What turned out to be local
+
+**Who maintains the model.** In my beat Anthropic trains and updates the model; my job is a prompt, a test set and a monthly re-test. I carried that division of labour into the factory without noticing it was an assumption. There, the factory owns the model: it labels its own photos, retrains when a new defect type appears, and follows up every change. The insider's words were "hertraining en opvolging [blijven] nodig". This is the same point I reached in my own class answers: in manufacturing the deciding question is how many different part types the line makes, because every new type means new labels and retraining.
+
+**Whether the input stays the same.** An invoice PDF does not drift. A camera does: lighting changes, a mounting shifts, a lens gets dirty. The insider named "verlichting, positionering en herkalibratie" as the real challenge. My capability test in Week 2 asked whether the model reads the document correctly; it never asked whether the document itself might change between Monday and Friday, because in my beat it does not.
+
+**Where the cost sits.** My cost model multiplies calls by tokens by price, and errors decide the case. In the factory a single inference costs almost nothing; cameras and lighting are paid once, and the money goes into labelling, retraining and recalibration, every year. A cloud price list, the first tool I learned in Week 1, says nothing useful there.
+
+### What held
+
+Four things held, and they held for the same reason: they are about people and mistakes, not about the technology. A change is tested before it reaches production, in my design (0 of 10 attacks before any model switch) and on the line ("eerst getest"). A person is the safety net for doubtful cases in both. Privacy is triggered by what the data shows: directors' names on invoices in my beat, workers in the camera image in the factory. And the design follows the expensive error: in my beat a missed sanctions match, in the factory a shipped defect.
+
+The fourth one also corrected a number. I had used the brief's €40 of scrap per false reject, which put the break-even at 0.28% false rejects. Because doubtful parts go to a control zone, a false reject costs about 30 seconds of a quality employee (est. €0.38), and the break-even moves to about 30% (€340,000 ÷ (3.0M × €0.38), est.). The asymmetry is even steeper than I thought, and almost all of the risk is on the side of misses.
+
+### How I got the local ones wrong
+
+All three local assumptions have one root: my framework was built on a cloud language model reading documents. Someone else owns the model, and the input is a file that does not change. The framework's questions were general, but the answers I expected were shaped by those two facts. I also took the brief's "air-gapped" as absolute, because in my beat a network boundary never came up: I send data to an API under a contract, so I had no instinct for degrees of separation. The insider's "strikt gescheiden, maar niet altijd volledig air gapped" replaced a yes/no with a question about what passes the gate, and after which test.
+
+### What it changed
+
+I add one question to my framework for any new sector: **who maintains the model and its inputs, and what does that cost each year?** It also comes back to my own capstone. My beat has its own version of variety: new invoice layouts and new names on the sanctions list. My design covers the list through the bought screening service and a second screening before payment (P7), and layouts through the monthly re-test. That re-test (€2,160 a year in my governance budget, Week 8) is not optional overhead; it is my version of the factory's retraining, and "geen plug and play" applies to my design as much as to theirs.
+
+**Limits.** This is one insider, by email, answering five questions about a course scenario rather than their own line, so it shows where my assumptions were weak, not what every factory does. The person is anonymised as promised.
 
 ---
 
-*AI disclosure: I asked the questions and quote the reply as received, with my own translations; I used Claude to structure the comparison and check the arithmetic. The judgements on what was local and what was universal are mine; figures marked (est.) are my estimates.*
+*AI disclosure: I asked the questions and quote the reply as received, with my own translations; I used Claude to structure the comparison and check the arithmetic. The judgements on what was local and what was universal are mine; figures marked (est.) are my estimates. The comparative note was expanded on 7 December from the same reply; no new contact was made.*

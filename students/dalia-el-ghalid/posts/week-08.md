@@ -1,29 +1,34 @@
-# AI Integration for a Belgian Exam-Prep & Tutoring Platform: A €38K Design
+# Scaling an AI Study Coach for 100 IBM Students: €12,000 Budget & Honest ROI
 
-Most tutoring companies adding AI make the exact same mistake: they bolt a generic chatbot onto their website and call it "personalized coaching." When students get confident-sounding hallucinations right before exam week, trust collapses and tutors end up spending more time correcting AI drafts than teaching. Designing an integration that actually helps students study requires connecting real course materials, controlling error rates, and keeping humans in charge of academic accuracy.
+Most student-facing AI pilots fail at scale not because API tokens are expensive, but because teams ignore human verification hours and mistake student time saved for institutional budget savings. For **Arteveldehogeschool’s 100-student International Business Management (IBM) cohort**, deploying a **Lecture-to-Exam Cheat Sheet Generator** across 6 core courses (12 weeks × 30 slides per deck = 2,160 slides/semester) requires separating real school-paid costs from student productivity gains.
 
-## The Company
+## 5-Layer Integration Architecture
 
-**StudieKompas Vlaanderen** is a Ghent-based exam-prep and tutoring organization with 45 employees and €3.2M in annual revenue, supporting roughly 2,400 Flemish higher-education students across business, law, and engineering tracks. They run on **Canvas LMS** (via institutional course exports), **HubSpot CRM**, **Microsoft 365**, and a **custom legacy scheduling and billing portal** built on PostgreSQL with no public API. Management has approved a **€38,000 total Year 1 budget** and a **10-week timeline** (2 internal developers plus 1 academic coordinator) to launch an automated lecture-to-exam study coach—without risking GDPR violations or overwhelming their tutors.
+1. **Data Layer:** Lecturers upload PDF/PPTX decks to Canvas; a read-only SQL view checks IBM cohort enrollment, while a Python (`PyMuPDF`) worker strips student PII before inference.
+2. **AI Model Layer:** **Gemini Flash-class API** (via EU endpoint) extracts structured definitions and flags unverified terms as `[NOT IN SLIDES — VERIFY IN CLASS]`, backed by a deterministic keyword-extractor fallback during API outages.
+3. **Integration Layer:** A lightweight Python queue worker on EU cloud hosting (`Scaleway/Hetzner EU VPS`) parses slides, enforces JSON schema validation, and writes drafts to PostgreSQL.
+4. **Interface Layer:** Students access verified cheat sheets inside Canvas/web view, while flagged `Incomplete Concepts` route to a teaching assistant/lecturer approval queue in Teams.
+5. **Governance Layer:** EU-resident PostgreSQL logs prompt versions, slide citations, and token spend per course, with a mandatory lecturer sign-off gate before exam-week publication.
 
-## The Five-Layer Architecture
+## Unit Economics & Full-Year Budget (Citing *AI Pricing Reference, 7 September 2026*)
 
-**1. Data Layer:** Students upload messy lecture slide decks (PDF/PPTX) and past exam blueprints inside an authenticated course workspace, while enrollment status and language preferences (Dutch/English) are pulled from HubSpot via REST API. Because the legacy PostgreSQL billing portal has no API, our pipeline queries a **read-only SQL view** once nightly to verify active subscription status—never writing back into the legacy database. All student names and student numbers are stripped locally on an EU server before inference so zero PII leaves Belgium.
+In live Google AI Studio testing (`build/log.md`, 5 December 2026), processing one slide excerpt required ~135 input tokens and ~220 output tokens (with `Thinking level: Low`), scaling to **4,050 input tokens and 6,600 output tokens per 30-slide deck**:
 
-**2. AI Model Layer:** Rather than fine-tuning a custom model—which would blow through our €38,000 cap—we connect via an EU-hosted commercial API tier (**Gemini 2.5 Flash**, $0.30/$2.50 per 1M tokens, *AI Pricing Reference, 7 September 2026*), costing roughly **€0.004 per 40-slide deck** (~€140/month at 1,200 decks/day). Prompts enforce strict extractive grounding ("cite slide numbers or output `NOT IN SLIDES`") across Dutch and English, wrapped behind an OpenAI-compatible router so StudieKompas can switch providers in under 6 hours.
+- **Inference Cost (*AI Pricing Reference, 7 September 2026* — Gemini Flash-class API at $0.15/1M input, $0.60/1M output):**  
+  - Per 30-slide deck: `(4,050 × $0.15 + 6,600 × $0.60) / 1,000,000 = $0.00457` (**~€0.0042/deck**).  
+  - Full academic year (2 semesters × 72 decks = 144 base runs + 20% re-runs = 173 deck runs): **~€0.73/year** (and even with `Thinking level: High` at ~1,967 tokens/slide, annual inference stays under **€25/year**).
+- **Full Year-1 Institutional Cost (vs. €12,000 Pilot Cap):**
+  - *Build & Integration (one-off):* 95 developer/setup hours × €65/hr = **€6,175** (parser, Teams review queue, prompt grounding, and fallback).
+  - *Hosting, DB & Monitoring (12 months):* EU VPS + managed PostgreSQL (€35/mo × 12) = **€420/year**.
+  - *AI Inference + 20% Contingency:* **€30/year**.
+  - *Human-in-the-Loop Verification (ongoing):* Teaching assistants spend 20 minutes reviewing each of the 144 decks (48 hrs/year × €45/hr institutional rate) = **€2,160/year**.
+  - **Total Year-1 Institutional Spend:** **€8,785** (leaving **€3,215** headroom inside the €12,000 cap).
 
-**3. Integration Layer:** Two internal developers build lightweight Python workers triggered on file upload, parsing slides locally with PyMuPDF before calling the model API—avoiding expensive enterprise middleware. **Fallback path:** If the AI API times out after 5 seconds or goes offline during peak January exam week, the worker automatically bypasses AI synthesis and delivers a deterministic, rule-based keyword-and-heading outline extracted directly from the slide deck so students are never left empty-handed.
+## Separating Institutional Savings from Student Study Value
 
-**4. Interface Layer:** Generated cheat sheets and practice questions appear inside a clean web view embedded in **Microsoft Teams / Canvas LTI** (tools students and tutors already use, avoiding custom mobile app development). For high-stakes exam packs, a **human-in-the-loop tutor checkpoint** flags low-confidence extractions for a 2-minute tutor spot-check before publishing to the shared course hub, keeping training to one 30-minute tutor onboarding session.
+Conflating student hours with university payroll is an accounting error. Separating both ledger lines gives the Program Head an honest business case:
 
-**5. Governance Layer:** Every prompt, slide citation, tutor edit, and token cost is logged in an EU PostgreSQL audit table feeding a **Power BI** dashboard to track monthly spend and hallucination edit rates. Under the **EU AI Act**, this system is classified as **Minimal/Limited Risk** (an assistive study tool with mandatory source citations and tutor review rather than automated grading), while **GDPR** compliance is enforced via EU residency, PII stripping, and zero-data-retention API terms.
+- **Institutional Budget Return (Hard Euros):** Teaching staff currently spend ~1.5 hours per deck manually drafting and updating exam revision summaries across 144 decks/year (216 hrs × €45/hr = **€9,720/year**). Replacing manual drafting with the 48-hour AI-assisted review workflow saves **168 staff hours/year (€7,560/year)**—paying back the €6,175 build cost in **10.4 months**, with **€5,400/year net recurring budget savings** in Year 2+.
+- **Student Educational Benefit (Non-Cash Value):** Across 100 IBM students saving ~2.5 hours of manual slide-condensing per course per semester, students reclaim **~3,000 study hours/year** for active practice testing—tracked via exam pass rates and Canvas adoption KPIs rather than booked as school cash savings.
 
-## The Defense
-
-**Why not just use Microsoft 365 Copilot or built-in LMS AI?** Licensing Copilot across 2,400 students and 45 staff (~€30/user/month) would cost over **€880,000/year**—more than twenty times our €38,000 budget—and generic Copilot neither enforces strict slide-citation rules nor checks subscription eligibility against StudieKompas’s no-API PostgreSQL portal.
-
-**What does this cost at scale and what is the lock-in risk?** Total Year 1 build and run cost is **€34,850** (€24,000 internal dev allocation, €3,600 EU hosting/logging, €1,680 annual API tokens, €1,020 tutor training, and a 15% contingency of €4,550), leaving €3,150 headroom. Even at **3× exam-week volume (3,600 decks/day)**, monthly API spend rises from €140 to **€420/month**, keeping unit economics intact. Lock-in risk is **low**: the three major commercial providers sit within a factor of two of each other at every tier (*AI Pricing Reference, 7 September 2026*), so swapping providers takes under 6 hours.
-
-## The Question
-
-The one thing I am least sure about is **tutor review fatigue during peak exam weeks**: if 400 students upload decks in the same 48 hours, will tutors start rubber-stamping flagged cheat sheets—and should we gate human review strictly to shared course packs while letting individual student drafts rely on automated slide-number verification?
+*AI & Personal Decision Disclosure: AI assisted with structuring the cost tables and tightening prose; I chose the Arteveldehogeschool IBM cohort scope, separated institutional staff savings from student study hours, and derived the unit token figures from my own Google AI Studio run.*
