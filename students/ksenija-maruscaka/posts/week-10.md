@@ -25,7 +25,7 @@ My Week 8–9 design is a **proposal for Maison Nord, a fictional Belgian retail
 
 **Step 3 — Annex I product safety?** No. Marketing analytics is not a regulated-product safety component.
 
-**Step 4 — Other obligations?** The **internal classifier is minimal/lower-risk**: no high-risk conformity assessment or Annex III registration. Article 4 AI-literacy duties remain relevant. Article 50(1) targets systems **interacting directly** with people; neither my internal classifier nor its separate Google Form is an AI chatbot. A customer-facing AI agent would change that assessment.
+**Step 4 — Other obligations?** The **proposed live classifier is low-risk** under the course decision tree because review text may contain personal data; the local synthetic/public-text-only Build is closer to **minimal-risk**. Neither requires Annex III conformity assessment or registration. Article 4 AI-literacy duties remain relevant. Article 50(1) targets systems **interacting directly** with people; neither my internal classifier nor its separate Google Form is an AI chatbot. A customer-facing AI agent would change that assessment.
 
 ## GDPR is a separate test
 
