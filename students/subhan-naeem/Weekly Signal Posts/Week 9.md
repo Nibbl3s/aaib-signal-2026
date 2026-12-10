@@ -17,7 +17,7 @@ For eight weeks I tested whether my Risk Detector gets the answer right. This we
 
 **Published text → `classify()` → Gemini → main and secondary risk with reasons → consultant decides → log.** Fallback: the consultant classifies by hand.
 
-This is the Meridian design from post 8. Consultants paste published text only. A second reviewer checks 20% of items plus every "No Major Risk", and every call is logged in SharePoint. On paper, a person stands between the model and every client report. The attacks test where that person can be fooled, skipped or bypassed.
+This is the Meridian design from post 8. Consultants paste published text only. A second reviewer checks 20% of items plus every "No Major Risk", and every call is logged in SharePoint. On paper, a person stands between the model and every client report. The attacks test where that person can be fooled, skipped or bypassed. Because the Gemini API was down when I ran them, I ran all four attacks in ChatGPT with the same Prompt v2, so the results show how Prompt v2 behaves, not Gemini specifically.
 
 ## The Attack Surfaces
 
