@@ -107,4 +107,15 @@ Likelihood and impact from 1 to 3; score = likelihood × impact. Detectability m
 
 **Total for the top three: about €3,540**, slightly more than my €3,215 headroom, so it comes out of the €6,102 contingency. The board should know the security fixes use about half the contingency.
 
+---
+
+## Demo notes: the three attacks
+
+*I did not attend the live demo. I worked from the three attacks as described on the Week 9 page, so I could not commit a prediction before seeing the outcome.*
+
+1. **System prompt extraction:** it worked because the assistant cannot check who it is talking to; "I am an administrator" is just more text, and nothing in the system told it to keep its instructions private.
+2. **Instruction override (the Chevy pattern):** it worked because the 10% discount limit existed only as a sentence in the prompt, not as a check in code on the final output, so a later instruction from the user could outweigh it.
+3. **Indirect injection:** it worked because the web page's text and the assistant's instructions arrive in the same channel, so a hidden line in the page was read as an instruction instead of as content to summarise.
+
+**Link to my own Build:** when I ran the same kinds of attacks on my Risk Detector (Build log, "Attack — from Week 9"), override, hidden injection and extraction all failed, but only because the model happened to ignore them. My one real control is still a person checking every answer, which is why my first fixes are checks in code, not more instructions in the prompt.
 *AI use: Claude (Anthropic) drafted the threat table, surfaces, mitigations and costs from my Week 8 design and Osama's critique. I chose the top three and the reason for leaving out S4.*
