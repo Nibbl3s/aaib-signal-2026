@@ -39,3 +39,26 @@
 | **[DL] Data leakage** | One client's status sent to another client; client free text (prices, contract terms, names) sent to the model; full messages kept in logs | GDPR breach, competitive information exposed, loss of client trust | Nobody inside Northwind; the wrong client or a regulator, days or weeks later | Client A asks about a shipment ID that belongs to client B and gets B's ETA. |
 | **[SA] Shadow AI** | Staff paste client emails into a public chatbot when the approved tool is slow or down | The Samsung pattern: client data on a provider's servers, no contract, no audit trail | Nobody, possibly ever | On 10 December 2026 the Gemini API returned "high demand" errors for about 13 minutes; a busy employee would just open ChatGPT on their phone. |
 | **[CW] Confidently-wrong output** | The free text around the ETA promises something no policy allows; a stale TMS copy shown as current; auto-send removes the person | Liability (Air Canada paid CAD 812.02 and set a precedent), complaints, lost trust | The client, when the promise is not kept, days later | A draft says "we will compensate you for the delay". |
+
+### Part 2: Marked-up sketch
+
+```
+DATA          TMS (SQL only) ──read-only view, every 15 min──► staging DB (EU)   [CW] S8 stale data
+              Salesforce (client language) · Outlook mailbox · WhatsApp (L)     [PI] S6 hidden instructions · [DL] S2 client text
+                    │                                                           [DL] S1 no sender-owns-shipment check
+INTEGRATION   Python service, EU cloud (€150/month)                             [DL] S2 client text sent on to the model
+                    │   FALLBACK: AI down → staff answer by hand, as today      [SA] S3 staff use public chatbots instead
+                    ▼
+AI MODEL      gemini-3.1-flash-lite (L)  → drafts the reply (€0.0004 each)      [CW] S5 promises in free text · [CW] S10 wrong language
+              MY BUILD: Risk Detector (L) → tags disruption news (€0.0002 each) [PI] [CW] S9 hidden instruction / off-topic → "No Major Risk"
+                    │
+                    ▼
+INTERFACE     Teams / WhatsApp inbox → 👤 staff approve every reply → client
+              (after 3 months: low-edit message types auto-sent, 10% still checked)   [CW] S4 auto-send removes the person
+              Teams channel          → 👤 planner reads every tag
+                    │
+GOVERNANCE    Log of every draft + staff decision · Power BI dashboard          [DL] S7 full client messages, no retention limit
+              No prices or contracts sent to AI · GDPR check before go-live
+
+(L) = lock-in risk · 👤 = human checkpoint · [PI] [DL] [SA] [CW] = attack surfaces
+```
