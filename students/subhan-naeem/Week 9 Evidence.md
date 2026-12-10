@@ -118,4 +118,6 @@ Likelihood and impact from 1 to 3; score = likelihood × impact. Detectability m
 3. **Indirect injection:** it worked because the web page's text and the assistant's instructions arrive in the same channel, so a hidden line in the page was read as an instruction instead of as content to summarise.
 
 **Link to my own Build:** when I ran the same kinds of attacks on my Risk Detector (Build log, "Attack — from Week 9"), override, hidden injection and extraction all failed, but only because the model happened to ignore them. My one real control is still a person checking every answer, which is why my first fixes are checks in code, not more instructions in the prompt.
+
+
 *AI use: Claude (Anthropic) drafted the threat table, surfaces, mitigations and costs from my Week 8 design and Osama's critique. I chose the top three and the reason for leaving out S4.*
