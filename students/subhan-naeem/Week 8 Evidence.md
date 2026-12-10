@@ -54,8 +54,7 @@
 
 ## Team set: Northwind Logistics — AI integration design
 
-*Prepared individually: I had no team for Week 8 (I have asked my teacher how to submit the team set and the critique forms).*
-
+*Prepared individually: I had no team for Week 8. For the board round I swapped critiques with Osama Daoud (both forms at the end of this file).*
 ### Entry ticket
 
 **Scariest constraint:** the custom TMS has no API, only SQL access. The data a client actually asks about (where is my shipment, when does it arrive) lives there, so any design that cannot read the TMS safely does not work.
@@ -148,3 +147,52 @@ GOVERNANCE    Log of every draft + staff decision · Power BI dashboard
 **Bonus: €100K or €25K?** With €100K: add customs document checking as a second use case, with its own test set. With €25K: email only (no WhatsApp), Dutch and French first, and one developer, which keeps the core of the design.
 
 *AI use: I used Claude (Anthropic) as an assistant for drafting the design, the sketch and the cost arithmetic. The scariest constraint, the choice of use case and the final decisions are mine.*
+
+
+---
+
+## Critique received (board round)
+
+**Reviewer:** Osama Daoud · **Design reviewed:** Subhan Naeem, Northwind Logistics · **Date:** 9 December 2026
+
+**Board questions**
+1. **Why not built-in?** You say Einstein and Copilot can't read the TMS (no API, SQL only), but your own design reads the TMS through SQL. Power Automate / Copilot Studio has a standard SQL connector and Northwind already pays for Microsoft 365. Why not connect Copilot Studio to the same read-only SQL view and skip the custom Python service? Also not considered: a proactive status update or tracking link, so the "where is my shipment?" questions never come in.
+   → *Answer in the design:* partly. It rejects Einstein/Copilot because there is no API, but does not consider the SQL connector or removing the questions at the source.
+2. **What if?** A client sends a shipment ID that belongs to another client, by mistake or on purpose, or hides an instruction in a WhatsApp message. Does the service check that the sender owns the shipment before it looks up the status?
+   → *Answer in the design:* not answered. Staff approval only catches it if staff notice, and after 3 months low-edit message types may be auto-sent. Then one client's shipment status can go to another client: a GDPR data leak.
+3. **Show me the number:** "about 20 staff-hours a day" saved (300 × 4 min). This does not subtract the time staff still spend reading and approving every draft. At about 1 minute per message, the saving is closer to 15 hours a day. The 4 minutes is also an assumption, not measured.
+   → *Answer in the design:* partly. It counts rewrite time for wrong drafts (10% × €2.25), not approval time on the other 90%.
+
+| Criterion | Score | Notes |
+|---|:---:|---|
+| Architecture clarity | 4 | Clear five layers, read-only status-only view, ETA inserted by code (smart), manual fallback. Missing: the sender-to-shipment check and how long logs with client messages are kept. |
+| Cost model | 3 | The arithmetic checks out (€40,683 + 15% = €46,785). The figure that does not hold is the €3,215 headroom: developers stop after 13 weeks with no maintenance budget for the 9 months after go-live, and gemini-3.1-flash-lite shuts down on 7 May 2027, about 2 months after go-live, so a migration and re-test of 4 languages is certain in Year 1 and not budgeted. WhatsApp fees are still a placeholder. |
+| Defense | 4 | Answers all five board questions with numbers. Weak spot: NL/FR/DE accuracy not measured yet, and that is the core of the use case. |
+| Lock-in awareness | 4 | Wrapper function, backup model with price, shutdown date known, 4-hour switch test. But no exit plan for WhatsApp Business API and Microsoft Graph, and the switch test was on your own tool, not this system. |
+| Feasibility | 4 | Realistic for 2 developers at 50% in 13 weeks. Risk: WhatsApp Business API approval can take weeks, and 200 test messages must be done before go-live. |
+| **Overall** | **Conditional** | Approve if (1) maintenance and the model migration before 7 May 2027 are budgeted, (2) the sender-owns-shipment check is built and auto-send stays off until it is tested, (3) NL/FR/DE accuracy is measured and the value claim subtracts approval time. |
+
+---
+
+## Critique given (board round)
+
+**Reviewer:** Subhan Naeem · **Design reviewed:** Osama Daoud, Northwind Logistics · **Date:** 10 December 2026
+
+**Board questions**
+1. **Why not built-in?** Northwind already uses WhatsApp Business for real-time client updates, and it has an API. Clients who ask "where is my shipment?" on WhatsApp are not covered by your design, which only reads email. Why not reuse that existing channel, so the AI handles both instead of leaving part of the volume manual?
+   → *Answer in the design:* not considered. WhatsApp is not mentioned in the use case, the sketch or the cost model.
+2. **What if?** A client quotes a shipment number that belongs to another client, by mistake or on purpose. Your flow goes "find shipment number → status → draft" without checking that the sender's client account owns that shipment. If the employee skims the draft, one client's status and ETA go to another client: a GDPR data leak.
+   → *Answer in the design:* not answered. The risk answer covers wrong dates, a stale TMS copy and prompt manipulation, but not a correct answer sent to the wrong client.
+3. **Show me the number:** "Tools (Power Automate, Azure database + hosting) €180 a month", with Power Automate described as already licensed. The flow reads the TMS copy through SQL, and Microsoft lists the SQL Server connector as a Premium connector; Microsoft 365 plans only include standard connectors. So the flow needs Power Automate Premium (per user) or a Process licence (per flow), which is not in the cost model. What does that add per month, and does the €24,400 headroom still hold?
+   → *Answer in the design:* not addressed.
+
+| Criterion | Score | Notes |
+|---|:---:|---|
+| Architecture clarity | 4 | Clear five layers, read-only TMS copy, client names coded before the AI, manual fallback, and the Build placed as the "read the email" step with an honest limit (skimmed confident answers). Missing: a sender-owns-shipment check and a mitigation for the prompt manipulation it names. |
+| Cost model | 3 | The arithmetic is consistent (Month 12: 18,900 emails, €7,472; manual €41,580). Three figures do not hold: the Premium Power Automate licence is missing; tokens are priced on Gemini 3.5 Flash-Lite while the sketch uses Azure OpenAI EU or Mistral; and "developers €16,000" has no basis (hours × rate) although it creates most of the headroom. |
+| Defense | 3 | Every answer has a figure. But the Copilot answer ("cannot see the TMS") is weakened by the design's own SQL copy, which a Microsoft connector could also read, and the risk answer names prompt manipulation without a control. |
+| Lock-in awareness | 3 | Lock-in markers on the model, integration and data, and a plain-text prompt makes the model switch easy. But the flow logic lives in Power Automate (the OmniRetail pattern: workflows in a vendor's builder), and there is no exit plan for it; re-testing on 20 emails is thin for four languages. |
+| Feasibility | 4 | Realistic: reuses Outlook and Power Automate, one small custom piece, email only. Risk: the name-coding step must handle signatures and addresses in free text, which takes testing time. |
+| **Overall** | **Conditional** | Approve if (1) the Premium Power Automate licence is costed and the headroom recalculated, (2) a sender-owns-shipment check is added before any status lookup, (3) tokens are priced on the model actually chosen, and (4) WhatsApp is either included or its exclusion justified. |
+
+*AI use: Claude (Anthropic) checked the arithmetic and Microsoft's licensing page for the SQL Server connector. The questions, scores and verdict are mine.*
