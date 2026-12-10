@@ -49,6 +49,7 @@
 **Assumptions:** growth path; 40 analyses per consultant per month; Run 6 error rates (15 snippets, my expected answers, small sample); 10 minutes per correction for every failure type; 11.5 minutes saved per item (unmeasured, from my Week 4 memo); prices as dated above.
 
 
+*AI use: I used Claude for the cost arithmetic and the layout. The growth path, the measured figures from my Build and the conclusions are completely mine.*
 
 ---
 
