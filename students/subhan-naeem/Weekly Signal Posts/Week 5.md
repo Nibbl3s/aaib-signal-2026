@@ -41,3 +41,6 @@ ChatGPT said its picks were informed by “Belgian AI consultancy directories”
 ## The Question
 
 Would adding structured data make ML6 more likely to appear in AI recommendations, or does third-party coverage matter more?
+
+*AI Disclaimer: This work is my own. I used AI only to polish the wording, improve clarity, and change it into md format for clearer presentation.
+
