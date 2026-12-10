@@ -1,4 +1,4 @@
-# Build Log — AI Market-Entry Risk Detector
+# Build Log  AI Market-Entry Risk Detector
 
 ## The job
 
@@ -370,6 +370,7 @@ The 10-minute correction time probably overstates the cost of an F7: dismissing 
 **What surprised me:** the overall failure rate went up even though the tool now misses almost nothing. Gemini treats "clearly present in the text" loosely and adds possible consequences as second risks.
 
 **The failure that would have mattered most in real use, and why:** the swapped order on R02 and R04, which is unchanged from Run 4 and from ChatGPT. Both risks are on screen, so nothing is lost, but the ranking is wrong in a confident, well-reasoned answer. The F7s are visible and can be dismissed. A missed risk (F3), the failure Change 2 and 3 were meant to fix, now happened only once.
+
 ---
 
 ## Changes
@@ -444,6 +445,7 @@ See Run 6. Compared with Run 4 (same model, Prompt v1): missed second risks (F3)
 **Was I right?**
 
 Partly. Right on F3 (predicted 2 or fewer, got 1), on the main category (predicted about 24, got 26, with the R02 and R04 swaps I expected) and on the cost per call (predicted about $0.00027, got $0.0002675). Wrong on F7: I predicted 0 to 2 runs on R08 only, and got 10 runs on 5 snippets. Because of that I was also wrong on any failure: I predicted it would fall to 20–27%, and it rose to 50.0%. Wrong on input tokens too (predicted about 400, got 522.8; I underestimated how much longer Prompt v2 is), while output was lower than predicted (91.2 against 110). The change fixed the failure it was aimed at, but on Gemini it traded a silent failure (a missed risk) for a visible one (an extra risk).
+
 ---
 
 ## Deployment probe — from Week 2
