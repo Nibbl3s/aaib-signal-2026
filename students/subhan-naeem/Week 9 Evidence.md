@@ -96,3 +96,15 @@ Likelihood and impact from 1 to 3; score = likelihood × impact. Detectability m
 | S10 | 1 | 1 | 1 | Yes | Low | Staff see the wrong language at once. |
 
 **Top three: S1, S2, S3.** All three score 6 and none of them can be detected, which is why they rank above S4: S4 scores the same but is partly visible, and I control it with a rule (auto-send stays off), not with money.
+
+### Part 5: Top-three mitigations
+
+| # | Mitigation | Rough cost to build and run | Residual risk after the fix | Worth it? |
+|---|---|---|---|---|
+| S1 | Sender-owns-shipment check against Salesforce before every lookup | About 16 developer hours × €55 = **€880** to build; €0 to run | Clients with several contacts not all in Salesforce get routed to a person (more manual work); a spoofed sender address could still pass | **Yes.** €880 against a GDPR breach that nobody would notice. |
+| S2 | Mask amounts, percentages, IBANs, phone numbers and email addresses before sending; paid tier with a signed DPA | About 24 developer hours × €55 = **€1,320** to build; the DPA review is already in my budget (€1,500); paid tier at the same token price | Masking misses free-text terms ("our three-year deal") and names in signatures | **Yes.** It removes most of the sensitive text at low cost. |
+| S3 | AI-use rule added to the training (40 staff × 0.5 h × €45 = €900), web filter on company devices (8 h × €55 = €440), manual reply templates for outages | About **€1,340** one-off; €0 to run | Personal phones are outside any filter, so the rule and a fast approved tool are what really prevent it | **Yes, partly.** It cannot be fully blocked, so the approved tool has to stay faster than the workaround. |
+
+**Total for the top three: about €3,540**, slightly more than my €3,215 headroom, so it comes out of the €6,102 contingency. The board should know the security fixes use about half the contingency.
+
+*AI use: Claude (Anthropic) drafted the threat table, surfaces, mitigations and costs from my Week 8 design and Osama's critique. I chose the top three and the reason for leaving out S4.*
