@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Is My AI Quote Tool Legal? O&amp;D 3D Under the EU AI Act, and Why GDPR Is the Real Test — AAIB Signal</title>
+<style>
+  :root { --bg:#1c1917; --card:#292524; --line:#44403c; --amber:#fbbf24; --txt:#e7e5e4; --dim:#a8a29e; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--txt); font-family:ui-sans-serif,system-ui,sans-serif; line-height:1.7; }
+  article { max-width:760px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--amber); font-size:.85rem; text-transform:uppercase; letter-spacing:.08em; }
+  h1 { font-size:1.9rem; margin:.6rem 0 1rem; letter-spacing:-0.02em; }
+  .byline { color:var(--dim); margin-bottom:2.5rem; }
+  h2 { color:var(--amber); margin:2rem 0 .8rem; font-size:1.3rem; }
+  p { margin-bottom:1rem; }
+  ul,ol { margin:0 0 1rem 1.5rem; }
+  code { background:var(--card); padding:.1rem .35rem; border-radius:.3rem; font-size:.9em; }
+  pre { background:var(--card); border:1px solid var(--line); border-radius:.5rem; padding:1rem; overflow-x:auto; margin-bottom:1rem; }
+  pre code { background:none; padding:0; }
+  blockquote { border-left:3px solid var(--amber); padding-left:1rem; color:var(--dim); margin:1rem 0; font-style:italic; }
+  table { border-collapse:collapse; margin-bottom:1rem; width:100%; }
+  th,td { border:1px solid var(--line); padding:.4rem .7rem; text-align:left; }
+  a { color:var(--amber); }
+  .back { display:inline-block; margin-bottom:2rem; color:var(--dim); text-decoration:none; }
+  .back:hover { color:var(--amber); }
+  strong { color:var(--txt); }
+  .assume { border-bottom:1px dotted var(--amber); font-weight:600; white-space:nowrap; }
+</style>
+</head>
+<body>
+<article>
+<a class="back" href="/">← All posts</a>
+<div class="meta">Week 10 · How can AI automation transform the workflow of a digital manufacturing company?</div>
+<h1>Is My AI Quote Tool Legal? O&amp;D 3D Under the EU AI Act, and Why GDPR Is the Real Test</h1>
+<div class="byline">Max · 2026-12-10</div>
+
+<p>A hiring tool and a quote tool can run on the same model and get opposite legal answers, because the AI Act regulates what a system is used for, not what it is. Before spending another euro on my quote tool, I classified it.</p>
+<h2 id="the-use-case">The Use Case</h2>
+<p>O&amp;D Impression 3D receives about 12 quote requests a month through a web form, in four languages. My tool sends each message to gemini-3.5-flash-lite, which returns five fields as JSON. It never prices and never writes to the customer. A partner checks every row. It is the Week 8 design that I attacked in Week 9.</p>
+<h2 id="the-classification">The Classification</h2>
+<p><strong>Step 1, prohibited?</strong> No. It does not score people, read emotions, sort anyone by biometric data or manipulate anyone. The ban added on 2 December 2026 (intimate images) does not apply either.</p>
+<p><strong>Step 2, Annex III?</strong> No. The list covers decisions about a person's access to employment, education, credit, insurance and similar. My tool reads a request for a quote and decides nothing about a person.</p>
+<p><strong>Step 3, safety component of a regulated product?</strong> No. It is back-office software. Some parts O&amp;D prints may be safety-related, like the sunroof water collectors in my test set, but the tool does not control them.</p>
+<p><strong>Step 4, interacts with people or processes personal data?</strong> It processes personal data, so the course tree ends at low-risk. In practice that means minimal: Article 50 covers chatbots and AI-generated content, and nothing the AI writes reaches a customer.</p>
+<p>Tier: minimal risk. The one AI Act duty that remains is AI literacy (Article 4), which the Omnibus softened to "take measures to support" staff understanding.</p>
+<h2 id="the-gdpr-overlap">The GDPR Overlap</h2>
+<p>This is where the real exposure sits. The script removes the name, email and phone fields, but customers also type names and numbers into the message, and those go to Google. The lawful basis is Article 6(1)(b), steps taken at the customer's request before a contract, with Google as a processor. On the free tier prompts may be read by human reviewers (Week 7), so I would use the paid tier after reading its terms. I do not train on the data, so the erasure problem does not arise. Article 22 does not apply: a partner checks every row, and a quote has no legal effect. The privacy notice must still say that AI reads the messages.</p>
+<h2 id="timeline-and-cost">Timeline and Cost</h2>
+<p>Bans have applied since February 2025 and the transparency grace period ended on 2 December 2026; neither touches this tool. The Annex III duties start on 2 December 2027 and apply only if the tool changes use. If it did, a six-month assessment means starting by 2 June 2027.</p>
+<p>Cost now: a privacy-notice line €23, the redaction fix €92, a one-page AI rule and briefing €69: €184 (est., at €46 an hour). €161 of it is already in Week 9's €253; only the €23 is new. The course's retailer example, if high-risk, was €95,000 to €240,000.</p>
+<h2 id="the-insight">The Insight</h2>
+<p>For a small manufacturer, the AI Act is mostly a classification exercise: four questions, zero euros, and the answer is minimal risk. The money and the legal exposure sit in GDPR and in where customers' messages go. The Act will matter at the next feature: a chatbot on the website would change Step 4 and trigger Article 50.</p>
+<p><em>AI use: Claude helped draft and structure this post; the data and the figures are mine, and the dates were checked against EUR-Lex and law-firm summaries.</em></p>
+</article>
+</body>
+</html>

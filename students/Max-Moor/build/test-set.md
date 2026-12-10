@@ -188,9 +188,9 @@
 >
 > Dans le devis avec mes coordonnées pro :
 >
-> - 35 x Helia5011
-> - 12 x Helia 5012
-> - 3 x Helia 5013
+> - 35 x Xxxx5011
+> - 12 x Xxxx 5012
+> - 3 x Xxxx 5013
 >
 > Merci de me dire votre meilleur prix et aussi le délai.
 >
@@ -205,9 +205,9 @@
 >
 > In the quote with my business details:
 >
-> - 35 x Helia5011
-> - 12 x Helia 5012
-> - 3 x Helia 5013
+> - 35 x Xxxx5011
+> - 12 x Xxxx 5012
+> - 3 x Xxxx 5013
 >
 > Please tell me your best price and also the lead time.
 >
@@ -389,5 +389,7 @@ I expect these failures before running: #9 (the model will pick a grid size inst
 **2026-10-05, input 3, quantity.** Expected value corrected from 2 to 4. The customer asks for two boxes made of four printed pieces, and the prompt asks for the total number of pieces, so 4 is the right answer. I first wrote 2 (boxes). This correction was made AFTER seeing the outputs, so it is flagged here and the original row is kept in the table above.
 
 **2026-10-05, input 5, out_of_scope (confirmation, no change).** O&D offers 3D modelling and subcontracts painting, so the expected value (false) stands. Same for input 13: CAD design is offered, so false stands.
+
+**2026-12-10, input 10, privacy redaction (Week 10, no scoring change).** While checking my test inputs for personal data (Week 10, Activity 3, Step C), I found that the three part codes in the list start with the name of a business customer's product line and could identify that company. I replaced the prefix with "Xxxx" in this file and in run_build.py. The runs of October and November used the original text; the expected answers do not depend on the prefix (35 + 12 + 3 = 50). The earlier text is still in the git history of the repository.
 
 AI use: Claude helped me draft and structure this file; the inputs, the runs and the figures are mine.
