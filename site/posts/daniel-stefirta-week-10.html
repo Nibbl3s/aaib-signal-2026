@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kojima Productions: When Does an AI Handoff Become a Worker-Management Tool? — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 10 · AI in Game Production</div>
+<h1>Kojima Productions: When Does an AI Handoff Become a Worker-Management Tool?</h1>
+<div class="byline">Daniel Stefirta · 2026-12-11</div>
+<h2>Kojima Productions: When Does an AI Handoff Become a Worker-Management Tool?</h2>
+<p>A read-only AI can still change what a team works on. If a stand-up brief says animation is blocking gameplay, a producer might move people before checking the ticket. For the EU AI Act, the key question is whether the system summarises work or evaluates the people doing it.</p>
+<h3>The use case</h3>
+<p>A <a href="https://www.kojimaproductions.jp/en/Staff-interview-05">Kojima Productions project manager</a> describes tracking daily progress and coordinating tasks across teams. My <a href="https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/daniel-stefirta/posts/week-08.md">proposed handoff</a> uses read-only Jira data and Claude Haiku on Amazon Bedrock to draft a dependency brief for gameplay engineering and animation. Leads confirm new blockers, and the producer signs off. The coordination work is real; the AI handoff is my proposal, not a confirmed Kojima plan.</p>
+<h3>The classification</h3>
+<p>I would classify this design as <strong>low-risk</strong>, assuming the brief is used in the EU. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">Article 2(1)(c)</a> can bring a non-EU provider or deployer into scope when its output is used there. A game being sold in Europe does not establish that an internal brief is used there.</p>
+<ol>
+<li><strong>Prohibited practices, Article 5.</strong> The relevant bans apply to providers placing systems on the market or putting them into service, and to deployers using them, as specified for each practice. The brief neither scores workers socially nor infers workplace emotions.</li>
+<li><strong>Annex III.</strong> Point 4(b) covers, among other uses, allocating tasks based on individual behaviour or personal traits, and monitoring or evaluating workers. Flagging a dependency between tickets is not the same as ranking staff or recommending assignments based on their performance. I would reassess if the system started doing either.</li>
+<li><strong>Annex I.</strong> The brief is neither a regulated product nor a safety component of one. The product-based high-risk route does not apply.</li>
+<li><strong>People and data.</strong> A scheduled brief is not a chatbot, but reviewers should know it is AI-drafted. I would identify who is the provider of the assembled system and check whether <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50">Article 50(2)</a> requires machine-readable marking. A visible label is not a substitute if marking applies.</li>
+</ol>
+<h3>The GDPR overlap</h3>
+<p>Ticket notes can contain names, handles or comments about colleagues. <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng">GDPR</a> territorial scope is a separate check. If it applies, I would consider legitimate interests for necessary coordination only after testing necessity and balancing workers’ rights. I would explain the use to staff and set up routes for access, correction, objection and erasure where applicable. Article 22 does not apply on this design: there is no solely automated decision with legal or similarly significant effects. My <a href="https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/daniel-stefirta/posts/week-09.md">security review</a> puts two fixes first: check what actually leaves Jira, and require lead confirmation because a genuine quote can still support a false blocker.</p>
+<h3>Timeline, cost and decision</h3>
+<p>GDPR has applied since <strong>25 May 2018</strong>, where in scope. Article 50 generally applies from <strong>2 August 2026</strong>; <strong>2 December 2027</strong> is the amended Annex III high-risk date, relevant only if the use is reclassified (<a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng">Digital Omnibus</a>, <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113">Article 113</a>). For a <strong>1 July 2027</strong> pilot, I would start checks on <strong>1 April</strong>. I budgeted <strong>US$1,850</strong> for scope and DPIA screening ($300), documentation and briefing ($200), oversight and a dry run ($350), a data audit ($400), and legal review ($600).</p>
+<p>That brings year one to <strong>US$10,245</strong>, above my US$10,000 cap. I would keep the rules-only brief unless the AI can show enough net review savings to close the gap without cutting safeguards.</p>
+<p><em>Daniel Stefirta. AI assistance: source research, drafting and editing.</em></p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>
