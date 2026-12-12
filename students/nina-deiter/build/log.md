@@ -208,15 +208,20 @@ logged before Week 8 so it can feed your CP2 revision delta.
 
 ## Second model — from Week 7
 
-| | Model A | Model B |
+*Second provider, measured on 7 November 2026 (Week 6 extension) through the Gemini API and GroqCloud, called with Hoppscotch. Simplified version of my prompt, three identical scenarios (T1 standard, T2 ambiguous German, T3 long and complex), one run each. Not the full 15-input test set. The run on a model I own (Ollama) is still missing and will be added as a third column.*
+
+| | Model A | Model B (second provider, Week 6) |
 |---|---|---|
-| Model | | |
-| Success rate on the same test set | | |
-| Cost per run | | |
-| Notable difference in *how* it failed | | |
+| Model | Gemini 3.5 Flash-Lite (Google API, free tier) | Qwen 3.8 27B (GroqCloud) |
+| Success rate on the same test set | 3 of 3 scenarios: main client requirements found, T2 correctly sent to clarification | 3 of 3 scenarios: main client requirements found, T2 correctly sent to clarification |
+| Cost per run | $0.001152 (525 input / 1,319 output tokens over 3 runs) | $0.002606 (562 input / 1,842 output tokens over 3 runs) |
+| Notable difference in *how* it failed | Concise, stayed with what the client asked for | Added work nobody asked for: optional layout variations in T2, a staging update and delivery steps in T3. 40% more output tokens. If a PM takes every suggestion as a client requirement, this creates extra tasks |
+| Where the data went | Google's servers. I used the unpaid tier, and under the Gemini API terms Google may use unpaid inputs and outputs to improve its products, with human review possible. Fine for public UICrit data, not for real client emails | GroqCloud's servers (US provider). Terms for training use not checked yet |
 
 **Would switching be a day's work or a rebuild?**
-> —
+> A day's work. The prompt is plain text and both models are reached through an API, so switching only means changing the model name and re-running the test set. Inside the agency's AI platform it is a dropdown. What makes it more than a click is the re-measurement: Qwen's habit of adding tasks would need its own check against the expected answers before I would trust it.
+
+**What three runs can and cannot show:** One run per scenario is too small to rank the models on quality, so the cost difference ($0.35 vs $0.78 per month at 300 runs) is the only firm result.
 
 ---
 
@@ -248,12 +253,12 @@ logged before Week 8 so it can feed your CP2 revision delta.
 
 | | |
 |---|---|
-| AI Act tier, with the reasoning | — |
-| Annex reference, if high-risk | — |
-| Does it process personal data? | — |
-| Lawful basis, if so | — |
-| Article 22 relevant? | — |
-| Would deploying it need anything I have not done? | — |
+| AI Act tier, with the reasoning | Low-risk (decision tree step 4). Step 1: no prohibited practice, it reads feedback about designs, not about people. Step 2: no Annex III category (see below). Step 3: not a safety component of a regulated product (Annex I). Step 4: it generates text and processes personal data in real client emails, but makes no decision about a person |
+| Annex reference, if high-risk | None. Closest is Annex III point 4 (employment, task allocation). It does not apply, because the tool suggests a role based on the content of the feedback, not a named person based on behaviour or personal traits, and the PM decides. It would move towards high-risk if it started assigning named people by workload or performance |
+| Does it process personal data? | In real use yes: client names, email addresses and signatures in feedback emails. My test set does not (public Google UICrit data, adapted cases checked on 7 December 2026, no names, companies or real emails) |
+| Lawful basis, if so | Legitimate interest (GDPR Art. 6(1)(f)): processing client feedback to deliver the project. No training on the data, so no lawful basis for training data needed |
+| Article 22 relevant? | No. It decides about design tasks, not people, and a human reviews every output |
+| Would deploying it need anything I have not done? | Yes: data minimisation before input (remove signatures and old threads), prompt v3 tested against the injection from Week 9 (GDPR Art. 32 security), data processing agreement and privacy notice confirmed (asked the internal AI team on 12 December 2026, no reply yet), and a short AI literacy session for the PMs (Art. 4). Estimated €2,100–2,940 one-off at €42/h |
 
 ---
 
@@ -261,19 +266,21 @@ logged before Week 8 so it can feed your CP2 revision delta.
 
 Write these at Weeks 4, 8 and 12. Five lines each — they are what gets marked, and what you will copy into the memo.
 
+*CP1 and CP2 written on 12 December 2026, after the checkpoints, from the runs above. CP3 follows in Week 12.*
+
 ### Checkpoint 1 — Week 4
-> **What it does:** —
-> **Measured:** — % on — inputs
-> **Dominant failure type:** —
-> **The failure that would matter most:** —
-> **What I'd change first:** —
+> **What it does:** Turns one piece of UI design feedback into a category, an action decision (YES / NO / CLARIFICATION_NEEDED), a task and a responsible role.
+> **Measured:** 86.7% on 15 inputs, each run twice (26 of 30 strict, prompt v1, 11 October 2026). Model not recorded at the time.
+> **Dominant failure type:** Category labels (F1 and F6 on T13). Action decisions and roles were stable.
+> **The failure that would matter most:** Feedback that needs action ending up as NO, so the task silently disappears. It looks exactly like feedback that needed nothing, so nobody notices until the client asks again.
+> **What I'd change first:** Record the model and date in every run, and commit expected answers on their own before running.
 
 ### Checkpoint 2 — Week 8
-> **Changed since CP1:** —
-> **Measured now:** — % (was — %)
-> **Did my change do what I predicted?** —
-> **Cost per run at realistic volume:** —
-> **What I now know that I didn't in Week 4:** —
+> **Changed since CP1:** Prompt v2 removed the fixed lists for category and role.
+> **Measured now:** 90.9% on 11 inputs, one run each (was 86.7% on 15 inputs, two runs each). Not the same test set, so the two numbers cannot be compared directly.
+> **Did my change do what I predicted?** Partly. Categories became more descriptive as predicted, but T10 (ambiguous German feedback) became a task instead of a clarification question. Consistency between runs is untested, because v2 ran only once.
+> **Cost per run at realistic volume:** $0.00098 per run, about $0.29 per month at 300 runs. One error costs about €7 of PM time (10 minutes at €42/h), so errors, not tokens, decide the cost.
+> **What I now know that I didn't in Week 4:** Accuracy is not the main risk. The expensive failure is the one that looks like a correct answer.
 
 ### Checkpoint 3 — Week 12
 > **Final measured performance:** — % on — inputs
