@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 10 — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 10 · </div>
+<h1>Week 10</h1>
+<div class="byline">lima-de-raeve · </div>
+<h2>Signal 10 — Low-Risk AI Does Not Mean a Risk-Free Business</h2>
+<p><strong>Beat: How AI Enables the One-Person Business</strong></p>
+<h2>The Regulatory Reality</h2>
+<p>For a one-person business, AI can reduce operational costs without requiring additional employees. However, even a small entrepreneur must consider European regulations before implementing AI. Being classified as low-risk does not mean that a system is automatically compliant.</p>
+<h2>The Use Case</h2>
+<p>A real-world example is Jiffy.com, an online apparel retailer using Tidio's Lyro AI to handle customer enquiries. According to Tidio, the system achieves a 70% resolution rate without human intervention. Although this is a vendor-reported figure, it demonstrates the potential of AI customer service.</p>
+<p>My hypothetical business, SoloShop, would implement a similar concept on a smaller scale, initially classifying customer emails and drafting responses while maintaining human oversight.</p>
+<h2>Classification Under the EU AI Act</h2>
+<p>To determine SoloShop's regulatory classification, I applied the four-step decision tree.</p>
+<p><strong>Step 1 — Prohibited practices:</strong> The system does not manipulate customers, perform social scoring or engage in prohibited biometric practices. Its purpose is limited to customer-service assistance.</p>
+<p><strong>Step 2 — Annex III:</strong> The system does not operate in a listed high-risk area such as recruitment, education or creditworthiness assessment. It does not independently decide whether customers receive refunds or compensation.</p>
+<p><strong>Step 3 — Annex I:</strong> The AI is not a safety component of a regulated product, such as a medical device or industrial machine.</p>
+<p><strong>Step 4 — Low-risk:</strong> The system supports ordinary commercial activities and therefore falls within the low-risk category of our course framework. If SoloShop introduces direct AI-customer interaction, Article 50 transparency requirements must be considered.</p>
+<p>Nevertheless, my Week 9 security testing demonstrated that low-risk systems can still create operational problems. Three of five completed security tests resulted in inappropriate classifications, while two additional attempts produced technical errors.</p>
+<p>My main concern is confidently wrong outputs. Incorrect information could be communicated to customers, creating complaints, financial losses or reputational damage. I would therefore retain human approval before sending AI-generated responses.</p>
+<h2>The GDPR Overlap</h2>
+<p>Customer emails may contain names, addresses, contact information and order details. Contractual necessity under Article 6(1)(b) could justify processing necessary to fulfil customer orders. Other processing may require a separate lawful basis.</p>
+<p>Article 22 is unlikely to apply to the proposed architecture because the entrepreneur retains meaningful control over consequential decisions.</p>
+<p>My biggest regulatory uncertainty is the reliability of removing personal identifiers. If the system fails to remove unnecessary information before transmitting emails to an external AI provider, customer data could be exposed.</p>
+<p>I would test this process before deployment, verify the provider's privacy conditions and manually process emails that cannot be safely anonymised.</p>
+<h2>Compliance Timeline and Cost</h2>
+<p>GDPR has applied since 25 May 2018, AI literacy requirements since 2 February 2025, and general AI Act transparency requirements since 2 August 2026.</p>
+<p>The Digital Omnibus postpones relevant Annex III and Annex I high-risk requirements until December 2027 and August 2028 respectively. These deadlines do not exempt SoloShop from its existing obligations.</p>
+<p>For a hypothetical March 2027 launch, I would begin preparations in January.</p>
+<p>My estimated compliance budget is:</p>
+<table>
+<thead>
+<tr>
+<th>Expense</th>
+<th style="text-align: right;">Estimated cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Documentation</td>
+<td style="text-align: right;">€150</td>
+</tr>
+<tr>
+<td>Human oversight design</td>
+<td style="text-align: right;">€200</td>
+</tr>
+<tr>
+<td>Data audit and anonymisation</td>
+<td style="text-align: right;">€250</td>
+</tr>
+<tr>
+<td>Legal review</td>
+<td style="text-align: right;">€400</td>
+</tr>
+<tr>
+<td>AI literacy and training</td>
+<td style="text-align: right;">€100</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>€1,100</strong></td>
+</tr>
+</tbody>
+</table>
+<p>I would outsource specialist work if the opportunity cost of completing it myself exceeded the external fees.</p>
+<h2>My Takeaway</h2>
+<p>AI allows entrepreneurs to operate with fewer resources, but it does not remove their responsibilities. Compliance should be included in the initial business budget rather than treated as an unexpected expense. For SoloShop, the objective is not maximum automation, but reliable automation that protects both the entrepreneur and the customer.</p>
+<h2>Sources</h2>
+<ul>
+<li>European Union. (2024). <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng">Artificial Intelligence Act — Regulation (EU) 2024/1689, consolidated version</a>. Articles 4, 5, 6, 50 and 113; Annexes I and III.</li>
+<li>European Union. (2016). <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">General Data Protection Regulation — Regulation (EU) 2016/679</a>. Articles 5, 6, 22 and 32.</li>
+<li>European Union. (2026). <a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj">Digital Omnibus on AI — Regulation (EU) 2026/1744</a>.</li>
+<li>Tidio. (n.d.). <a href="https://www.tidio.com/customers/jiffy/">Jiffy.com achieves a 70% resolution rate with Lyro AI</a>.</li>
+</ul>
+<p><strong>AI-use declaration:</strong> I used ChatGPT to structure this post, improve my English, research regulatory sources and identify a real-world business example. The risk priorities, compliance timeline, outsourcing preference and regulatory uncertainty are based on my own decisions during Week 10. The compliance budget is an AI-assisted planning estimate, not a supplier quotation.</p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>
