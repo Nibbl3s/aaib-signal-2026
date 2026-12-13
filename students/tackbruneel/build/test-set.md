@@ -2,6 +2,7 @@
 
 **Source:** all 15 inputs are real messages I received for my DJ business between July 2025 and October 2026 — 10 answers to my Google booking form and 5 e-mails. None are invented. I left out my own test entries and joke entries from friends.
 **Anonymised:** client names, e-mail addresses and phone numbers removed; private home addresses replaced by `[address]` + town. Venue/business addresses kept.
+**Second pass, 13 Dec 2026 (Week 10, Step C):** names, e-mails and phone numbers were already out, but the Week 10 check found indirect identifiers. Client organisation names, party names, one client's billing address and VAT line (T19) and a family remark (T14) are now labels like `[jeugdbeweging] Izegem` or `[facturatieadres]`. No field that is scored changed. Where a town was part of an organisation name I kept the town, because the T11 venue error ("Izegem") comes from it. Dates and venues stay, because the test needs them. Older versions are still in the git history of this shared class repo. See `../week-10/regulatory-reasoning.md` §2.
 **Expected answers were written before Run 1.** Plain copying of values was done with AI help; every judgment call (listed under *Decisions* at the bottom) is mine.
 
 Field order in expected answers: `is_booking_inquiry · event_type · event_date · start_time · end_time · venue · guest_count · dj_gear · sound_and_light · missing_for_quote`
@@ -24,7 +25,7 @@ Wil je licht & geluid huren via Thorax?: (leeg)
 
 ### T02 — form — staff farewell party
 ```
-Bedrijfsnaam / Organisatie: Sint-Jozefskliniek dienst orthopedie
+Bedrijfsnaam / Organisatie: [ziekenhuisdienst]
 Naam van het evenement: Afscheidsfeestje van de assistenten
 Datum: 29-8-2025 | Begintijd: 22:00 | Eindtijd: 2:00
 Adres / Locatie: [address], 8870 Izegem
@@ -62,8 +63,8 @@ Wil je licht & geluid huren via Thorax?: Weet ik nog niet
 
 ### T05 — form — youth movement party, start 0:00
 ```
-Bedrijfsnaam / Organisatie: Chiromeisjes Lendelede
-Naam van het evenement: Laspidy
+Bedrijfsnaam / Organisatie: [jeugdbeweging] Lendelede
+Naam van het evenement: [naam fuif]
 Datum: 18-4-2026 | Begintijd: 0:00 | Eindtijd: 2:00
 Adres / Locatie: Stationsstraat 5b, Lendelede 8860
 Soort evenement: Fuif | Verwachte opkomst: 100 - 300
@@ -74,8 +75,8 @@ Wil je licht & geluid huren via Thorax?: Nee
 
 ### T06 — form — large party, gear on site but not listed
 ```
-Bedrijfsnaam / Organisatie: KSA Sint-Elooi (insta: @partyinstinct)
-Naam van het evenement: Party Instinct
+Bedrijfsnaam / Organisatie: [jeugdbeweging] Sint-Elooi
+Naam van het evenement: [naam fuif]
 Datum: 7-3-2026 | Begintijd: 22:30 | Eindtijd: 0:00
 Adres / Locatie: Dorpsplein, 8880 Ledegem, Sint-Eloois-Winkel, Belgium
 Soort evenement: Fuif | Verwachte opkomst: 300 - 1000
@@ -100,7 +101,7 @@ Wil je licht & geluid huren via Thorax?: Ja
 
 ### T08 — form — shop reopening, background music
 ```
-Bedrijfsnaam / Organisatie: Delhaize Izegem
+Bedrijfsnaam / Organisatie: [supermarkt] Izegem
 Naam van het evenement: Heropening winkel
 Datum: 18-3-2026 | Begintijd: 18:00 | Eindtijd: 22:00
 Adres / Locatie: Kortrijksestraat 272, 8870 Izegem
@@ -113,7 +114,7 @@ Wil je licht & geluid huren via Thorax?: Weet ik nog niet
 
 ### T09 — form — graduation party, form contradicts remarks
 ```
-Bedrijfsnaam / Organisatie: presidium OLV Vlaanderen Kortrijk
+Bedrijfsnaam / Organisatie: [studentenpresidium] Kortrijk
 Naam van het evenement: Proclamatie 2026
 Datum: 25-6-2026 | Begintijd: 23:00 | Eindtijd: 3:00
 Adres / Locatie: Graaf Boudewijn IX-Laan 2, 8500 Kortrijk
@@ -141,10 +142,10 @@ Wil je licht & geluid huren via Thorax?: Ja
 ```
 Subject: Dj Kick-Off
 Beste
-Ik ben [naam] van Ksa meisjes Izegem en dit jaar gaat Kick-Off terug door op 3 oktober 2026 en daarvoor zijn we nog op zoek naar een Dj! Moest je dan nog vrij zijn, horen we graag iets over je prijs!
+Ik ben [naam] van [jeugdbeweging] Izegem en dit jaar gaat Kick-Off terug door op 3 oktober 2026 en daarvoor zijn we nog op zoek naar een Dj! Moest je dan nog vrij zijn, horen we graag iets over je prijs!
 Met vriendelijke groeten
 [naam]
-Ksa Meisjes Izegem
+[jeugdbeweging] Izegem
 ```
 
 ### T12 — e-mail — wedding, very short first contact
@@ -176,7 +177,7 @@ Subject: Re: DJ - Verjaardagsfeest 18 Jaar
 Dag Thor,
 Wil je Vision sound contacteren?
 Het is mij niet duidelijk wie wat nodig heeft of meebrengt zoals een control panel enz.
-Ik heb [naam] een foto bezorgd van de opstelling van de vorige sweet 18 (van je vader?),
+Ik heb [naam] een foto bezorgd van de opstelling van de vorige sweet 18,
 mvg,
 [naam]
 ```
@@ -290,8 +291,8 @@ Wil je licht & geluid huren via Thorax?: Nee
 
 ### T18 — form — returning party, "same gear as last year, no idea which"
 ```
-Bedrijfsnaam / Organisatie: KSA Sint-Eloois
-Naam van het evenement: Party Instinct 20
+Bedrijfsnaam / Organisatie: [jeugdbeweging] Sint-Eloois
+Naam van het evenement: [naam fuif] 20
 Datum: 6-3-2027 | Begintijd: 22:30 | Eindtijd: 0:00
 Adres / Locatie: Dorpsplein 17
 Soort evenement: Fuif | Verwachte opkomst: 300 - 1000
@@ -304,7 +305,7 @@ Wil je licht & geluid huren via Thorax?: Nee
 ### T19 — form + client's reply e-mail — staff party, e-mail changes the date
 ```
 --- Form answer (13 Oct 2026) ---
-Bedrijfsnaam / Organisatie: Verbeke Diepsonderingen
+Bedrijfsnaam / Organisatie: [bedrijf]
 Naam van het evenement: Personeelsfeest
 Datum: 5-2-2027 | Begintijd: 18:00 | Eindtijd: 2:00
 Adres / Locatie: t Hoornaerts feestzaal Izegem
@@ -314,16 +315,13 @@ Factuur noodzakelijk?: Ja
 Wil je licht & geluid huren via Thorax?: Ja
 
 --- Client's e-mail (16 Oct 2026), reply to my questions about the timing, sound & light, music and billing ---
-Subject: RE: Je aanvraag: personeelsfeest Verbeke Diepsonderingen – 19/2/27
+Subject: RE: Je aanvraag: personeelsfeest [bedrijf] – 19/2/27
 Hallo,
 Eerst even aftoetsen, de juiste datum voor het feest is vrijdag 19/02/27 ipv 5/2.
 Ik gok idd van rond 18u30 het volk te laten toekomen, daarna is er eerst een receptie van een uur of uur en half ongeveer. Daar mag wat rustige achtergrondmuziek gespeeld worden. Daarna gaan we aan tafel voor hoofdgerecht en dessert, daar mag ook wat rustige achtergrondmuziek uiteraard. Het dansfeest gaat denk ik van start rond ongeveer 22u. Ik zou eindigen tegen rond 2u.
 Qua muziek heb ik gedacht aan jaren 80, 90, wat toffe ambiance dansnummers, ook eventueel wat hedendaagse nummers. Retro en wat techno mag zeker ook (aangezien we hoofdzakelijk 30tigers en 40tigers zijn). Slows of plaknummer zijn geen must.
 Facturatie mag gebeuren op:
-Diepsonderingen Verbeke
-'t Lindeke 13
-8880 Sint-Eloois-Winkel
-[btw-nummer]
+[facturatieadres]
 Ivm eventuele geluidslimiet dat weet ik niet. Ook ivm al dan niet aanwezig van geluid of lichtinstallatie ben ik niet zeker.
 U mag mij gerust de offerte doormailen. Dan bekijk ik dit en laat u wat weten.
 Met vriendelijke groeten,

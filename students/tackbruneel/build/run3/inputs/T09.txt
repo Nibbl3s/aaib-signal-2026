@@ -48,7 +48,7 @@ Rules for the format:
 - "missing_for_quote" lists exactly the fields from its list whose value is "unknown" — no more, no less.
 
 Inquiry:
-Bedrijfsnaam / Organisatie: presidium OLV Vlaanderen Kortrijk
+Bedrijfsnaam / Organisatie: [studentenpresidium] Kortrijk
 Naam van het evenement: Proclamatie 2026
 Datum: 25-6-2026 | Begintijd: 23:00 | Eindtijd: 3:00
 Adres / Locatie: Graaf Boudewijn IX-Laan 2, 8500 Kortrijk

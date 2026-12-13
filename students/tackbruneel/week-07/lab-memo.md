@@ -167,7 +167,7 @@ Also: there's an **OpenAI-compatible endpoint** (`…/v1beta/openai/`), still "i
 |---|:-:|---|
 | event_date | **29/29** | nothing, same as Haiku (30/30) |
 | start / end time | 26 / 25 | F4 "0:00", "22:00/23:00"; **F1 "02:30" → "14:30"** (T03-A) and "02:00" → "14:00" (T05-B): a 2 a.m. finish turned into an afternoon |
-| venue | 26 | **F2** "Izegem" from "KSA Meisjes Izegem" (T11, both runs, *the exact same fabrication Haiku made*); "Gemeentebestuur Ingelmunster" (T15) |
+| venue | 26 | **F2** "Izegem" from "[jeugdbeweging] Izegem" (T11, both runs, *the exact same fabrication Haiku made*); "Gemeentebestuur Ingelmunster" (T15) |
 | guest_count | 26 | F3 ignored "80-100" in the T09 remark (both runs); F2 "an estimate" (T11-A, copied from my prompt) |
 | dj_gear | 22 | **F1 `on_site` on T06 and T09, both runs: the same dangerous gear error as Haiku, 4/30 = 13% on both models.** F2 `on_site` on T12-A and `dj_brings` on T14-A, where nothing was stated |
 | sound_and_light | 25 | F2 `not_needed` on T01 (field was empty); F3 missed "please bring a light installation" (T02) |

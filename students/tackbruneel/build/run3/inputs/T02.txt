@@ -48,7 +48,7 @@ Rules for the format:
 - "missing_for_quote" lists exactly the fields from its list whose value is "unknown" — no more, no less.
 
 Inquiry:
-Bedrijfsnaam / Organisatie: Sint-Jozefskliniek dienst orthopedie
+Bedrijfsnaam / Organisatie: [ziekenhuisdienst]
 Naam van het evenement: Afscheidsfeestje van de assistenten
 Datum: 29-8-2025 | Begintijd: 22:00 | Eindtijd: 2:00
 Adres / Locatie: [address], 8870 Izegem

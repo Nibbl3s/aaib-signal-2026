@@ -48,8 +48,8 @@ Rules for the format:
 - "missing_for_quote" lists exactly the fields from its list whose value is "unknown" — no more, no less.
 
 Inquiry:
-Bedrijfsnaam / Organisatie: Chiromeisjes Lendelede
-Naam van het evenement: Laspidy
+Bedrijfsnaam / Organisatie: [jeugdbeweging] Lendelede
+Naam van het evenement: [naam fuif]
 Datum: 18-4-2026 | Begintijd: 0:00 | Eindtijd: 2:00
 Adres / Locatie: Stationsstraat 5b, Lendelede 8860
 Soort evenement: Fuif | Verwachte opkomst: 100 - 300

@@ -48,8 +48,8 @@ Rules for the format:
 - "missing_for_quote" lists exactly the fields from its list whose value is "unknown" — no more, no less.
 
 Inquiry:
-Bedrijfsnaam / Organisatie: KSA Sint-Elooi (insta: @partyinstinct)
-Naam van het evenement: Party Instinct
+Bedrijfsnaam / Organisatie: [jeugdbeweging] Sint-Elooi
+Naam van het evenement: [naam fuif]
 Datum: 7-3-2026 | Begintijd: 22:30 | Eindtijd: 0:00
 Adres / Locatie: Dorpsplein, 8880 Ledegem, Sint-Eloois-Winkel, Belgium
 Soort evenement: Fuif | Verwachte opkomst: 300 - 1000
