@@ -2357,6 +2357,15 @@
  },
  {
   "week": 10,
+  "title": "A low-risk shipment assistant still needs data rules",
+  "author": "Kiril Boyakov",
+  "beat": "AI in European Freight Cost Estimation",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-13",
+  "url": "posts/kiril-boyakov-week-10.html"
+ },
+ {
+  "week": 10,
   "title": "My Fact-Checker Is Low-Risk Under the AI Act. One Column in Its Log Could Make It High-Risk",
   "author": "Kirill Kyryllov",
   "beat": "The Fake Analyst: When AI-Generated Business Reports Get It Wrong",
