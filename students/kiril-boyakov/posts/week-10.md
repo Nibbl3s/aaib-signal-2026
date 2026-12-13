@@ -35,6 +35,6 @@ Applicable GDPR and general AI Act duties already matter. The amended high-risk 
 
 My planning allowance is €4,300 initially plus €800 annual review: €5,100 in year one. It overlaps earlier assurance work, so it must be allocated before adding it to the budget. A full DPIA or changed purpose needs a revised estimate. [Formulas and release gates](../week-10-evidence/compliance-runway.md)
 
-I would start with synthetic data and retain the template option. Can the company demonstrate lawful data handling and useful time savings before approving a live pilot?
+My recommendation is a synthetic-data evaluation, not a live rollout or purchase. I would keep templates until the company confirms the workflow, data safeguards pass, and timed comparisons show an advantage. The priority is to establish permission and value before committing to deployment.
 
 AI assistance supported research, the input audit and drafting. This is a coursework assessment, not company approval or legal sign-off.
