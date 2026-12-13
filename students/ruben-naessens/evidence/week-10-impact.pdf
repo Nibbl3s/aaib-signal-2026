@@ -1,0 +1,140 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [5 0 R 7 0 R 9 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3215 >>
+stream
+0.03 0.43 0.42 rg 44 788 507 4 re f
+0.02 0.34 0.34 rg BT /F2 10 Tf 44 805 Td (REGULATORY IMPACT ASSESSMENT     /     WORLDWIDERS                                         01   /   03) Tj ET
+0.02 0.34 0.34 rg BT /F2 20 Tf 44 747 Td (Worldwiders | Deployment decision) Tj ET
+0.02 0.34 0.34 rg BT /F2 14 Tf 44 703 Td (No-go for live use) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 680 Td (The decision concerns one multilingual recruitment team processing public vacancy ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 665 Td (descriptions. A recruiter would check extracted requirements before exporting an ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 650 Td (approved record. This is a proposed workflow based on my internship context. ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 635 Td (Worldwiders has supplied no internal architecture, approval or budget for it. ) Tj ET
+0.02 0.34 0.34 rg BT /F2 14 Tf 44 607 Td (What the evidence supports) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 584 Td (Across ten original advertisements and ten selected by a recruitment intern, four of ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 569 Td (forty outputs passed the whole-advert check. The original cases passed once in ten and ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 554 Td (twice in ten on repeat. The practitioner cases passed once and then zero times. Nine ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 539 Td (practitioner vacancies used matching reposts, so wording may differ. ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 511 Td (A single misplaced item fails a record. These figures cannot estimate a candidate ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 496 Td (rejection rate or the accuracy of individual fields. They do show that the team would ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 481 Td (have to check the source frequently. The tests used ChatGPT and do not validate the ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 466 Td (proposed API. ) Tj ET
+0.02 0.34 0.34 rg BT /F2 14 Tf 44 438 Td (Why it matters) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 415 Td (In P01, a minimum duration appeared under a preference heading. The model promoted it ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 400 Td (to a requirement. A client might genuinely mean either. A reviewer needs a way to leave ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 385 Td (the field unresolved. If an applicant tracking system silently treats the value as ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 370 Td (binding, someone could lose an opportunity before speaking to a recruiter. ) Tj ET
+0.02 0.34 0.34 rg BT /F2 14 Tf 44 342 Td (Decision for management) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 319 Td (Keep live exports disabled. Allow only an isolated comparison with a structured intake ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 304 Td (form using scrubbed adverts. Measure total correction time and false mandatory ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 289 Td (requirements. No screening, candidate data or automatic publication belongs in this ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 274 Td (test. ) Tj ET
+0.09 0.17 0.24 rg BT /F1 9 Tf 44 35 Td (Ruben Naessens    /    Advanced AI for Business    /    Week 10    /    13 December 2026    /    AI-assisted analysis) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3464 >>
+stream
+0.03 0.43 0.42 rg 44 788 507 4 re f
+0.02 0.34 0.34 rg BT /F2 10 Tf 44 805 Td (REGULATORY IMPACT ASSESSMENT     /     WORLDWIDERS                                         02   /   03) Tj ET
+0.02 0.34 0.34 rg BT /F2 20 Tf 44 747 Td (Legal perimeter | Who is responsible?) Tj ET
+0.02 0.34 0.34 rg BT /F2 14 Tf 44 703 Td (Classification under the AI Act) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 680 Td (Article 5 reveals no banned use in vacancy drafting. The system has no Annex I product ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 665 Td (safety role. Annex III point 4\(a\) is the material question because recruitment includes ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 650 Td (targeted advertising, filtering applications and evaluating candidates. Here the output ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 635 Td (describes the job, and the intended use ends at an internal draft. ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 607 Td (I provisionally treat isolated extraction as low risk. If the purpose falls within ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 592 Td (Annex III, the provider should test Article 6\(3\)\(d\) for preparatory work, prove no ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 577 Td (significant risk or material influence and rule out profiling. Document the assessment ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 562 Td (and meet applicable registration duties under Articles 6\(4\) and 49\(2\). If the evidence ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 547 Td (fails, use the high-risk route. ) Tj ET
+0.02 0.34 0.34 rg BT /F2 14 Tf 44 519 Td (Responsibility follows actual use) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 496 Td (Identify who supplies the complete system under its name. A model vendor may supply ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 481 Td (only a component. Worldwiders would deploy a vendor system and could take provider ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 466 Td (duties if it repurposes a tool into high-risk screening under Article 25. Put ownership ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 451 Td (of incidents, changes and audit evidence in writing. Check Article 50 notices and ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 436 Td (marking with the vendor. ) Tj ET
+0.02 0.34 0.34 rg BT /F2 14 Tf 44 408 Td (GDPR controls before testing) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 385 Td (Remove personal contacts locally. For any necessary intake of ordinary contact data, ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 370 Td (document purpose, necessity and balancing under Article 6\(1\)\(f\). Confirm notice, ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 355 Td (retention, access, processor terms and international transfers. Reject CV uploads. The ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 340 Td (privacy lead should screen for a DPIA and require one before systematic, extensive ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 325 Td (evaluation with significant effects. ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 297 Td (There is no individual decision in the draft workflow. A rejection based solely on a ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 282 Td (generated requirement could trigger GDPR Article 22. Do not enable that use. Require ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 267 Td (meaningful human assessment and a route to challenge errors. ) Tj ET
+0.09 0.17 0.24 rg BT /F1 9 Tf 44 35 Td (Ruben Naessens    /    Advanced AI for Business    /    Week 10    /    13 December 2026    /    AI-assisted analysis) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3266 >>
+stream
+0.03 0.43 0.42 rg 44 788 507 4 re f
+0.02 0.34 0.34 rg BT /F2 10 Tf 44 805 Td (REGULATORY IMPACT ASSESSMENT     /     WORLDWIDERS                                         03   /   03) Tj ET
+0.02 0.34 0.34 rg BT /F2 20 Tf 44 747 Td (Cost and timing | Conditions for reconsideration) Tj ET
+0.02 0.34 0.34 rg BT /F2 14 Tf 44 703 Td (Initial compliance estimate) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 680 Td (Scope assessment, 4 hours at EUR 60, costs EUR 240. Documentation takes 4 hours at EUR ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 665 Td (50, or EUR 200. Review design takes 6 hours at EUR 50, or EUR 300. Data checks take 4 ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 650 Td (hours at EUR 65, or EUR 260. External legal review takes 4 hours at EUR 150, or EUR ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 635 Td (600. ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 607 Td (Total planning cost is EUR 1,600 for 22 hours. If fully incremental to the Week 8 ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 592 Td (estimate of EUR 3,744, year one reaches EUR 5,344. At 1,200 vacancies that is EUR 4.45 ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 577 Td (each. At an assumed EUR 30 per hour, each record would need to save about 8.9 minutes ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 562 Td (after review to break even. Verify overlap and actual volumes before budgeting. ) Tj ET
+0.02 0.34 0.34 rg BT /F2 14 Tf 44 534 Td (If the purpose changes) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 511 Td (For screening, budget a separate illustrative 80 hours of testing at EUR 75, 40 hours ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 496 Td (of documentation at EUR 65 and 20 hours of legal work at EUR 150. That adds EUR 11,600 ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 481 Td (before recurring monitoring. These are assumptions, not supplier quotes. ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 453 Td (GDPR applies now. Plan for Annex III on 2 December 2027. Start by 2 June 2027 for a ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 438 Td (six-month assessment. Require provider evidence of risk management, data governance, ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 423 Td (logs, accuracy, oversight, Annex VI internal checks and registration. Assign the ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 408 Td (deployer a monitoring and incident lead. ) Tj ET
+0.02 0.34 0.34 rg BT /F2 14 Tf 44 380 Td (What would reopen the decision?) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 357 Td (Require a fresh sample, zero unsupported mandatory fields after review, demonstrably ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 342 Td (blocked exports and measured net savings above break-even. These are proposed ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 327 Td (management thresholds. Keep the no-go if any test fails or the privacy lead cannot ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 312 Td (confirm scope. ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 284 Td (Sources | EU 2024/1689 as amended by EU 2026/1744, Commission AI Act FAQ, GDPR 2016/679 ) Tj ET
+0.09 0.17 0.24 rg BT /F1 11 Tf 44 269 Td (and Week 8 design. Linked references in week-10.md. ) Tj ET
+0.09 0.17 0.24 rg BT /F1 9 Tf 44 35 Td (Ruben Naessens    /    Advanced AI for Business    /    Week 10    /    13 December 2026    /    AI-assisted analysis) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000003674 00000 n 
+0000003810 00000 n 
+0000007325 00000 n 
+0000007462 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+10780
+%%EOF
