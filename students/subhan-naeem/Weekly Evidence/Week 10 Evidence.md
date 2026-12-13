@@ -58,3 +58,22 @@ I did not attend the in-class session, so I had no partner to swap tables with. 
 
 **Beat system:** the Meridian Market Advisory design from Signal posts 8 and 9: consultants paste published text into `classify()`, the Risk Detector returns a main and secondary risk, the consultant decides, a second reviewer checks 20% plus every "No Major Risk", and everything is logged in SharePoint.
 **First guess at its tier:** minimal risk, the same as the Build, because it decides nothing about people. The parts that could change that are worked out in Lab B.
+
+---
+
+## Lab A: GDPR overlap worksheet, AI-graded university admissions
+
+**Scenario:** a public university uses an AI system that scores and ranks every application (grades, diploma, motivation letter) for a programme with limited places.
+
+| | |
+|---|---|
+| **Personal data involved** | Name, date of birth, nationality, contact details, school grades, diploma and motivation letter. Sometimes a disability (for exam accommodations), which is special-category data (GDPR Art. 9). The system also creates new personal data: a score and a rank for each applicant. Many applicants are 17, so they are minors. |
+| **Lawful basis for the training data** | The university handles applications as a **public task (GDPR Art. 6(1)(e))**. Using past applicants' files to train the model is a new purpose, so it must be checked as compatible with the original one and recorded. Consent does not work: an applicant cannot freely say no to the university they want to enter. Special-category data is kept out of training. |
+| **Article 22** | **In play if the system rejects anyone on its own.** Being refused a study place has a significant effect on a person, so a decision made only by the AI is not allowed without a person's review and a right to contest. If staff just confirm the ranking without reading the files, that still counts as automated. **My design:** a staff member reviews every application below the cut-off before any rejection. |
+| **The hardest data-subject right** | **The right to know the logic behind the decision.** A rejected applicant can ask why, and "you ranked 312th" is not an answer. A model that weighs grades and a motivation letter together is hard to explain for one person, and rejected applicants are the people most likely to ask. |
+| **Erasure plan** | (1) Keep application files only for the admission year plus the appeal period, then delete them automatically. (2) On a valid request, delete the file, the score and all copies, and mark the person "excluded" from training. (3) Retrain the model at the next scheduled update without their data, and tell them when. (4) Train only on pseudonymised data, never on names or photos, so the model holds as little as possible about any one person. |
+| **Where the AI Act and GDPR overlap** | The system is **high-risk under the AI Act (Annex III, point 3, education: admission)**. (1) **Human oversight:** the AI Act requires it for high-risk systems, and GDPR Art. 22 requires a person in the decision, so one review step covers both. (2) **Bias checks vs. data minimisation:** the AI Act wants the training data checked for bias, while GDPR says collect as little as possible, especially sensitive data. (3) **Logs vs. retention:** the AI Act requires logs of how the system was used, while GDPR limits how long personal data is kept. (4) **Telling people:** both require applicants to be told that an AI system is used and how their data is processed. |
+
+**Link to my beat:** my own Risk Detector is not high-risk, because it judges markets, not people (Activity 3). The line it must never cross is the one this scenario sits on: the moment it scores a person (a client's local partner, a candidate for a client), it moves into Annex III.
+
+*Sources: EU AI Act (Regulation (EU) 2024/1689) and its Annex III; GDPR, including Article 22.*
