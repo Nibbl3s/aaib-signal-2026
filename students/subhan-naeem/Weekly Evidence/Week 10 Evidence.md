@@ -32,7 +32,7 @@ Decision tree: **Step 1** prohibited practice (Art. 5)? → **Step 2** Annex III
 | **Prohibited? (Step 1)** | **No.** It does not score people, manipulate anyone, read emotions or use biometrics. It classifies information about countries and markets. |
 | **High-risk? (Steps 2 and 3)** | **No.** Step 2: none of the Annex III areas apply. It makes no decision about a person's job, education, credit, insurance, public benefits or access to services; its "subjects" are markets, and Meridian's clients are companies. Step 3: it is not a safety component of a product covered by Annex I. |
 | **My tier, with reasoning** | **Minimal risk.** Step 4: it generates text (category and reasons), but only for trained consultants inside Meridian who know it is an AI tool, and its output is not published to the public. The one thing that could move it: if it were ever used to judge **people** (for example screening a client's local partners or staff), it would need to be classified again. |
-| **Transparency obligations that apply** | No Art. 50 duty for Meridian: consultants know they are using AI, and the output goes into internal analysis, not public text. Marking AI-generated content (Art. 50(2)) is a duty of the model provider. What does apply to every deployer is **AI literacy (Art. 4)**: staff must understand what the tool can and cannot do, which my "AI suggests. / You decide." sign and the training in my memo support. |
+| **Transparency obligations that apply** | No Art. 50 duty for Meridian: consultants know they are using AI, and the output goes into internal analysis, not public text. Marking AI-generated content (Art. 50(2)) is a duty of the model provider. What does apply to every deployer is **AI literacy (Art. 4)**: staff must understand what the tool can and cannot do, which my "AI suggests. / You decide." sign and the AI literacy session in Lab B support. |
 
 ### B. GDPR table
 
@@ -74,9 +74,8 @@ I did not attend the in-class session, so I had no partner to swap tables with. 
 | **Erasure plan** | (1) Keep application files only for the admission year plus the appeal period, then delete them automatically. (2) On a valid request, delete the file, the score and all copies, and mark the person "excluded" from training. (3) Retrain the model at the next scheduled update without their data, and tell them when. (4) Train only on pseudonymised data, never on names or photos, so the model holds as little as possible about any one person. |
 | **Where the AI Act and GDPR overlap** | The system is **high-risk under the AI Act (Annex III, point 3, education: admission)**. (1) **Human oversight:** the AI Act requires it for high-risk systems, and GDPR Art. 22 requires a person in the decision, so one review step covers both. (2) **Bias checks vs. data minimisation:** the AI Act wants the training data checked for bias, while GDPR says collect as little as possible, especially sensitive data. (3) **Logs vs. retention:** the AI Act requires logs of how the system was used, while GDPR limits how long personal data is kept. (4) **Telling people:** both require applicants to be told that an AI system is used and how their data is processed. |
 
-**Link to my beat:** my own Risk Detector is not high-risk, because it judges markets, not people (Activity 3). The line it must never cross is the one this scenario sits on: the moment it scores a person (a client's local partner, a candidate for a client), it moves into Annex III.
+**Link to my beat:** my own Risk Detector is not high-risk, because it judges markets, not people (Activity 3). The line it must never cross is the one this scenario sits on: the moment it scores a person, for example screening job candidates for a client (Annex III, point 4), it would have to be classified again.
 
-*Sources: EU AI Act (Regulation (EU) 2024/1689) and its Annex III; GDPR, including Article 22.*
 ---
 
 ## Lab B: Compliance runway plan, Meridian's Risk Detector
