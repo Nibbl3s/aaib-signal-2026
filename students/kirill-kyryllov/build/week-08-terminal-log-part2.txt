@@ -1,4 +1,4 @@
-kirillkyryllov@Kirills-MacBook-Air build % mv ~/Downloads/run_v2.py ~/Downloads/week-08-results.csv ~/Downloads/week-08-terminal-log-part1.txt ./
+user@mac build % mv ~/Downloads/run_v2.py ~/Downloads/week-08-results.csv ~/Downloads/week-08-terminal-log-part1.txt ./
 python3 -u run_v2.py
 Model requested: gemini-3.1-flash-lite | claims: 33 | calls planned: 132
 Resuming: 84 calls already saved in week-08-results.csv
@@ -77,4 +77,4 @@ v2 | own (1-15)      correct on both runs: 15/15 = 100.0% | F6: 0 | dangerous mi
 v2 | real AI output  correct on both runs: 16/18 = 88.9% | F6: 0 | dangerous misses: 0
 v2 | avg input tokens 401.4 | avg cost per call $0.00015424 = EUR 0.00014190
 v2 | wrong claims: ['17', '31']
-kirillkyryllov@Kirills-MacBook-Air build % 
+user@mac build % 
