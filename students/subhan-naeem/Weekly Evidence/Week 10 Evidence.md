@@ -130,4 +130,18 @@ The uncertainty is not the dates. They have already moved once (high-risk rules 
 
 ---
 
+## Capstone Checkpoint 3: Evidence check
+
+| Criterion (weight) | My citable evidence | Gap |
+|---|---|---|
+| Value reasoning (20%) | Revised memo (6 Dec): 92 hours freed, €5,313, cash in €0, break-even 1.4–5.1 minutes; failure rates measured on 15 real snippets (Build log, Runs 2–6) | The 11.5 minutes saved is still unmeasured |
+| Modality fit (15%) | Build log: text-in, category-out tested on 15 real snippets across three models (Runs 2–6), including a local model (Run 5) | Tested in English only |
+| Cost awareness (15%) | Real token counts (Runs 4 and 6); Week 8 one-pager (Month 1 / 6 / 12); Week 7 lock-in score 7/15 and exit plan; Lab B compliance cost €3,049 | Compliance cost is not yet in the memo |
+| Security review (15%) | Week 9: four attacks on my Build (log, "Attack — from Week 9"), Northwind security review, Signal post 9 | Fixes for A2 and A4 not yet re-tested |
+| Governance (15%) | Week 10: tier with decision steps, GDPR table, Lab B runway with dated sources | AI-use rule and the ChatGPT Business data-processing check not yet written |
+| Integration fit (10%) | Signal post 8: Meridian architecture in Microsoft 365, SharePoint log, manual fallback, second reviewer | Never tested inside Microsoft 365 or on Business seats |
+| Discovery strategy (10%) | Revised memo: pilot of 3 consultants, 3 months, 72-item blind second review, pass rules; Max's peer review | No conversation yet with a real consultant or managing partner |
+
+---
+
 *AI use: Claude was used to help draft and structure the tables and labs and to check the AI Act dates against sources. The gut calls, the choice of scenario, and the final decisions are my own.*
