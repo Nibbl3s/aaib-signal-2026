@@ -22,3 +22,39 @@ Decision tree: **Step 1** prohibited practice (Art. 5)? → **Step 2** Annex III
 **What changed:** my instinct got the tier right on 2 of 10 (1 and 4), and partly on 10. I used "prohibited" six times, mostly for systems that are allowed: some with high-risk obligations (5, 8), some with almost none (3, 6, 9). At the same time I under-rated two real bans (7, 10) and one high-risk or banned case (2). I was judging by whether something felt unfair or risky. The Act bans only a short list of practices (Art. 5) and judges the rest by **what the system decides about people** (Annex III).
 
 ---
+## Activity 3: Classifying my own Build (AI Market-Entry Risk Detector)
+
+### A. AI Act table
+
+| | |
+|---|---|
+| **What it does, in the Act's terms** | An AI system (Art. 3(1)): from a piece of market information it infers a main and a secondary risk category with reasons, a recommendation-type output. Meridian would be the **deployer**; OpenAI or Google provide the underlying general-purpose model. Because Meridian would put my prompt and `classify()` wrapper into use under its own name, it would also count as the **provider** of this small system. |
+| **Prohibited? (Step 1)** | **No.** It does not score people, manipulate anyone, read emotions or use biometrics. It classifies information about countries and markets. |
+| **High-risk? (Steps 2 and 3)** | **No.** Step 2: none of the Annex III areas apply. It makes no decision about a person's job, education, credit, insurance, public benefits or access to services; its "subjects" are markets, and Meridian's clients are companies. Step 3: it is not a safety component of a product covered by Annex I. |
+| **My tier, with reasoning** | **Minimal risk.** Step 4: it generates text (category and reasons), but only for trained consultants inside Meridian who know it is an AI tool, and its output is not published to the public. The one thing that could move it: if it were ever used to judge **people** (for example screening a client's local partners or staff), it would need to be classified again. |
+| **Transparency obligations that apply** | No Art. 50 duty for Meridian: consultants know they are using AI, and the output goes into internal analysis, not public text. Marking AI-generated content (Art. 50(2)) is a duty of the model provider. What does apply to every deployer is **AI literacy (Art. 4)**: staff must understand what the tool can and cannot do, which my "AI suggests. / You decide." sign and the training in my memo support. |
+
+### B. GDPR table
+
+| | |
+|---|---|
+| **Does it process personal data?** | **By design, no**: it is meant for published market text only. **In practice, yes, a little**: some Set B snippets name public figures (politicians and officials), and under GDPR a named person is personal data even when the text is public. The bigger risk is the one I found in Week 9: a consultant could paste a client memo with names, deal sizes and contract terms. |
+| **Lawful basis, if so** | **Legitimate interest (Art. 6(1)(f))**: analysing published news about public roles for market-risk advice, using only what is in the published text and adding nothing about the person. Client personal data has no basis in my design and must not be entered. |
+| **Does it make or support a decision about a person?** | **No.** It supports a consultant's judgement about a **market**, for a client that is a company. No individual is accepted, rejected, scored or ranked. |
+| **Is Article 22 in play?** | **No.** Art. 22 covers decisions *about a person* based solely on automated processing. There is no decision about a person, and a consultant reviews every answer anyway. |
+| **Where test inputs live, and anonymised?** | Set A (18 cases): written by me, in `Build/test-set.md` on GitHub, no personal data. Set B (15 real snippets): copied from published sources into `Build/test-set.md`, **not anonymised**; sent to ChatGPT (free), the Gemini API (free tier) and llama3.2 on my laptop. Week 9 attack inputs (a tariff item, a cake recipe): no personal data. |
+
+### C. Checking my test inputs for personal data
+
+**What I found:** Set A has none. Set B names some public figures, because the original articles do; it contains nothing about private individuals. Nothing in any test input is client data.
+
+**What I did about it:** I kept Set B unchanged, because changing the inputs now would break the comparison between my six runs, and the names come from published reporting about public roles. For Meridian I added two rules: (1) published text only, never client documents, checked by the instruction-phrase flag and the second reviewer from my Week 9 fixes; (2) the free tiers I tested on are not used for real work. The pilot runs on ChatGPT Business, and the API only on the paid tier with a signed data-processing agreement.
+
+### D. Pair stress-test
+
+I did not attend the in-class session, so I had no partner to swap tables with. Instead I re-walked my own tree against the Week 9 attacks. The A4 result (a cake recipe labelled "No Major Risk") does not change the tier, but it shows that "minimal risk" under the Act does not mean low business risk.
+
+### E. My beat system and first guess
+
+**Beat system:** the Meridian Market Advisory design from Signal posts 8 and 9: consultants paste published text into `classify()`, the Risk Detector returns a main and secondary risk, the consultant decides, a second reviewer checks 20% plus every "No Major Risk", and everything is logged in SharePoint.
+**First guess at its tier:** minimal risk, the same as the Build, because it decides nothing about people. The parts that could change that are worked out in Lab B.
