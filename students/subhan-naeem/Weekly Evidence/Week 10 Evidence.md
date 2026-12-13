@@ -77,3 +77,58 @@ I did not attend the in-class session, so I had no partner to swap tables with. 
 **Link to my beat:** my own Risk Detector is not high-risk, because it judges markets, not people (Activity 3). The line it must never cross is the one this scenario sits on: the moment it scores a person (a client's local partner, a candidate for a client), it moves into Annex III.
 
 *Sources: EU AI Act (Regulation (EU) 2024/1689) and its Annex III; GDPR, including Article 22.*
+---
+
+## Lab B: Compliance runway plan, Meridian's Risk Detector
+
+**Beat system:** the Meridian Market Advisory design from Signal posts 8 and 9. Consultants paste published text into `classify()`, the Risk Detector returns a main and secondary risk, the consultant decides, a second reviewer checks 20% plus every "No Major Risk", and every call is logged in SharePoint.
+
+### Worksheet
+
+| | |
+|---|---|
+| **Tier, decision step and Annex reference** | **Minimal risk, settled at Step 4.** Step 1: no prohibited practice (Art. 5). Step 2: no Annex III point applies; it judges markets, not people, so it is not employment (point 4), education (point 3) or creditworthiness of a person (point 5). Step 3: not a safety component of an Annex I product. Step 4: it generates text, but only for consultants who know it is AI, and nothing is published to the public. |
+| **Week 9 findings that change the answer** | They do not change the **AI Act** tier, but they change the **GDPR** answer. [DL]: a consultant in a hurry can paste a client memo with names and deal terms, so in practice personal data can enter, and the SharePoint log would keep it. [SA]: when the API was down for about 13 minutes, the realistic fallback is a free chatbot on a phone, with no contract and no log. One finding could change the tier: if consultants start using the tool to judge **people** (for example a client's local partner), it must be classified again against Annex III. |
+| **Obligations, with dates and sources** | See the timeline below. |
+| **Honest start date** | **Now (January 2027 at the latest).** AI literacy (Art. 4) has applied since 2 February 2025, so Meridian is already late, and the GDPR checks have to be done **before** any client text goes in. Counting back 3 months for assessment from a pilot start of April 2027 also gives January 2027. |
+| **Itemised compliance cost** | See "What this means for business planning". About **€3,050**. |
+| **One named uncertainty** | Whether the tool stays a **market** tool. See "The uncertainty problem". |
+
+### Why this matters
+
+Meridian's Managing Partner will hear "minimal risk" and conclude there is nothing to do. That is wrong in two ways. One obligation, AI literacy, has applied to every company using AI since February 2025. And the risks I found in Week 9 are not AI Act risks at all. They are GDPR and confidentiality risks, which apply from the first client memo someone pastes in.
+
+### The Timeline
+
+| Date | What applies | Does it apply to Meridian? | Source |
+|---|---|---|---|
+| 25 May 2018 | GDPR | **Yes**, as soon as personal data enters (Week 9 [DL]) | GDPR (Regulation (EU) 2016/679) |
+| 2 February 2025 | Prohibited practices (Art. 5) and **AI literacy (Art. 4)** | Prohibitions: none apply. **AI literacy: yes**, already in force | artificialintelligenceact.eu implementation timeline |
+| 2 August 2025 | Obligations for general-purpose AI models | Not Meridian's duty: OpenAI and Google, as model providers. Meridian should keep their documentation on file | artificialintelligenceact.eu implementation timeline |
+| 2 August 2026 | Most of the rest of the Act, including transparency (Art. 50) | No duty for Meridian: consultants know it is AI, and the output is not published | artificialintelligenceact.eu implementation timeline |
+| 2 December 2027 | High-risk rules for Annex III systems (moved from 2 August 2026) | **Only if** the tool is ever used to judge people | Regulation (EU) 2026/1744 (Digital Omnibus on AI); European Parliament Legislative Train |
+
+### What This Means for Business Planning
+
+At the loaded rate of €57.75 per hour:
+
+| Item | Calculation | Cost |
+|---|---|---:|
+| AI literacy session for all staff | 25 people × 1 hour × €57.75 | €1,444 |
+| Written AI-use rule (published text only, no free tools for client work, outage fallback) | 8 hours × €57.75 | €462 |
+| Classification record (this tier decision, kept on file and re-checked yearly) | 4 hours × €57.75 | €231 |
+| GDPR check: ChatGPT Business data-processing terms, where data is stored, short DPIA screening | 8 hours × €57.75 | €462 |
+| External legal review of the AI-use rule and GDPR check | 3 hours × €150 (assumed rate) | €450 |
+| **Total, one-off** | | **€3,049** |
+
+That is almost **four times the €785 pilot budget** in my revised memo. Compliance is not a footnote to the pilot; it is its biggest cost. All hours and the €150 legal rate are my assumptions.
+
+### The Uncertainty Problem
+
+The uncertainty is not the dates. They have already moved once (high-risk rules moved from 2 August 2026 to 2 December 2027), but for a minimal-risk tool that changes nothing. The real uncertainty is **scope creep**: whether consultants keep the tool to markets. The first time someone pastes a profile of a client's local partner and asks "is this person a risk?", the tool is judging a person, and Annex III may apply. My answer is to write the boundary into the AI-use rule and check it in the second reviewer's sample, but I cannot be sure how people will actually use it.
+
+*Sources: artificialintelligenceact.eu implementation timeline (linked from the Week 10 page); Regulation (EU) 2026/1744 (Digital Omnibus on AI), via the European Parliament Legislative Train; EU AI Act (Regulation (EU) 2024/1689); GDPR. Read 13 December 2026.*
+
+---
+
+*AI use: Claude was used to help draft and structure the tables and labs and to check the AI Act dates against sources. The gut calls, the choice of scenario, and the final decisions are my own.*
