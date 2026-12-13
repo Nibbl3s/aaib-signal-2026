@@ -1,0 +1,443 @@
+<p><a href="https://aaib-signal-2026.vercel.app/posts/tackbruneel-week-10">https://aaib-signal-2026.vercel.app/posts/tackbruneel-week-10</a></p>
+<p>All files are committed in the repo: <a href="https://github.com/Nibbl3s/aaib-signal-2026/tree/main/students/tackbruneel/week-10">week-10/</a>, <a href="https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/tackbruneel/build/log.md">build/log.md</a> ("Regulatory — from Week 10"), <a href="https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/tackbruneel/portfolio/batch-3.md">portfolio/batch-3.md</a>. The Step C fix to my test inputs is a separate commit (<code>2fd0213</code>, "redact client identifiers in test inputs"), so it can be checked apart from this week's work. The evidence follows below. The 6 ECTS extension is not included (4 ECTS track).</p><hr>
+<h1>Week 10: Regulatory reasoning</h1>
+<p><strong>Thor Tack</strong> · Beat: AI Cost Decisions for a One-Person DJ &amp; Events Business · 4 ECTS · 13 Dec 2026</p>
+<p><strong>Attendance, said up front:</strong> I missed the Monday 7 Dec session. There was no pair work and no pair stress-test (Activity 3, Step D). In §2 I ran the stress-test questions on my own reasoning instead, and I've marked that as a self-test.</p>
+<p><strong>How this was made:</strong> my Activity 1 gut calls are my own. I wrote them down on 13 Dec, before I saw the framework or the reveal. Claude then walked the decision tree with me, using the Week 10 page and the Act's articles. I checked every regulatory date against at least one source dated after the Digital Omnibus (§4, "Sources"). My own Build and my beat system are the same tool and the same Thorax Studio design from Weeks 8 and 9, so the security review and this governance review describe one system.</p>
+<table>
+<thead>
+<tr>
+<th>Evidence</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Activities 1 + 2: re-classification table (gut call next to framework call, the step that settled it, what changed) + the gap</td>
+<td>§1</td>
+</tr>
+<tr>
+<td>Activity 3: my Build under the AI Act and under GDPR (two tables), test-input check and fix, self stress-test, beat set-up</td>
+<td>§2</td>
+</tr>
+<tr>
+<td>Lab A: GDPR overlap worksheet, Scenario 8 (credit scoring)</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>Lab B: compliance runway for my beat system (Thorax Studio intake): dates with sources, start date, cost, one uncertainty</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>Capstone Checkpoint 3: evidence check against the seven criteria</td>
+<td>§5</td>
+</tr>
+<tr>
+<td>What I decided</td>
+<td>§6</td>
+</tr>
+<tr>
+<td>Signal post 10</td>
+<td><a href="https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/tackbruneel/posts/week-10.md"><code>../posts/week-10.md</code></a></td>
+</tr>
+<tr>
+<td>Build log: "Regulatory — from Week 10" + the redaction commit</td>
+<td><a href="https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/tackbruneel/build/log.md"><code>../build/log.md</code></a>, <a href="https://github.com/Nibbl3s/aaib-signal-2026/blob/main/students/tackbruneel/build/test-set.md"><code>../build/test-set.md</code></a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>The decision tree I use throughout (from the Week 10 page):</strong> Step 1: prohibited practice (Art. 5), and <em>who</em> the ban applies to? → Step 2: Annex III use? → Step 3: Annex I product (safety component)? → Step 4: does it interact with people, generate content or process personal data? (yes = low-risk with transparency duties, no = minimal).</p>
+<hr />
+<h2>1. Activities 1 + 2: re-classification table</h2>
+<p>The gut column is my own (13 Dec, written before the framework, no searching). V/H/L = prohibited / high-risk / low-risk.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Use case</th>
+<th>Gut call (mine, before the framework)</th>
+<th>Framework call</th>
+<th>Step that settled it (incl. the steps that ruled things out)</th>
+<th>Changed? Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>AI resume screening, bottom 80% auto-rejected</td>
+<td><strong>H</strong>: AI screening CVs for hiring is high-risk</td>
+<td><strong>High-risk (Annex III, point 4: employment, recruitment and filtering of applications)</strong></td>
+<td>S1: no ban. It ranks on "fit" from CVs, not emotions, biometrics or social behaviour. S2: yes, recruitment → stop</td>
+<td><strong>Tier: no.</strong> What the gut missed: auto-rejecting 80% with no human is also a solely automated decision under <strong>GDPR Art. 22</strong>, so it breaks two laws, not one. My Week 2 framework had already called CV <em>ranking</em> "AI-incompatible" for the 490 nobody reads.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Live facial recognition at a stadium against a ban list</td>
+<td><strong>H</strong>, "with certain exceptions"</td>
+<td><strong>High-risk (Annex III, point 1(a): remote biometric identification)</strong> + GDPR Art. 9</td>
+<td>S1: the real-time remote biometric ID ban (Art. 5(1)(h)) only covers use <strong>"for the purpose of law enforcement"</strong> in public spaces. A private stadium operator isn't law enforcement, so it isn't banned. S2: remote biometric identification → stop</td>
+<td><strong>Tier: no. Reason: yes.</strong> My "exceptions" were the wrong ones. I was thinking of the narrow exceptions <em>inside</em> the police ban (serious crime, a judge's authorisation). What actually keeps this out of Art. 5 is <em>who</em> runs it. The same cameras run by the police would be prohibited. And the harder problem for a private operator is GDPR Art. 9: biometric data needs explicit consent or another narrow condition, and buying a ticket isn't one.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Customer service chatbot (returns, shipping)</td>
+<td><strong>L</strong>: an ordinary chatbot</td>
+<td><strong>Low-risk + transparency (Art. 50(1))</strong></td>
+<td>S1: no. S2: no Annex III area, because it decides nobody's access to work, credit, education or services. S3: no product. S4: it talks to people → it must say it's an AI</td>
+<td><strong>No.</strong> Sharpened: low-risk still has a duty. A bot that doesn't say it's a bot breaks Art. 50(1). It would become high-risk if the same bot decided, say, who gets pay-later credit (Annex III 5(b)).</td>
+</tr>
+<tr>
+<td>4</td>
+<td>"Social responsibility score" from social media → loan rate</td>
+<td><strong>V</strong>: social scoring that affects a loan is prohibited</td>
+<td><strong>Prohibited (Art. 5(1)(c) social scoring)</strong></td>
+<td>S1: yes. It scores people on social behaviour from an unrelated context (posts, reviews) and treats them worse for it (a higher rate) → stop. It also touches credit (Annex III), but the ban comes first</td>
+<td><strong>No.</strong> Sharpened: what makes it banned is <strong>where the data comes from</strong>, not the technique. The same bank scoring income and repayment history is Scenario 8: high-risk, but allowed.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>AI scores personal statements, decides who gets an interview</td>
+<td><strong>H</strong>: AI selecting students for admission</td>
+<td><strong>High-risk (Annex III, point 3: access/admission to education)</strong></td>
+<td>S1: no ban. Statements are text, so no emotion recognition from biometrics. S2: admission → stop</td>
+<td><strong>No.</strong> Plus: the score decides who goes forward, so Art. 22 and a human review are in play here too.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Spam filter</td>
+<td><strong>L</strong>: an ordinary spam filter</td>
+<td><strong>Low-risk</strong></td>
+<td>S1–S3: no. S4: it processes personal data (e-mails), so it's low-risk on the course tree. In practice it carries almost no AI Act duty</td>
+<td><strong>No.</strong></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Cameras read employees' emotions for performance reviews</td>
+<td><strong>V</strong>: emotion recognition at work is prohibited, except for medical or safety reasons</td>
+<td><strong>Prohibited (Art. 5(1)(f))</strong></td>
+<td>S1: yes. It infers emotions from biometric data (faces) in the workplace → stop. The medical/safety carve-out doesn't cover performance reviews</td>
+<td><strong>No.</strong> My exception was the real one. Art. 5(1)(f) does exempt medical or safety reasons (e.g. a fatigue check for a driver), but "engagement" for an appraisal is neither.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>AI creditworthiness → mortgage yes/no and rate</td>
+<td><strong>H</strong>: assessing creditworthiness is high-risk</td>
+<td><strong>High-risk (Annex III, point 5(b))</strong></td>
+<td>S1: no. Income, credit history and financial behaviour are financial data, not social scoring. S2: creditworthiness → stop</td>
+<td><strong>No.</strong> This is the pair to #4: same bank, same loan, a different data source, a different tier.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>AI translation of internal HR documents, human reviews all</td>
+<td><strong>L</strong>: translation with a human check</td>
+<td><strong>Low-risk</strong></td>
+<td>S1: no. S2: "HR" is in the description, but Annex III employment covers <em>decisions about workers</em>, and translating a document decides nothing about anyone. S3: no. S4: it generates content → low-risk, and a human reviews before publication</td>
+<td><strong>No.</strong> Sharpened: the word "HR" tempts you towards Annex III, but the use decides the tier, not the department.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Store cameras infer ethnicity and age → targeted ads</td>
+<td><strong>V</strong>: categorising people by ethnicity with biometric data is prohibited</td>
+<td><strong>Prohibited (Art. 5(1)(g) biometric categorisation inferring race/ethnicity)</strong></td>
+<td>S1: yes → stop. <em>Who:</em> unlike #2, this ban isn't scoped to law enforcement, so a retailer is caught</td>
+<td><strong>No.</strong> The contrast with #2 is the lesson: one ban covers everyone, the other covers only the police.</td>
+</tr>
+</tbody>
+</table>
+<h3>The gap (one line each)</h3>
+<ul>
+<li><strong>Changes:</strong> 0 of 10 tiers changed. Reasons sharpened on #2 (who the ban applies to), #4 vs #8 (the data source decides) and #9 (the department label doesn't decide).</li>
+<li><strong>Which tier did my gut get wrong most?</strong> None on the tier. 10/10 is less impressive than it sounds, though: #4, #7 and #10 are almost word for word on the banned list. The real test was #2, and there my tier was right for the wrong reason.</li>
+<li><strong>Under- or over-classified?</strong> Neither in the ten scenarios. I <em>did</em> over-classify my own system: my gut said high-risk, and the tree says minimal risk (§2, §4). Over-classifying costs paperwork, under-classifying costs fines, and with my own tool my gut went the expensive-paperwork way.</li>
+<li><strong>Scenario 2:</strong> I didn't reach for "prohibited", but I'd have defended "high-risk" with the wrong argument. The words that settle it: <em>"for the purpose of law enforcement"</em> (Art. 5(1)(h)).</li>
+</ul>
+<hr />
+<h2>2. Activity 3: my Build, classified</h2>
+<p><strong>The Build:</strong> one prompt that reads one booking inquiry for my DJ business (form answer or e-mail, mostly Dutch) and returns 10 booking fields plus what I still have to ask before I can quote. It was tested on Claude Haiku 4.5, Gemini 3.1 Flash-Lite (Week 6) and Llama 3.2 3B on my laptop (Week 7). Latest result: 25/40 fully correct, gear error 3/40 (Run 3, <code>../build/log.md</code>).</p>
+<p><strong>Who is who under the Act:</strong> Anthropic, Google and Meta are the <strong>GPAI model providers</strong>. I'm the <strong>deployer</strong>, because I'd use it professionally for my business. Since I'd also build it into my own Apps Script under my own name, I'm technically the <strong>provider of the AI system</strong> too. At this tier that adds almost nothing, but it means nobody else holds the paperwork.</p>
+<h3>Step A: the AI Act table</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>What it does, in the Act's language</strong></td>
+<td>An AI system built on a general-purpose model. It extracts structured information from text that prospective clients send me and flags what's missing. The output goes only to me (the deployer), who uses it to prepare a quote. It doesn't talk to the client, doesn't publish anything and decides nothing about a person.</td>
+</tr>
+<tr>
+<td><strong>Prohibited? Why or why not</strong></td>
+<td><strong>No</strong>, step by step. Social scoring: it scores <em>events</em> (date, venue, gear), not people's behaviour or traits. Emotion recognition / biometric categorisation: text only, no biometric data. Manipulation / exploiting vulnerability: it never addresses the client. Facial scraping, predictive policing, intimate imagery: not applicable. <em>Who:</em> these bans apply to any provider or deployer, so no actor exemption rescues me, but none of them is triggered.</td>
+</tr>
+<tr>
+<td><strong>High-risk? Annex III category, or why none applies</strong></td>
+<td><strong>No.</strong> Point 4 (employment): clients hire <em>me</em>, the tool selects no workers. Point 5 (essential services): a DJ quote isn't credit, insurance, public benefits or emergency triage. Point 1 (biometrics): no biometric data. Points 2, 3, 6–8 (infrastructure, education, law enforcement, migration, justice): not applicable. <strong>Annex I (Step 3):</strong> not a safety component of a regulated product.</td>
+</tr>
+<tr>
+<td><strong>My tier, with the reasoning</strong></td>
+<td><strong>Minimal risk</strong> under the Act's actual articles (on the course tree, "low-risk" at Step 4 because it processes personal data). The only AI Act duty that clearly applies to me is <strong>Art. 4 AI literacy</strong>: since the Omnibus, deployers have to <em>take measures</em> for the AI literacy of the people operating the system, which here is me.</td>
+</tr>
+<tr>
+<td><strong>Transparency obligations that apply</strong></td>
+<td><strong>None today.</strong> Art. 50(1) (tell people they're dealing with an AI) applies to systems that <em>interact directly</em> with people, and only I see the output. Art. 50(2) (marking synthetic content) is for content generated for others, and mine is JSON for me. This changes the moment any of it reaches the client without me in between (§4).</td>
+</tr>
+</tbody>
+</table>
+<h3>Step B: GDPR, separately</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Does it process personal data?</strong></td>
+<td><strong>Yes.</strong> Private clients' names, e-mails, phone numbers, home addresses and family events (a named teenager's sweet 16 with its date and venue, a couple's wedding date). Company inquiries carry a contact person. Normally no special-category data (Art. 9), but sweet 16 and 18 parties mean minors' data comes in.</td>
+</tr>
+<tr>
+<td><strong>If yes: lawful basis</strong></td>
+<td><strong>Live use</strong> (reading an inquiry to answer it): Art. 6(1)(b), steps taken at the client's request before a contract. That's the strongest basis I have, and it doesn't need consent. <strong>Test use</strong> (re-using real inquiries to test the tool, and publishing them in a public repo): a different purpose, so at best Art. 6(1)(f) legitimate interest, after the Art. 6(4) compatibility test. Testing a tool I'd use on the same kind of data is close to the original purpose, but <strong>publishing it is not necessary for that purpose</strong>. That's why the test set has to be stripped further than "names removed" (Step C). My booking form existed long before the Build, so its privacy text can't mention AI processing or testing.</td>
+</tr>
+<tr>
+<td><strong>Does it make or support a decision about a person?</strong></td>
+<td>It <em>supports</em> my decision to quote, and the price comes from my own table in code. The decision is about an event (which gear, which hours), not about the person's rights or access to anything.</td>
+</tr>
+<tr>
+<td><strong>Article 22 in play?</strong></td>
+<td><strong>No.</strong> Not solely automated: I read and send every quote myself. And a DJ quote has no legal or "similarly significant" effect on the client. It would get closer if I let the system auto-decline dates or auto-send prices, but even then a quote is an offer the client can ignore.</td>
+</tr>
+<tr>
+<td><strong>Where do the test inputs live, and did I anonymise them?</strong></td>
+<td>In the <strong>public</strong> shared class repo on GitHub: <code>../build/test-set.md</code>, with copies in <code>../build/run3/inputs/</code> and the raw Week 6 API file. They were also sent to Anthropic (Haiku runs), to Google (two Gemini API calls in Week 6) and to my own laptop (Llama, nothing leaves). Names, e-mails and phone numbers were removed in Week 2. <strong>But that turned out to be pseudonymised, not anonymous.</strong> See Step C.</td>
+</tr>
+</tbody>
+</table>
+<h3>Step C: checking my own test inputs, and what I did</h3>
+<p>I searched every file in my folder, including the git history, for names, e-mail addresses and phone numbers: none. Then I read all 20 inputs as a neighbour from Izegem would:</p>
+<table>
+<thead>
+<tr>
+<th>Found</th>
+<th>Why it's still personal data (or confidential)</th>
+<th>What I did (commit <code>2fd0213</code>, 13 Dec)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T19: a client's family-named company <strong>with its billing address and a VAT line</strong></td>
+<td>A family-named small company can be a sole trader, and then its name and address <em>are</em> a person</td>
+<td>Replaced with <code>[bedrijf]</code> and <code>[facturatieadres]</code></td>
+</tr>
+<tr>
+<td>Client organisation and party names (a hospital department's farewell party, two youth movements, a supermarket, a student presidium, a named fuif)</td>
+<td>Mostly organisations, not people, but together with a date they point to a small group of people. And they're my clients, which I shouldn't publish anyway</td>
+<td>Replaced with labels like <code>[ziekenhuisdienst]</code>, <code>[jeugdbeweging] Izegem</code>, <code>[naam fuif]</code>. <strong>I kept the town</strong> where it was part of a name, because my Build's measured T11 venue error ("Izegem") comes from that very word. Removing it would quietly fix a failure.</td>
+</tr>
+<tr>
+<td>T14: "(van je vader?)"</td>
+<td>Family detail with no test value</td>
+<td>Removed</td>
+</tr>
+<tr>
+<td>Private parties with <strong>date + venue/town</strong> (T07, T10, T13 weddings, T16 sweet 16, T17 sweet 18)</td>
+<td>Date + place + type of party is enough for locals to identify the family. This is the textbook case of pseudonymised data (GDPR Recital 26)</td>
+<td><strong>Kept</strong>, my choice (§6): the date, start/end time and venue are 4 of the 10 fields the Build is scored on. Removing them would kill the test. Documented as residual risk.</td>
+</tr>
+<tr>
+<td>The older versions</td>
+<td>Still in the git history of the shared class repo</td>
+<td>Can't be fixed by me without rewriting a shared repo. Noted in <code>test-set.md</code></td>
+</tr>
+</tbody>
+</table>
+<p>No scored field changed. The redaction is its own commit, separate from this week's work, and it's logged at the top of <code>../build/test-set.md</code>. What I learned: in Week 2 I "anonymised" by removing direct identifiers. Under GDPR that's only pseudonymisation. The test that matters is whether someone who knows the area can recognise the party, not whether the name is gone.</p>
+<h3>Step D: stress-test (self-test, no pair; I missed the session)</h3>
+<table>
+<thead>
+<tr>
+<th>Push question from the page</th>
+<th>My answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Are you sure no step-1 ban applies?"</td>
+<td>Yes. I walked all nine (Step A). The closest is social scoring, and it doesn't apply because the tool rates events, not people.</td>
+</tr>
+<tr>
+<td>"Who does that ban apply to?"</td>
+<td>All nine apply to every provider and deployer, except real-time biometric ID (law enforcement only). So no actor carve-out matters for me in either direction.</td>
+</tr>
+<tr>
+<td>"Does your tool make or support a decision about a person?"</td>
+<td>It supports a decision about an <em>event quote</em>. The honest weak spot: if the gear field is wrong (2/30 in Week 8, 3/40 in Run 3) the client gets a wrong price. That's a contract and reputation problem (Air Canada logic, Week 9), not an AI Act tier.</td>
+</tr>
+</tbody>
+</table>
+<h3>Step E: beat set-up</h3>
+<p>Beat system = my <strong>Thorax Studio intake</strong> from Signal posts 8 and 9: public step form (Firestore), Gmail and my DJ Google Form → Apps Script → Haiku EXTRACT (this Build) + DRAFT → price from my table in code → Gmail draft → I press Send. <strong>My first guess (gut): high-risk.</strong> Worked out in §4.</p>
+<hr />
+<h2>3. Lab A: GDPR overlap worksheet, Scenario 8 (AI credit scoring)</h2>
+<p><em>I asked for the easiest of the three. Claude proposed Scenario 8, because two recent CJEU rulings answer exactly the Article 22 questions, so less of it is guesswork.</em></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>What personal data does it process? Any special category (Art. 9)?</strong></td>
+<td>Identity, income, employment, existing loans, repayment history, account transactions, address. <strong>Not special category by design, but transactions can reveal it</strong>: payments to a union, a political party, a church or a pharmacy. The CJEU (<em>Meta v Bundeskartellamt</em>, C-252/21, 2023) treats data that <em>reveals</em> sensitive information as special category. So either filter those merchant categories out before training, or find an Art. 9 condition, which a bank won't have.</td>
+</tr>
+<tr>
+<td><strong>Lawful basis for the training data, and the documentation that proves it</strong></td>
+<td>The training data is <em>past</em> customers' loan files, collected to decide <em>their</em> loans. Training a new model is a new purpose. The realistic basis is <strong>legitimate interest (Art. 6(1)(f))</strong> plus the <strong>Art. 6(4) compatibility test</strong>: credit risk is close to the original purpose and customers can expect it, with pseudonymisation and minimisation as safeguards. "Legal obligation" (the bank must assess creditworthiness under consumer credit law) covers <em>doing</em> the assessment, not training a model. <strong>Documentation:</strong> a Legitimate Interest Assessment, a <strong>DPIA</strong> (Art. 35: mandatory, because this is systematic scoring with significant effects), the record of processing (Art. 30), a data lineage sheet for the training set (which files, which period, what was dropped), and, under the AI Act, the Art. 10 data-governance file for high-risk training data (representativeness, bias examination).</td>
+</tr>
+<tr>
+<td><strong>Art. 22: solely automated with a significant effect? What must the company offer?</strong></td>
+<td><strong>Yes</strong>, as the scenario is written: "the AI output determines" the mortgage and its rate. A mortgage refusal is a significant effect. The CJEU's <em>SCHUFA</em> ruling (C-634/21, Dec 2023) says even a score produced by someone else counts as an automated decision when it plays a determining role. So the bank needs an Art. 22(2) ground (necessary for the contract, or explicit consent) and must offer <strong>human intervention, the right to give its view and the right to contest</strong>. It also owes <strong>meaningful information about the logic involved</strong> (Art. 13–15). <em>Dun &amp; Bradstreet Austria</em> (C-203/22, Feb 2025) says that means an explanation the person can actually understand, not the formula.</td>
+</tr>
+<tr>
+<td><strong>The hardest data subject right for this system, and why</strong></td>
+<td><strong>Rectification.</strong> If a repayment was wrongly recorded as missed, the person was refused on wrong data, <em>and</em> the model learned from a wrong label. Correcting the record fixes the next decision, not the past one and not the model. Erasure is easier here than it looks, because the bank has to keep loan files for legal reasons (Art. 17(3)(b)), so most live-customer erasure requests can lawfully be partly refused. A wrong fact can't be refused.</td>
+</tr>
+<tr>
+<td><strong>My erasure plan: one person asks to be deleted from the training data</strong></td>
+<td>1. <strong>Keep the training set keyed</strong> (customer ID → rows, versioned), so one person can be found in minutes. 2. Within one month (Art. 12(3)): delete them from the training set and every copy, except the parts the bank must legally keep (refuse those under Art. 17(3)(b) and say so in writing). 3. <strong>Don't "un-train" per request:</strong> retrain on a fixed schedule (e.g. quarterly) from the cleaned set, and tell the person when their influence will be gone. 4. Test that the model doesn't memorise individuals (it shouldn't, as a tabular scoring model), so the weights themselves hold no retrievable personal data in the meantime. 5. Log the request and the retrain date. Cost driver: the scheduled retrain is planned anyway, so erasure becomes a data-pipeline job, not a model job.</td>
+</tr>
+<tr>
+<td><strong>Where the AI Act and GDPR stack (met twice vs once)</strong></td>
+<td><strong>Met twice, by one well-designed step:</strong> the human review. AI Act Art. 14 (oversight designed in) + Art. 26 (deployer uses it) and GDPR Art. 22(3) (human intervention on request) can be the same credit officer with real authority to overrule, but it has to be documented for both. <strong>Transparency, twice:</strong> GDPR Art. 13–15 plus AI Act Art. 26(11) and Art. 86 (explanation of high-risk decisions). <strong>Assessment, twice but linked:</strong> the DPIA (GDPR) and the <strong>Fundamental Rights Impact Assessment</strong> (AI Act Art. 27, required for deployers of credit-scoring systems), which can build on the DPIA. <strong>Only once:</strong> the conformity assessment and EU registration (AI Act only, deadline 2 Dec 2027) and the lawful basis for training (GDPR only, which applies today).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>4. Lab B: compliance runway for my beat system (Thorax Studio intake)</h2>
+<p>The system isn't live. My Week 8 decision was to build it only once the studio gets <strong>15 inquiries a month</strong> (now about 7). So this is the runway for the day I build it, plus what already applies today.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tier, with the step and Annex reference that settled it</strong></td>
+<td><strong>Minimal risk</strong> (course tree: low-risk at Step 4). <strong>Step 1:</strong> no Art. 5 practice. It reads text and drafts replies, and scores, categorises or manipulates no one. The bans apply to every deployer and none is triggered. <strong>Step 2: no Annex III point applies.</strong> Point 4 (employment) no, the clients hire me. Point 5 (essential private services: credit, life/health insurance) no, a DJ set or a website isn't essential and nobody's creditworthiness is assessed. Point 1 (biometrics) no, text only. <strong>Step 3:</strong> no Annex I product. <strong>Step 4:</strong> it processes personal data and generates text (draft replies), but the drafts reach the client only after I've read and sent them myself, so <strong>Art. 50(1) is not triggered</strong>. <strong>My gut said high-risk</strong> because it touches clients and money. The tree says the price comes from my own table in code and nothing decides anyone's access to anything.</td>
+</tr>
+<tr>
+<td><strong>Which Week 9 findings change the answer or the priorities?</strong></td>
+<td><strong>The tier: none.</strong> Injection (T1) and the confidently wrong draft (T6) are accuracy and contract problems. Accuracy and robustness duties (Art. 15) only bind high-risk systems. <strong>The order: a lot.</strong> In Week 9, data to the provider (T3) and the log sheet (T4) scored "Medium" because no attacker needs them. Under GDPR they're <strong>duties that apply today</strong>: a processor contract (Art. 28), a lawful transfer to the US (Art. 44–46) and a retention limit (Art. 5(1)(e)). Shadow AI (T5), me pasting a client's WhatsApp into a free chatbot, is the worst one legally: client data handed to a provider with no contract, under consumer terms. <strong>New fix order: T5 → T3 → T4 → T1 → T6.</strong> In Week 9 it was T5 → T1 → T6, so security and law agree on T5 and disagree on the rest.</td>
+</tr>
+<tr>
+<td><strong>Obligations, each with its date and source</strong></td>
+<td><strong>Art. 5 bans + Art. 4 AI literacy:</strong> since <strong>2 Feb 2025</strong>. Not moved by the Omnibus. For a one-person studio, literacy means a short note on how I use and check the tool (the Week 8 runbook). Since the Omnibus it's a duty to <em>take measures</em>, not to guarantee a level [1][3]. <strong>Art. 50 transparency:</strong> applies since <strong>2 Aug 2026</strong>, and the grace period ended on <strong>2 Dec 2026</strong> [W10]. Not triggered while I send every mail myself. <strong>Annex III high-risk:</strong> <strong>2 Dec 2027</strong> (moved from 2 Aug 2026 by Regulation (EU) 2026/1744, OJ 24 Jul 2026, in force 27 Jul 2026) [1][2]. Not applicable. <strong>Annex I:</strong> <strong>2 Aug 2028</strong> [1]. Not applicable. <strong>GDPR</strong> (Regulation (EU) 2016/679): applies since <strong>25 May 2018</strong>, enforced in Belgium by the Gegevensbeschermingsautoriteit. Privacy notice on my forms (Art. 13), processor contracts (Art. 28), transfers (Art. 44–46), retention (Art. 5(1)(e)), security of the log sheet (Art. 32). <strong>Fines so far:</strong> I found no AI Act fine anywhere as of 13 Dec 2026. Enforcement started on 2 Aug 2026, and the first AI Office actions were information requests to model providers [4].</td>
+</tr>
+<tr>
+<td><strong>My honest start date</strong></td>
+<td>The 3–6 month conformity runway doesn't apply: there's no high-risk deadline to count back from. <strong>But the GDPR deadline isn't in 2027, it's day one</strong>: the first real inquiry that goes through the system. Counting back: the compliance tasks below are about 1.5 days of work, so they go <strong>first in the build</strong>, at least a week before go-live. My Week 8 table puts 15 inquiries a month at roughly Month 6, which means ≈ <strong>June 2027</strong> if the pipeline grows as planned. <strong>One item can't wait for the build: T5 shadow AI already happens without the system.</strong> Its honest start date is <strong>now</strong> (Dec 2026), and it's already late.</td>
+</tr>
+<tr>
+<td><strong>Rough compliance cost, line by line (my time at €60/h)</strong></td>
+<td><strong>Assessment:</strong> this classification, done in coursework: €0 extra. <strong>Documentation:</strong> privacy notice for the step form, the DJ form and djthorax.com, naming the AI provider as a processor (1.5 h = €90). One-page record of processing (1 h = €60). AI-literacy note added to the Week 8 runbook (0.5 h = €30). <strong>Oversight design:</strong> already in the design (Gmail draft, I press Send) plus the Week 9 tick-box check: €0 extra for compliance. <strong>Data audit:</strong> test-set redaction, done 13 Dec (1 h = €60). Strip phone and e-mail before the API call (1 h = €60, = Week 9 fix T3). Auto-delete log rows after 90 days (1 h = €60, = Week 9 fix T4). <strong>Provider contracts:</strong> check that Anthropic's commercial terms include a DPA and see what transfer basis they use, and the same for the Google services the flow runs on (1 h = €60). <strong>Shadow-AI path</strong> (Week 9 fix T5, also a GDPR fix): 2 h = €120. <strong>Legal review:</strong> optional, one hour with a lawyer or my business organisation's helpdesk, €0–200 cash. <strong>Total ≈ 9 h ≈ €540 of my time + €0–200 cash</strong>, of which 4 h (€240) were already in my Week 9 security budget. For comparison, the week page's high-risk example is €95–240K. Getting Step 2 right is the difference between ≈ €0.5–0.7K and that. Added to the 24 h Week 8 build, this breaks my 25-hour Year 1 cap, which is one more reason to keep the 15-a-month gate.</td>
+</tr>
+<tr>
+<td><strong>One named uncertainty, and how I'd plan around it</strong></td>
+<td><strong>Does an AI-drafted e-mail that I review and send count as an AI system "interacting directly" with a person (Art. 50(1))?</strong> My reading is no: the client deals with me, and I'm the one who writes and sends. The Commission's Art. 50 guidance is what will settle it. <strong>Plan:</strong> keep a one-line disclosure ("drafted with AI help, checked and sent by Thor") as a switch in config, off by default (0.5 h). If the guidance says yes, I turn it on that day, and that's the only change. This matters because of my decision in §6: I don't want to disclose voluntarily, so I need to know quickly when I must. The second thing that would flip this: <strong>auto-send.</strong> The moment a draft goes out without me, Art. 50(1) clearly applies, and Art. 22 starts to matter.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sources</strong> (all read 13 Dec 2026):</p>
+<ul>
+<li>[1] White &amp; Case, "EU AI Omnibus enters into force, amending the AI Act": <a href="https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act">https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act</a>. Also Lewis Silkin, "The Digital Omnibus on AI enters into force today" (27 Jul 2026): <a href="https://www.lewissilkin.com/insights/2026/07/27/the-digital-omnibus-on-ai-enters-into-force-today-102nedo">https://www.lewissilkin.com/insights/2026/07/27/the-digital-omnibus-on-ai-enters-into-force-today-102nedo</a></li>
+<li>[2] European Parliament Legislative Train, "Digital Omnibus on AI": <a href="https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai">https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai</a></li>
+<li>[3] Pinsent Masons, "AI omnibus for businesses": <a href="https://www.pinsentmasons.com/out-law/analysis/ai-omnibus-for-businesses">https://www.pinsentmasons.com/out-law/analysis/ai-omnibus-for-businesses</a> (Art. 4 wording after the Omnibus; I didn't read the Official Journal text itself)</li>
+<li>[4] Help Net Security, "EU begins enforcing AI Act" (4 Aug 2026): <a href="https://www.helpnetsecurity.com/2026/08/04/eu-ai-act-enforcement/">https://www.helpnetsecurity.com/2026/08/04/eu-ai-act-enforcement/</a> and Matheson, "The European Commission's first use of AI Act enforcement powers": <a href="https://www.matheson.com/insights/the-european-commissions-first-use-of-ai-act-enforcement-powers/">https://www.matheson.com/insights/the-european-commissions-first-use-of-ai-act-enforcement-powers/</a></li>
+<li>[W10] The Week 10 page, timeline table (Art. 50 grace period end, 2 Dec 2026). Not independently checked.</li>
+</ul>
+<hr />
+<h2>5. Capstone Checkpoint 3: evidence check</h2>
+<p>My capstone memo: should DJ Thorax / Thorax Studio put AI on the inquiry → quote path? Direction so far: <strong>don't invest yet</strong> (gate: 15 inquiries a month).</p>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Weight</th>
+<th>Evidence I have (citable)</th>
+<th>The gap</th>
+<th>My light</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Value reasoning</td>
+<td>20%</td>
+<td>Week 4 value model: at 2.9 DJ inquiries a month the tool saves at most <strong>€87.50/year</strong>, and one gear miss costs <strong>€300</strong>. It's only safe below a 0.8% dangerous error rate. Week 8 gate: payback 30 months at 7 inquiries/month, 14 at 15. The "no AI" option (form + price table) is analysed and currently wins.</td>
+<td><strong>The weakest number, 7.5 min per inquiry, is still an estimate.</strong> Lennart asked me to time my next 5 inquiries, and I haven't. The €300 miss cost is also an estimate.</td>
+<td>🟡</td>
+</tr>
+<tr>
+<td>Modality fit</td>
+<td>15%</td>
+<td>Week 2 framework (extraction vs ranking vs a trained classifier). Week 4: gen-AI only for <em>reading free text</em>, never for gear or price, which stay fixed form fields + a table in code. Week 7/8: Haiku 22/30 vs Llama 3.2 3B 3/30 on the same prompt.</td>
+<td>No written comparison against a rules-only parser (regex on the form fields) with numbers. That's the obvious non-AI alternative for the form half of my inputs.</td>
+<td>🟡</td>
+</tr>
+<tr>
+<td>Cost awareness</td>
+<td>15%</td>
+<td>Measured tokens: Week 6 (T03 644/151, T09 949/157), Run 3 v2 1,349 in / 153 out ≈ <strong>$0.0021 per call</strong>. Week 8: <strong>€0.0047 per inquiry</strong>, Month 1/6/12 table, <strong>€5.14 per correctly handled inquiry</strong>, of which €0.005 is the model. Providers compared (Haiku / Gemini / Llama). Hidden costs: review time, error cost, and now <strong>compliance ≈ €540</strong> (§4).</td>
+<td>No 100× point (only 1×, ~2×, ~4×). Prices were read on 19 Nov and should be rechecked before the memo.</td>
+<td>🟢</td>
+</tr>
+<tr>
+<td>Security review</td>
+<td>15%</td>
+<td>Week 9 §4.6: six surfaces on my own design, scored, top three costed (≈ 6 h). Build attacks: form-remark injection moved the gear field on Llama <strong>2/2</strong>, Haiku 0/2 (but through a harness). First fix: a code tick-box check.</td>
+<td>Haiku's 0/2 isn't measured on the raw API yet, and my production design calls the raw API.</td>
+<td>🟡</td>
+</tr>
+<tr>
+<td>Governance assessment</td>
+<td>15%</td>
+<td>This document: tier walked step by step (minimal risk, no Annex III point), GDPR basis per purpose, Art. 22 ruled out with the reason, runway with sourced dates, <strong>≈ €540</strong>, one named uncertainty (Art. 50(1)), and my own test-set leak found and fixed (commit <code>2fd0213</code>).</td>
+<td>Provider DPA and transfer basis not checked yet. Privacy notice not written.</td>
+<td>🟢</td>
+</tr>
+<tr>
+<td>Integration fit</td>
+<td>10%</td>
+<td>Week 8 design: Apps Script on Firestore + Gmail + Google Form I already run, a <strong>connect</strong> decision (one function, provider in config), 16 h build, manual fallback, €300 / 25 h budget. Week 7 lock-in scan.</td>
+<td>WhatsApp (where most DJ inquiries arrive) is still manual. Week 9's share-sheet idea isn't designed. The new hour total breaks my 25 h cap, which needs a sentence in the memo.</td>
+<td>🟡</td>
+</tr>
+<tr>
+<td>Discovery strategy</td>
+<td>10%</td>
+<td>Week 5 GEO audit: DJ Thorax was named in <strong>0 of 2</strong> live AI-assistant runs for a wedding DJ near Izegem (2 competitors named in run B). Third-party mention density 0.</td>
+<td>Not yet tied to the memo's recommendation (if AI assistants don't find me, inquiry volume, my gate, grows more slowly). No re-run since 23 Oct.</td>
+<td>🔴</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reading my own table:</strong> no empty rows. Security and governance are the fullest, as the page says they should be. The two most expensive gaps are <strong>discovery</strong> (10%, weakest) and <strong>the untimed 7.5 minutes</strong> (it carries the value row, worth 20%). Both are cheap to fix before Week 12: time 5 inquiries, re-run the Week 5 query.</p>
+<hr />
+<h2>6. What I decided</h2>
+<p><em>My decisions, given in Dutch on 13 Dec and translated. The questions and options were drafted by Claude; the answers are mine.</em></p>
+<ol>
+<li><strong>My gut calls in §1 are my own,</strong> written before I saw the framework or the key. Ten out of ten tiers matched. My reason on Scenario 2 didn't: I said "high-risk, with certain exceptions", and the reason it isn't prohibited is who runs it, not an exception.</li>
+<li><strong>The test set: I chose to strip everything the test doesn't need and keep the dates and venues.</strong> Organisation names, party names, the billing address and the family remark are gone. The dates and venues stay because the Build is scored on them. The old versions stay in the shared repo's history, and I say so openly rather than pretend it's clean.</li>
+<li><strong>My first guess for my own system was high-risk.</strong> The decision tree overruled my gut: minimal risk, with GDPR as the real work. I'm keeping the tree's answer.</li>
+<li><strong>I won't tell clients that AI helped draft my quote mails, because people in business like contact with a real person, not with AI.</strong> Legally that's allowed only because I read and send every mail myself (Art. 50(1) isn't triggered). So the human check isn't optional for me: it's what makes not disclosing lawful. If guidance or auto-sending changes that, the disclosure line goes on (§4).</li>
+<li><strong>Lab A: I asked for the easiest scenario.</strong> The choice of Scenario 8 was Claude's suggestion, not mine.</li>
+</ol>
+<hr />
+<p><em>AI use: Claude did the plumbing (searching my repo and its git history for personal data, the redaction script, checking the dates against sources) and drafted this document from the Week 10 page, my Build files and my Week 8 and 9 work. The gut calls, the test-set choice, the first guess for my beat and the no-disclosure decision are mine (§6). The framework column, Lab A, the runway table and the evidence table were drafted with Claude against the decision tree; I reviewed them before submitting. Legal references are to the AI Act (Regulation (EU) 2024/1689 as amended by 2026/1744) and the GDPR. I'm not a lawyer, and nothing here is legal advice.</em></p>
