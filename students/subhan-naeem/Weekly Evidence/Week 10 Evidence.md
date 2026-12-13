@@ -1,4 +1,4 @@
-# Week 10 — Regulatory reasoning
+# Week 10  Regulatory reasoning
 
 **Beat:** AI in Business Consulting · **Author:** Subhan Naeem
 
