@@ -223,6 +223,7 @@ The pilot must document actual costs, times, error types and correction effort b
 **Also updated (not from the peer review):** the 16.7% failure assumption is replaced by the range measured on 15 real snippets (Set B), and the memo now recommends Prompt v2.
 
 *AI use: Claude (Anthropic) recalculated the revised figures from my test results and drafted the revised text in response to Max's comments. Claude proposed the 20% review sample and 5 minutes per check, and found the ChatGPT Business price on OpenAI's help centre. I chose the pilot size (3 consultants), the recommendation of Prompt v2 with human checking, and which of Max's comments to act on (all six).*
+
 ---
 
 # Capstone Checkpoint 1 — Scenario Lock
@@ -333,3 +334,8 @@ A limited pilot should measure actual manual and AI-assisted times, workload, er
 ### Conclusion
 
 Under the stated assumptions, the tool appears financially promising, even with 50% lower benefits. However, actual time savings, workload and real-world error rates remain unverified. A pilot with human oversight and failure tracking is recommended before relying on the tool for client-facing market-entry decisions.
+
+
+---
+
+*AI use (original memo, scenario lock and benefit table, October 2026): I used ChatGPT and Claude to help structure these sections, check the addition and multiplication and improve the wording. The assumptions, the figures and the pilot recommendations are completely mine.

@@ -1,5 +1,7 @@
 # Test set — inputs + expected answers (Week 2)
 
+> **Data protection check (Week 10, 7 Dec 2026):** this file contains health data (injuries) of real, named athletes, which is special category data under GDPR Art 9. All of it comes from public news; the repo holds only links, short quotes and expected answers, never full article texts, private sources or medical notes. Names are kept because the links identify the players anyway, so pseudonymising would not anonymise. No new personal data will be added beyond what the article states.
+
 Expected answers were written **before** running the tool.
 Full article texts are kept offline; each input links to the source and quotes the key sentences.
 

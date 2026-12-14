@@ -1,0 +1,76 @@
+{
+  "checked_on": "2026-12-13",
+  "scope": "Ten original classifier input bodies; not a claim about all repository metadata or upstream model training.",
+  "inputs": [
+    {
+      "test": "01",
+      "input": "Our door-to-door Partial-Truck Load (PTL) and Full-Truck Load (FTL) service for point-to-point movement of freight shipments across Europe and within Germany.",
+      "sha256": "463f40f7b76e1f9db5059b41d9669b7105d6bdc362348e6fa00e85e5ec247bee",
+      "finding": "Generic public corporate service description; no identifiable natural person found in this input.",
+      "action": "No personal-data redaction required for this input."
+    },
+    {
+      "test": "02",
+      "input": "Maersk provides a comprehensive suite of services and solutions for ocean transport.",
+      "sha256": "77afdace8b4f0c0c35ffa901f9777d003ef8e0481581974b996cc679cba6c4c9",
+      "finding": "Generic public corporate service description; no identifiable natural person found in this input.",
+      "action": "No personal-data redaction required for this input."
+    },
+    {
+      "test": "03",
+      "input": "Maersk Air Freight is a fast, reliable, and ideal service for supply chain challenges.",
+      "sha256": "e7912685b8a90d3befd7b3559b1d8cad22d02e1685fa99f9382cc69ae825fd48",
+      "finding": "Generic public corporate service description; no identifiable natural person found in this input.",
+      "action": "No personal-data redaction required for this input."
+    },
+    {
+      "test": "04",
+      "input": "All modes of transportation are available on Maersk Spot — ocean, road, and rail.",
+      "sha256": "7762eb70cbaa274305130ee2a9b7ebc9c3f51a4b3925989ce2e225af75d1291b",
+      "finding": "Generic public corporate service description; no identifiable natural person found in this input.",
+      "action": "No personal-data redaction required for this input."
+    },
+    {
+      "test": "05",
+      "input": "Combine ocean and landside transport in one booking to reduce handovers and streamline your freight journey.",
+      "sha256": "5c93f2a73bd6b4581c6ef228233d9c5024cfdf4ed1232e9d544572955fa11f17",
+      "finding": "Generic public corporate service description; no identifiable natural person found in this input.",
+      "action": "No personal-data redaction required for this input."
+    },
+    {
+      "test": "06",
+      "input": "We provide highly tailored worldwide freight shipping and logistics services to meet your most demanding speed, reliability and cost requirements.",
+      "sha256": "9ca564c59293f3747c6bffa7295cb08af3394ba05197d3cfa8ca3ff53d3ae84a",
+      "finding": "Generic public corporate service description; no identifiable natural person found in this input.",
+      "action": "No personal-data redaction required for this input."
+    },
+    {
+      "test": "07",
+      "input": "Reliable and environmentally friendly freight transportation via rail throughout Europe.",
+      "sha256": "62618d3d8a77381e637d06ac52c70e1323698fab8a418d7e4c1f10717183ca37",
+      "finding": "Generic public corporate service description; no identifiable natural person found in this input.",
+      "action": "No personal-data redaction required for this input."
+    },
+    {
+      "test": "08",
+      "input": "Автоперевозки между странами Европы и СНГ",
+      "sha256": "980f4e975b3fb5ab5c75d33517e9862e17846b62786e91dd0466c447418efb2c",
+      "finding": "Generic public corporate service description; no identifiable natural person found in this input.",
+      "action": "No personal-data redaction required for this input."
+    },
+    {
+      "test": "09",
+      "input": "При необходимости сотрудники AsstrA составляют мультимодальные схемы транспортировки с использованием нескольких видов транспорта.",
+      "sha256": "4cb47007030cfe552be0f8c89e751fc5a4a1ec8385aa1097ab36e0e583994070",
+      "finding": "Generic public corporate service description; no identifiable natural person found in this input.",
+      "action": "No personal-data redaction required for this input."
+    },
+    {
+      "test": "10",
+      "input": "Автомобильные, железнодорожные, морские, авиаперевозки различных грузов, в том числе сборных, негабаритных и тяжеловесных.",
+      "sha256": "e7609b4493f4b9f2c2c3c563cb6be2c10d2069ea892f7e597694279300e2eb2f",
+      "finding": "Generic public corporate service description; no identifiable natural person found in this input.",
+      "action": "No personal-data redaction required for this input."
+    }
+  ]
+}

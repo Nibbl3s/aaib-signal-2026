@@ -1,4 +1,3 @@
-# Signal Post 2 — The Cost of Getting AI Wrong
 
 | Field | Details |
 |---|---|
@@ -8,8 +7,8 @@
 | Beat | AI in Business Consulting |
 | Skill | Capability skepticism |
 | Date | 2026-10-01 |
-# Signal Post 2 — The Cost of Getting AI Wrong
 
+# Signal Post 2  The Cost of Getting AI Wrong
 Last week, I looked at the cost of AI in business consulting. My main question was simple: **how much does AI cost a consulting firm?**
 
 I found that the direct AI cost can be surprisingly small, but that does not necessarily mean AI is cheap. If consultants have to spend time checking and correcting unreliable outputs, the real cost can become much higher.
@@ -74,3 +73,7 @@ Some questions I want to investigate are:
 For me, the interesting part of AI in consulting is therefore no longer simply whether AI can do the task.
 
 It is whether the **entire system around the AI** — the prompt, verification process, human judgement, cost, and controls — makes the result useful enough for a real business decision.
+
+---
+
+*AI use: I used AI to help structure this post and improve the wording. I wrote the test cases with AI help, and decided the expected answers before running them. The results and the reflection are my own.*

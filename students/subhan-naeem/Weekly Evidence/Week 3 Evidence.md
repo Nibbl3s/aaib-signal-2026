@@ -55,3 +55,8 @@ Verdict: I think I would go for pilot first and not buy the full system immediat
 | **What question should they have asked first?** | “What specific problem are we trying to solve, and how much better is this system than our current method?” | “How much are missed defects costing us, and can we verify that AI will reduce these losses?” |
 
 Both companies made mistakes because they did not properly evaluate the vendor's claims. GhentBakery trusted the promises too easily, while FlandersTextiles rejected AI without even checking much about it. Businesses should compare the expected benefits, total costs and actual performance before making a decision.
+
+
+---
+
+*AI use: I used ChatGPT to help structure this document and improve the wording. After teacher feedback, Claude suggested the rough cost figures in my Q4 answer (staff time, data preparation, LLM usage, retraining), which I checked and kept as my own assumptions. The tags, the avoidances, the questions to NexusAI and the verdict are my own.*

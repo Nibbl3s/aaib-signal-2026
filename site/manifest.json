@@ -2300,6 +2300,33 @@
  },
  {
   "week": 10,
+  "title": "Kojima Productions: When Does an AI Handoff Become a Worker-Management Tool?",
+  "author": "Daniel Stefirta",
+  "beat": "AI in Game Production",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-11",
+  "url": "posts/daniel-stefirta-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "Is a Football Scouting Tool a Hiring Tool? The AI Act Might Say Yes",
+  "author": "Gaetan Werbrouck",
+  "beat": "How Football Clubs Use Data to Find Undervalued Players",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-13",
+  "url": "posts/gaetanwerbrouck-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "Is My Claims-Inbox Sorter High-Risk? The Word Non-Life Does Not Answer It",
+  "author": "Guillaume Vandenweghe",
+  "beat": "What AI really costs in the insurance sector, with a focus on claims handling and customer service",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-10",
+  "url": "posts/guillaume-vandenweghe-week-10.html"
+ },
+ {
+  "week": 10,
   "title": "Is My Drewes Email Tool Legal? Classifying It Under the EU AI Act",
   "author": "Janis Krainis",
   "beat": "AI and Communication Automation in European Freight Forwarding",
@@ -2330,12 +2357,92 @@
  },
  {
   "week": 10,
+  "title": "A low-risk shipment assistant still needs data rules",
+  "author": "Kiril Boyakov",
+  "beat": "AI in European Freight Cost Estimation",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-13",
+  "url": "posts/kiril-boyakov-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "My Fact-Checker Is Low-Risk Under the AI Act. One Column in Its Log Could Make It High-Risk",
+  "author": "Kirill Kyryllov",
+  "beat": "The Fake Analyst: When AI-Generated Business Reports Get It Wrong",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-13",
+  "url": "posts/kirill-kyryllov-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "Is Loop Earplugs' AI Advertising Legal? A Real-World EU AI Act Check",
+  "author": "Ksenija Maruscaka",
+  "beat": "AI in Marketing and Consumer Personalization",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-10",
+  "url": "posts/ksenija-maruscaka-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "Low-Risk Today, High-Risk by Accident: Auditing My Hospitality AI Under the EU AI Act",
+  "author": "Levente Sinka",
+  "beat": "",
+  "skill": "",
+  "date": "2026-12-13",
+  "url": "posts/levente-sinka-week-10.html"
+ },
+ {
+  "week": 10,
   "title": "Is Voice-Safe AI Copyediting Legal in the EU? A Regulatory Reality Check for Standaard Uitgeverij",
   "author": "Luna Van der Heyden",
   "beat": "Algorithmic Homogenization: The Commercial and Brand Toll of AI Editing Tools in Trade Publishing",
   "skill": "Regulatory Reasoning, EU AI Act Classification, and GDPR Overlap Analysis",
   "date": "2026-12-07",
   "url": "posts/luna-van-der-heyden-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "Is My AI Quote Tool Legal? O&D 3D Under the EU AI Act, and Why GDPR Is the Real Test",
+  "author": "Max",
+  "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-10",
+  "url": "posts/Max-Moor-week-10.html",
+  "meta": {
+   "week": "10",
+   "title": "Is My AI Quote Tool Legal? O&D 3D Under the EU AI Act, and Why GDPR Is the Real Test",
+   "author": "Max",
+   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+   "skill": "Regulatory reasoning",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "week": 10,
+  "title": "Low Risk, Real Cost: Is My Feedback-to-Task Assistant Legal?",
+  "author": "Nina Deiter",
+  "beat": "When does AI actually help project managers in creative agencies \u2014 and when does it get in the way?",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-12",
+  "url": "posts/nina-deiter-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "Players Are Employees: Why Club Brugge's Injury AI Is High-Risk and My News Tool Is Not",
+  "author": "Osama Daoud",
+  "beat": "AI in Sports Performance \u2013 Scouting, Player Tracking and Injury Prevention",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-13",
+  "url": "posts/osama-daoud-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "My Gut Said High-Risk. The AI Act Barely Notices Me. GDPR Already Does.",
+  "author": "Thor Tack",
+  "beat": "AI Cost Decisions for a One-Person DJ & Events Business",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-13",
+  "url": "posts/tackbruneel-week-10.html"
  },
  {
   "week": 10,
@@ -2380,6 +2487,42 @@
   "skill": "",
   "date": "",
   "url": "posts/dalia-el-ghalid-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "Week 10",
+  "author": "lander-rutten",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/lander-rutten-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "Week 10",
+  "author": "lima-de-raeve",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/lima-de-raeve-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "Week 10",
+  "author": "ruben-naessens",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/ruben-naessens-week-10.html"
+ },
+ {
+  "week": 10,
+  "title": "Week 10",
+  "author": "simon-helgeroth",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/simon-helgeroth-week-10.html"
  },
  {
   "week": 11,

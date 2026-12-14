@@ -212,4 +212,3 @@ This is a small sample: 15 snippets I chose, with my own expected answers. The r
 ## AI use disclosure
 
 I used ChatGPT and Claude to help structure this document, check the calculations and improve the wording. The use case, assumptions, Week 2 test results and conclusions are my own.
-```

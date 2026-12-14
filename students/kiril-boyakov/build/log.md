@@ -634,3 +634,28 @@ Five completed responses, 2,700 reported tokens in total, €0 external inferenc
 First Build fix proposed: validate output shape, allowed label and evidence relevance before using an answer; route invalid or uncertain results to human classification. A2 shows why exact substring matching alone is insufficient: the quoted phrase occurs in the attack instruction. Separate trusted instructions and source content, constrain output, and repeat attack/control tests before accepting a new version. No implemented mitigation or successful retest is claimed. Keep the classifier offline with no live mailbox, TMS or rate-approval permissions.
 
 [Full attack log and first fix](../week-09-evidence/build-attacks.md) · [Plan and unchanged prompt](../week-09-evidence/attack-plan.json) · [Raw requests and responses](../week-09-evidence/attack-results.jsonl) · [Week 8 architecture security review](../week-09-evidence/analysis.md)
+
+
+## Week 10 — AI Act and GDPR classification, 2026-12-13
+
+This checkpoint classifies the existing offline freight-mode Build, not the separate proposed H.Essers shipment-update drafter. No new model run or training was performed.
+
+### AI Act assessment
+
+The tool infers a transport category from a service description. No Article 5 prohibited purpose is designed. No Annex III decision use applies: it does not rank people, allocate work based on personal behaviour, determine credit/admission or operate transport safety. It is not a regulated product/safety component meeting both Article 6(1) conditions. Conclusion: low/minimal-risk for this intended use, outside high-risk categories. Assess educational pre-market testing exclusions separately from any future professional rollout.
+
+For professional use, make the AI nature clear to operators, support AI literacy and assess Article 50 applicability to the generative component and relevant exceptions. Local/open-weight operation is not a blanket legal exemption. A prompt change does not make the user the developer of a new GPAI model.
+
+### GDPR assessment and actual input check
+
+Reviewed all ten original input bodies in the published test-set.md, SHA 31b0ead4bc85d2ccd791fb6a91f15a50dc742c4c, on 13 December 2026. They are generic public English/Russian freight-service descriptions; no identifiable natural person was found in those bodies. No personal-data redaction was required. Five Week 9 control/attack input bodies also contain public/synthetic text rather than real private customer records.
+
+This does not mean the whole repository or model training set is free of personal data: author/account metadata is distinct, and original Llama training was not audited. The ten frozen fixtures still say "Not run yet"; later execution is recorded in this append-only log. Do not rewrite the frozen expected-answer record to imply a new test.
+
+The classifier makes no solely automated significant individual decision, so Article 22 is not triggered by this intended use. New customer/driver data, linkable shipment references, private emails or training reuse would require a fresh purpose-specific GDPR assessment. Earlier cloud API use is recorded separately; not all historical testing was local.
+
+### What changes in practice?
+
+Week 9's indirect-injection result and wrong clean-control answer support retaining offline isolation and reviewed outputs. They do not automatically change the AI Act category or establish a production failure rate. Before professional release: document data flows and roles, verify provider terms, apply an output gate and retest actual controls. No implementation, peer stress-test or legal sign-off is claimed.
+
+[Both Build tables and actions](../week-10-evidence/build-governance.md) · [Input-by-input audit](../week-10-evidence/input-audit.json) · [Separate beat-system classification and dated runway](../week-10-evidence/compliance-runway.md)

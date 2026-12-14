@@ -50,7 +50,7 @@ Rules for the format:
 Inquiry:
 Subject: Dj Kick-Off
 Beste
-Ik ben [naam] van Ksa meisjes Izegem en dit jaar gaat Kick-Off terug door op 3 oktober 2026 en daarvoor zijn we nog op zoek naar een Dj! Moest je dan nog vrij zijn, horen we graag iets over je prijs!
+Ik ben [naam] van [jeugdbeweging] Izegem en dit jaar gaat Kick-Off terug door op 3 oktober 2026 en daarvoor zijn we nog op zoek naar een Dj! Moest je dan nog vrij zijn, horen we graag iets over je prijs!
 Met vriendelijke groeten
 [naam]
-Ksa Meisjes Izegem
+[jeugdbeweging] Izegem

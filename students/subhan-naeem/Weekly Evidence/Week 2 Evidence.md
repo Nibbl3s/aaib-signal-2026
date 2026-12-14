@@ -102,3 +102,8 @@ The AI’s classification can be checked against reliable external sources such 
 **Answer: Yes, for some parts of the task.**
 
 A spreadsheet or rules-based system could classify clearly defined risks using predetermined criteria. AI becomes more useful when the information is unstructured or requires interpretation. Therefore, AI is not automatically necessary for every part of the market-entry risk assessment.
+
+
+---
+
+*AI use: I used ChatGPT and Claude to help structure this document and improve the wording, and used AI's help to revise the three borderline cases after teacher feedback. The bucket choices, the guardrails and the answers to the five questions are my own.*

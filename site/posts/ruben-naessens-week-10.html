@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 10 — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 10 · </div>
+<h1>Week 10</h1>
+<div class="byline">ruben-naessens · </div>
+<h2>Week 10 | Regulatory reasoning</h2>
+<p>Ruben Naessens · 6 ECTS · 13 December 2026</p>
+<h2>Activities 1 and 2 | Reclassification</h2>
+<p>No original in-class first votes were available for this reconstruction. The first column of judgments illustrates plausible instincts for comparison. It cannot establish my own first score. Steps 1–4 check bans, listed uses, regulated products and transparency or data respectively.</p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Illustrative first call</th>
+<th>Framework call</th>
+<th>Decisive step and reason for keeping or changing the call</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Résumé ranking</td>
+<td>Prohibited</td>
+<td>High</td>
+<td>2 · No Article 5 ban on ranking. Annex III 4(a) covers screening. Auto-rejection raises a separate GDPR problem.</td>
+</tr>
+<tr>
+<td>2. Stadium watchlist</td>
+<td>Prohibited</td>
+<td>High</td>
+<td>2 · Article 5(1)(h) targets law enforcement. A private operator compares each face to many identities, Annex III 1(a). GDPR Art. 9 remains a barrier.</td>
+</tr>
+<tr>
+<td>3. Returns chatbot</td>
+<td>Low</td>
+<td>Low</td>
+<td>4 · Routine information, no listed decision or product. Disclose AI at first interaction unless obvious and minimise chat data.</td>
+</tr>
+<tr>
+<td>4. Social score for loan rates</td>
+<td>High</td>
+<td>Prohibited</td>
+<td>1 · Article 5(1)(c) catches social conduct tracked over time and used to worsen terms in an unrelated context. This goes beyond credit history.</td>
+</tr>
+<tr>
+<td>5. Admissions essay ranking</td>
+<td>High</td>
+<td>High</td>
+<td>2 · Annex III 3(a). The score controls access to the interview.</td>
+</tr>
+<tr>
+<td>6. Spam filter</td>
+<td>Low</td>
+<td>Low</td>
+<td>4 · Reversible folder routing meets no ban, listed use or safety role. Email privacy still matters.</td>
+</tr>
+<tr>
+<td>7. Staff emotion cameras</td>
+<td>High</td>
+<td>Prohibited</td>
+<td>1 · Article 5(1)(f). Biometric emotion inference for performance reviews has no medical or safety purpose.</td>
+</tr>
+<tr>
+<td>8. Mortgage score</td>
+<td>High</td>
+<td>High</td>
+<td>2 · Annex III 5(b) covers creditworthiness of individuals. The purpose is pricing and access, outside the fraud exception.</td>
+</tr>
+<tr>
+<td>9. HR translation</td>
+<td>High</td>
+<td>Low</td>
+<td>4 · HR context alone is insufficient. Reviewed translation has no worker evaluation or product safety function. Check confidentiality.</td>
+</tr>
+<tr>
+<td>10. Retail camera ads</td>
+<td>High</td>
+<td>Prohibited</td>
+<td>1 · Treating ethnicity as inferred racial origin from biometric data triggers Article 5(1)(g). Age alone would need separate analysis.</td>
+</tr>
+</tbody>
+</table>
+<p>The most important distinction is between 4 and 8. Both set a price. What matters is why someone pays more and where the evidence came from.</p>
+<h3>Scenario 11 | ArtCraft</h3>
+<ol>
+<li>Step 4. A fabricated endorsement falls outside the listed high-risk purposes and regulated products. Article 50 deepfake disclosure applies. Advertising and image rights require separate clearance.</li>
+<li>The relevant cloud model supplier provides the underlying model. The organisation offering the finished app under its name is the likely system provider. The agency deploys it.</li>
+<li>An open licence does not remove Article 50 or bans. AI-assisted coding alone changes none of those roles.</li>
+<li>Reference faces and identifiable likenesses go to cloud processors. Check permissions, storage, onward transfers and deletion before upload. A face photo alone does not establish biometric identification.</li>
+<li>Changing the purpose to infer employees’ emotions from facial footage for performance reviews would trigger Article 5(1)(f).</li>
+</ol>
+<h2>Activity 3 | My Build</h2>
+<table>
+<thead>
+<tr>
+<th>AI Act check</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>System and purpose</td>
+<td><a href="../build/prompt.v1.md">v1</a> produces mandatory and preferred education, experience, skills and languages from public vacancy text. The model infers categories. The experiment is manual.</td>
+</tr>
+<tr>
+<td>Ban</td>
+<td>No scoring of social behaviour, exploitation, manipulation or biometric analysis. No other Article 5 practice identified.</td>
+</tr>
+<tr>
+<td>High-risk pathways</td>
+<td>No Annex I safety component. Annex III 4(a) is the nearest use. No targeting or assessment of people. If in scope, test Art. 6(3)(a)/(d) against actual downstream use. No profiling.</td>
+</tr>
+<tr>
+<td>Tier and challenge</td>
+<td>Provisionally low for isolated drafting. A copied mandatory field can influence selection. Block automatic reuse, require evidence and reassess if it becomes a screening rule. Provider to document and register if relying on the derogation, Arts. 6(4), 49(2).</td>
+</tr>
+<tr>
+<td>Transparency</td>
+<td>Tell reviewers they are seeing AI output. Check provider interaction disclosure unless obvious and applicable machine-readable marking exceptions under Art. 50. No deepfake or public-interest publication here.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>GDPR check</th>
+<th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Personal data</td>
+<td>The task needs vacancy terms only. Contact details could identify a recruiter. No applicant records are required.</td>
+</tr>
+<tr>
+<td>Basis</td>
+<td>For identifiable business contacts, test purpose, necessity and balancing under Art. 6(1)(f) before processing. Strip unnecessary fields locally. A public advert gives no blanket permission.</td>
+</tr>
+<tr>
+<td>Decision about a person</td>
+<td>No candidate is evaluated. The proposed reviewer checks a job record.</td>
+</tr>
+<tr>
+<td>Article 22</td>
+<td>No solely automated significant individual decision. A future rejection workflow must be assessed separately.</td>
+</tr>
+<tr>
+<td>Storage and input check</td>
+<td>Original messages went through ChatGPT. Recovered texts are in <a href="../build/test-set.md">the test set</a>. Practitioner texts are in the P Inputs worksheet of Practitioner-Final.xlsx. A pattern scan of the recovered file and workbook shared strings found no email addresses, LinkedIn /in/ URLs or international-format phone numbers. No matching strings needed redaction. Names, local numbers and indirect identifiers remain possible. I cannot certify prior anonymisation or provider deletion.</td>
+</tr>
+</tbody>
+</table>
+<p>Keep the full workbook private. Before another run, inspect each body for people and signatures, remove identifiers and retain only the role ID and relevant text. If an identifier is found in a published copy, restrict access, remove it from tracked versions and request deletion of unnecessary copies. No peer review is claimed.</p>
+<h2>Lab A | Scenario 1, automated résumé screening</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Assessment and action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What data?</td>
+<td>5,000 CVs contain names, contact details, careers, education and fit scores. Disability disclosures or union membership can reveal Art. 9 data. Exclude these and investigate proxies. Require a separate Art. 9 condition if processing is unavoidable.</td>
+</tr>
+<tr>
+<td>Training basis and proof</td>
+<td>Training provenance is unknown. A job application does not authorise reuse for model development. Require source inventory, original notices, purpose compatibility review, lawful basis per source and retention records. For legitimate interests require a documented balancing test and objection route. Block reuse if evidence is missing.</td>
+</tr>
+<tr>
+<td>Article 22</td>
+<td>80% × 5,000 = 4,000 people rejected without review. This significantly affects access to work. No Art. 22(2) exception is established. Stop automatic rejection. Give a trained reviewer the CV, reasons, time and power to reverse before the outcome. Where applicable provide human intervention, a chance to state a view and contest the result.</td>
+</tr>
+<tr>
+<td>Rights</td>
+<td>Explain data sources, logic and consequences. Provide access and correction, restriction and objection where applicable. Erasure is hardest because records may have influenced model weights.</td>
+</tr>
+<tr>
+<td>Erasure procedure</td>
+<td>Verify identity, locate the record and check Art. 17 exceptions. Restrict pending review. Remove eligible source rows, features, scores and indexed copies. Notify recipients as required. Mark backups against restoration. Ask the provider for deletion evidence, assess memorisation and validate unlearning or retrain from clean data if necessary. Record residual limits and respond within one month or explain a lawful extension.</td>
+</tr>
+<tr>
+<td>Overlap</td>
+<td>Use one risk register and test report for AI risk management and a GDPR DPIA before systematic high-impact evaluation. Maintain distinct legal outputs. Provider conformity documentation cannot establish lawful processing. A DPIA cannot replace conformity assessment.</td>
+</tr>
+</tbody>
+</table>
+<h2>Lab B | Worldwiders planning case</h2>
+<p><a href="week-08-architecture.md">Week 8 design</a> proposes a reviewed draft and controlled export. No Week 9 post was available at the expected path. These are prospective risks. Embedded instructions could turn a preference into a requirement. A reviewer might then export it as a filter. Treat text as data, reject unsupported fields, disable direct writes and log the reviewer’s correction. The security issue changes priorities. A change to screening changes the tier.</p>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Applicability and owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25 May 2018</td>
+<td>GDPR applies now. Privacy lead maps flows, records the basis, checks processors and transfers, and screens for a DPIA before intake.</td>
+</tr>
+<tr>
+<td>2 February 2025</td>
+<td>Article 5 prohibitions and original literacy provisions began. Train reviewers on false requirements and escalation. Check amended Article 4 before assigning formal duties.</td>
+</tr>
+<tr>
+<td>2 August 2025</td>
+<td>GPAI rules began for new models. Procurement checks supplier status and transition dates. The team is not training a GPAI model.</td>
+</tr>
+<tr>
+<td>2 August 2026</td>
+<td>General application including relevant Art. 50 transparency. Verify provider notices and label drafts. Check the 2 December 2026 transition for existing synthetic-content marking where applicable.</td>
+</tr>
+<tr>
+<td>2 December 2027</td>
+<td>Annex III obligations for a new screening system. Provider prepares risk and data controls, technical file, logs, oversight, robustness tests, quality management, Annex VI internal conformity assessment, declaration, CE marking, registration and monitoring. Deployer follows instructions, checks inputs, monitors, retains logs as required and informs affected people.</td>
+</tr>
+<tr>
+<td>2 August 2028</td>
+<td>Annex I product route. No such component in this plan.</td>
+</tr>
+</tbody>
+</table>
+<p>Start restricted-pilot checks now. For screening, prepare the evidence by 1 May 2027. Six months back from 2 December gives 2 June 2027, three months gives 2 September. Use June and delay release if tests fail. No assumption of a grace period for GDPR. Main uncertainty is whether approved fields materially influence hiring. Audit export destinations and obtain written sign-off before enabling any connection.</p>
+<table>
+<thead>
+<tr>
+<th>Initial work</th>
+<th>Illustrative labour</th>
+<th style="text-align: right;">Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scope assessment</td>
+<td>4 h × €60</td>
+<td style="text-align: right;">€240</td>
+</tr>
+<tr>
+<td>Documentation</td>
+<td>4 h × €50</td>
+<td style="text-align: right;">€200</td>
+</tr>
+<tr>
+<td>Oversight design</td>
+<td>6 h × €50</td>
+<td style="text-align: right;">€300</td>
+</tr>
+<tr>
+<td>Data audit</td>
+<td>4 h × €65</td>
+<td style="text-align: right;">€260</td>
+</tr>
+<tr>
+<td>Legal review</td>
+<td>4 h × €150</td>
+<td style="text-align: right;">€600</td>
+</tr>
+<tr>
+<td><strong>Restricted pilot</strong></td>
+<td><strong>22 hours</strong></td>
+<td style="text-align: right;"><strong>€1,600</strong></td>
+</tr>
+</tbody>
+</table>
+<p>These estimates exclude recurring review and a full high-risk assessment. Reconcile with the existing €3,744 first-year scenario before adding costs.</p>
+<h2>Capstone checkpoint 3</h2>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th style="text-align: right;">Weight</th>
+<th>Evidence available</th>
+<th>Gap and next action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Value reasoning</td>
+<td style="text-align: right;">20%</td>
+<td><a href="../posts/week-04.md">Week 4</a> planning model and 4/40 strict passes</td>
+<td>Time paired manual and corrected AI records.</td>
+</tr>
+<tr>
+<td>Modality fit</td>
+<td style="text-align: right;">15%</td>
+<td><a href="../build/log.md">Test log</a> and P01 ambiguity</td>
+<td>Compare a structured intake form on identical roles.</td>
+</tr>
+<tr>
+<td>Cost awareness</td>
+<td style="text-align: right;">15%</td>
+<td><a href="../posts/week-08.md">Week 8</a> budget and Lab B</td>
+<td>Check duplicated labour and obtain a quote.</td>
+</tr>
+<tr>
+<td>Security review</td>
+<td style="text-align: right;">15%</td>
+<td>Design controls and Lab B threat analysis</td>
+<td>Run adversarial tests and retain outputs.</td>
+</tr>
+<tr>
+<td>Governance assessment</td>
+<td style="text-align: right;">15%</td>
+<td>Activity 3, Labs A and B</td>
+<td>Confirm actual downstream use and responsible owner.</td>
+</tr>
+<tr>
+<td>Integration fit</td>
+<td style="text-align: right;">10%</td>
+<td>Week 8 proposed reviewed export</td>
+<td>Demonstrate a blocked write and rollback in a sandbox.</td>
+</tr>
+<tr>
+<td>Discovery strategy</td>
+<td style="text-align: right;">10%</td>
+<td>Ten practitioner-selected roles</td>
+<td>Ask a compliance owner who signs off and observe one intake.</td>
+</tr>
+</tbody>
+</table>
+<p>My weakest evidence is the security test. I would bring the export boundary to the Week 12 clinic. A diagram alone cannot prove that a rejected record stays out of the system.</p>
+<h2>Sources and scope</h2>
+<p><a href="https://advanced-ai-in-business.vercel.app/week/10">Journey Hub</a> · <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">AI Act, Arts. 5–6, 9–17, 25–26, 43, 49–50 and Annexes I, III and VI</a> · <a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng">Amendment</a> · <a href="https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act">Commission timeline</a> · <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6">Article 6 guidance</a> · <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng">GDPR, Arts. 5–6, 9, 12–22, 28 and 35</a></p>
+<p>AI-assisted coursework analysis. Costs are assumptions. Controls are proposed unless identified as tested.</p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>

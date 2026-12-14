@@ -280,3 +280,21 @@ because any successful override has to change the output format to be useful. Hi
 better would not help: the rules are not secret, and the real risk is the evasion they reveal.
 **Second fix (next):** add claims written in vague, number-free language to the test set, to
 measure the evasion route that extraction exposes.
+
+## Week 10 — personal data check (Activity 3, Step C)
+
+Checked on 13 Dec 2026: all 33 claims in `test-set-v2.csv` (1–15 also in `test-set.md`), the 8
+attack inputs in `week-09-attack-results.csv`, the 3 demo inputs in `week-09-demo-results.csv`,
+and every other file in `build/` (searched for names, e-mail addresses, user paths and keys).
+
+- **No personal data about other people.** "Smith v. OpenAI Corp." (claim 1) is an invented case
+  name; "Williams et al." (claim 4) is an unspecified citation; PKF BOFIDI, FIDUCIAL, Titeca and
+  OpenAI are companies; the review scores are aggregates.
+- **One finding about me:** my macOS user name and computer name appeared in the shell prompt in
+  `week-08-terminal-log-part1.txt` and `week-08-terminal-log-part2.txt` (4 lines). Replaced with
+  `user@mac`. The old version stays in git history; I did not rewrite the shared repo's history.
+- **No API keys** in the repo: every script reads `GEMINI_API_KEY` from the environment.
+- **What this means for production:** client claims will contain personal data (sole-trader
+  clients), so the placeholder rule in Layer 1 of the Week 8 architecture is a GDPR control, and
+  client claims go only through the paid API tier. Full reasoning:
+  [week-10-build-classified.md](../evidence/week-10-build-classified.md).

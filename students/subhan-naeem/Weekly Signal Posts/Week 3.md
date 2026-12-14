@@ -22,9 +22,9 @@
 | **#** | **Claim quoted from the landing page** | **Tag** | **Reason** |
 |---|---|---|---|
 | 1 | “AI is ready right now to boost productivity and decision making.” | Aspiration | AI can help with this, but the page doesn't prove that every business will get these results. |
-| 2 | “54% of executives say that AI solutions have already increased productivity in their businesses.” | Fact | PwC gives a specific percentage, but I would check the original survey and how they got this number. |
+| 2 | “54% of executives say that AI solutions have already increased productivity in their businesses.” | Avoidance (changed from fact) | PwC gives a specific percentage but does not name or link the survey, so I cannot check how the number was measured. |
 | 3 | “These leaders are using AI to automate processes too complex for older technologies.” | Aspiration | The page makes this claim but doesn't give a specific example or results here. |
-| 4 | “identify trends in historical data” | Fact | AI can identify patterns in data, but the page doesn't show a specific example demonstrating PwC's results. |
+| 4 | “identify trends in historical data” | Aspiration (changed from fact) | AI can identify patterns in data, but the page gives no example of PwC doing this for a client, so it is a promised capability, not a shown result. |
 | 5 | “provide forward-looking intelligence to strengthen human decisions.” | Aspiration | This promises better decision-making, but no measurable improvement is given on this page. |
 | 6 | “Soon, AI will transform transportation, manufacturing, healthcare, and many more industries.” | Aspiration | This is a prediction about future changes, not a result that has already happened. Sounds like a sales pitch. |
 | 7 | “PwC can determine which AI options support your most important goals.” | Aspiration | This describes what PwC says it can do, but the page doesn't show how successful its recommendations have been in the past. |
@@ -47,3 +47,8 @@
 I would not hire PwC for a large AI transformation based only on its landing page. PwC describes several possible benefits of AI consulting, but I would request a specific proposal, measurable targets, client examples and a full cost estimate first. A small pilot would help determine whether the service delivers enough value before making a larger investment.
 
 The main lesson is that businesses should not buy AI consulting simply because they fear falling behind competitors. They should identify a real business problem and check whether the proposed solution is worth the cost.
+
+
+---
+
+*AI use: I used AI to help structure this post and improve the wording. The claims are quoted from PwC Belgium's landing page; the tags, the FOMO answers and the verdict are my own.*

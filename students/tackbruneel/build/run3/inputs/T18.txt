@@ -48,8 +48,8 @@ Rules for the format:
 - "missing_for_quote" lists exactly the fields from its list whose value is "unknown" — no more, no less.
 
 Inquiry:
-Bedrijfsnaam / Organisatie: KSA Sint-Eloois
-Naam van het evenement: Party Instinct 20
+Bedrijfsnaam / Organisatie: [jeugdbeweging] Sint-Eloois
+Naam van het evenement: [naam fuif] 20
 Datum: 6-3-2027 | Begintijd: 22:30 | Eindtijd: 0:00
 Adres / Locatie: Dorpsplein 17
 Soort evenement: Fuif | Verwachte opkomst: 300 - 1000

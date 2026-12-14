@@ -48,7 +48,7 @@ Rules for the format:
 - "missing_for_quote" lists exactly the fields from its list whose value is "unknown" — no more, no less.
 
 Inquiry:
-Bedrijfsnaam / Organisatie: Delhaize Izegem
+Bedrijfsnaam / Organisatie: [supermarkt] Izegem
 Naam van het evenement: Heropening winkel
 Datum: 18-3-2026 | Begintijd: 18:00 | Eindtijd: 22:00
 Adres / Locatie: Kortrijksestraat 272, 8870 Izegem

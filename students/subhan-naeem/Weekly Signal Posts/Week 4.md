@@ -55,3 +55,7 @@ What does not survive pressure is certainty. The 15-minute, 3.5-minute and 40-it
 A working tool is not the same as a worthwhile investment, and a big number is not the same as a defended one. Cost literacy (Week 1) put a price on the tool, capability skepticism (Week 2) showed it can silently omit a second risk, and vendor-claim detection (Week 3) made me challenge my own figures.
 
 For my beat, the real ROI is modest but robust, roughly €4,000 per consultant. The FOMO is believing that a perfect test score proves it works. I would pilot first, measure real times, log every failure by type, and only then scale.
+
+---
+
+*AI Disclaimer: This work is my own. I used AI only to polish the wording, improve clarity, and change it into md format for clearer presentation.

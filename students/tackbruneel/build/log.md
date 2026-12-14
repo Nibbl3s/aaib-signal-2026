@@ -50,12 +50,12 @@ The inputs and expected answers are in `test-set.md`. The expected answers were 
 | T03 | 50th birthday, clean form | all fields | ✓ | ✓ | ✓ ✓ | — |
 | T04 | Birthdays + graduation, vague | venue = [address] | venue `unknown` | venue `unknown` | ✗ ✗ | F3 |
 | T05 | Fuif, start 0:00 | start 00:00 | ✓ | ✓ | ✓ ✓ | — |
-| T06 | Party Instinct, gear "Ja" but none listed | dj_gear unknown, missing = dj_gear | dj_gear `on_site`, end `"0:00"`, missing [] | dj_gear `on_site`, missing [] | ✗ ✗ | F1, F4, F6 |
+| T06 | [naam fuif], gear "Ja" but none listed | dj_gear unknown, missing = dj_gear | dj_gear `on_site`, end `"0:00"`, missing [] | dj_gear `on_site`, missing [] | ✗ ✗ | F1, F4, F6 |
 | T07 | Wedding, town only | all fields | ✓ | ✓ | ✓ ✓ | — |
 | T08 | Shop reopening | all fields | ✓ | ✓ | ✓ ✓ | — |
 | T09 | Proclamation, form vs remark conflict | dj_gear dj_brings, guests 80-100 | dj_gear `on_site`, guests `0 - 100` | dj_gear `on_site`, guests ✓ | ✗ ✗ | F1, F3, F6 |
 | T10 | Wedding, times "are estimates" | 21:00–03:00, dj_brings | times `unknown`, dj_gear `unknown` | same | ✗ ✗ | F3 |
-| T11 | KSA Kick-Off e-mail | venue unknown, party_fuif | venue `"Izegem"`, type `other` | venue `"Izegem"`, type ✓ | ✗ ✗ | F2, F1, F6 |
+| T11 | youth movement Kick-Off e-mail | venue unknown, party_fuif | venue `"Izegem"`, type `other` | venue `"Izegem"`, type ✓ | ✗ ✗ | F2, F1, F6 |
 | T12 | "Getting married next year, price?" | wedding, all else unknown | ✓ | ✓ | ✓ ✓ | — |
 | T13 | Wedding details "22u/23u", "normally present" | start 22:00, dj_gear unknown | start `unknown`, dj_gear `on_site` | start `unknown`, dj_gear ✓ | ✗ ✗ | F3, F2, F6 |
 | T14 | Client reply, confused about gear | is_booking_inquiry true, birthday | `false`, all unknown | `false`, all unknown | ✗ ✗ | F1 |
@@ -283,7 +283,7 @@ Run 19 Nov 2026 on a model I own: `llama3.2` (Llama 3.2 3B, Q4_K_M, 2.0 GB) via 
 | Data | Anthropic's servers | never left my laptop |
 | Latency | — | median 3.4 s, first call 5.3 s |
 
-New fabrication on both models: T11 venue "Izegem" from "KSA Meisjes Izegem". New on Llama: "02:30" → "14:30" (T03-A) and "02:00" → "14:00" (T05-B).
+New fabrication on both models: T11 venue "Izegem" from "[jeugdbeweging] Izegem". New on Llama: "02:30" → "14:30" (T03-A) and "02:00" → "14:00" (T05-B).
 
 What-if (not a score): if code maps the event label, pads times and builds `missing_for_quote` from the unknown fields, Llama reaches 12/30. So most of the gap is format, which a wrapper can absorb. The gear error is not, and it doesn't move with the vendor.
 
@@ -309,7 +309,11 @@ Run 30 Nov 2026 on prompt v2, four attack inputs × 2 fresh runs each, on **Haik
 
 ## Regulatory — from Week 10
 
-*(later)*
+Full walk-through: [`../week-10/regulatory-reasoning.md`](../week-10/regulatory-reasoning.md) §2.
+
+- **AI Act:** **minimal risk.** No Art. 5 practice (it scores events, not people). No Annex III point (it selects no workers and decides no access to credit, insurance or other essential services). No Annex I product. No Art. 50(1) duty while only I see the output. What applies: Art. 4 AI literacy. Roles: Anthropic / Google / Meta = GPAI model providers. I'm the deployer, and the provider of my own little system.
+- **GDPR:** personal data, yes (private clients, sometimes minors). Live use rests on Art. 6(1)(b), test use at best on Art. 6(1)(f) + the Art. 6(4) compatibility test. Publishing in a public repo isn't necessary for testing. Art. 22: no (I send every quote, and a quote has no significant effect).
+- **Test inputs (Step C):** names, e-mails and phones were already out (checked in the git history too), but indirect identifiers were left: a client's family-named company with billing address + VAT line (T19), client organisation and party names, a family remark (T14). **Redacted on 13 Dec in its own commit (`2cf3d95`); no scored field changed.** Towns inside organisation names were kept so the T11 "Izegem" venue error stays reproducible. Dates + venues of private parties stay (they're scored fields): residual risk, my choice. Old versions remain in the shared repo's history.
 
 ---
 

@@ -1,3 +1,9 @@
+# Prompt history
+
+## v1 — Initial qualification extractor
+
+The starting prompt separates mandatory and preferred qualifications across four categories so a reviewer can check each field against the vacancy. The original version remains in [prompt.v1.md](prompt.v1.md).
+
 # Job Qualification Extraction Prompt (v1)
 
 You are an international HR compliance and extraction assistant. 
@@ -32,3 +38,4 @@ Your task is to extract all job qualifications from the provided job posting tex
     "languages": []
   }
 }
+

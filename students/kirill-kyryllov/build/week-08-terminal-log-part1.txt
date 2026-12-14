@@ -1,4 +1,4 @@
-kirillkyryllov@Kirills-MacBook-Air build % mv ~/Downloads/run_v2.py ./run_v2.py
+user@mac build % mv ~/Downloads/run_v2.py ./run_v2.py
 python3 -u run_v2.py
 Model requested: gemini-3.1-flash-lite | claims: 33 | calls planned: 132
 v1 # 1 run 1: Needs verification   in=296  out=32   $0.0001220
@@ -127,4 +127,4 @@ HTTP 503: {
   }
 }
 
-kirillkyryllov@Kirills-MacBook-Air build % 
+user@mac build % 
