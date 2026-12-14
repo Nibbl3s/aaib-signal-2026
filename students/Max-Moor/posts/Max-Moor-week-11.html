@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Same AI, Different Sector: What Hospital Discharge Letters Taught Me About My Quote Tool — AAIB Signal</title>
+<style>
+  :root { --bg:#1c1917; --card:#292524; --line:#44403c; --amber:#fbbf24; --txt:#e7e5e4; --dim:#a8a29e; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--txt); font-family:ui-sans-serif,system-ui,sans-serif; line-height:1.7; }
+  article { max-width:760px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--amber); font-size:.85rem; text-transform:uppercase; letter-spacing:.08em; }
+  h1 { font-size:1.9rem; margin:.6rem 0 1rem; letter-spacing:-0.02em; }
+  .byline { color:var(--dim); margin-bottom:2.5rem; }
+  h2 { color:var(--amber); margin:2rem 0 .8rem; font-size:1.3rem; }
+  p { margin-bottom:1rem; }
+  ul,ol { margin:0 0 1rem 1.5rem; }
+  code { background:var(--card); padding:.1rem .35rem; border-radius:.3rem; font-size:.9em; }
+  pre { background:var(--card); border:1px solid var(--line); border-radius:.5rem; padding:1rem; overflow-x:auto; margin-bottom:1rem; }
+  pre code { background:none; padding:0; }
+  blockquote { border-left:3px solid var(--amber); padding-left:1rem; color:var(--dim); margin:1rem 0; font-style:italic; }
+  table { border-collapse:collapse; margin-bottom:1rem; width:100%; }
+  th,td { border:1px solid var(--line); padding:.4rem .7rem; text-align:left; }
+  a { color:var(--amber); }
+  .back { display:inline-block; margin-bottom:2rem; color:var(--dim); text-decoration:none; }
+  .back:hover { color:var(--amber); }
+  strong { color:var(--txt); }
+  .assume { border-bottom:1px dotted var(--amber); font-weight:600; white-space:nowrap; }
+table{border-collapse:collapse;width:100%;font-size:.85em;margin:1em 0}td,th{border:1px solid #ccc;padding:4px 6px;vertical-align:top;text-align:left}th{background:#f0f0f0}
+</style>
+</head>
+<body>
+<article>
+<a class="back" href="/">← All posts</a>
+<div class="meta">Week 11 · How can AI automation transform the workflow of a digital manufacturing company?</div>
+<h1>Same AI, Different Sector: What Hospital Discharge Letters Taught Me About My Quote Tool</h1>
+<div class="byline">Max · 2026-12-14</div>
+
+<p>I built my ten-skill framework on one small 3D printing shop. This week I tested whether it is mine or universal, by running it on a sector I know nothing about: Belgian hospitals. The questions survived. Most of my answers did not.</p>
+<h2 id="the-framework-application">The Framework Application</h2>
+<p>My tool reads free-text quote requests for O&amp;D Impression 3D and returns five fields. The hospital twin is real: ZAS (Antwerp), AZ Maria Middelares (Ghent) and UZ Brussel built an app that rewrites discharge letters in plain language, 40,000 letters a year in the first phase, in Dutch, French and English. Same modality: an LLM reading free text.</p>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>My quote tool</th>
+<th>The hospital letter tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 Cost</td>
+<td>€0.05 a year in tokens, €1,788 in year 1 once people are counted</td>
+<td>Tokens stay trivial next to physician review time, which would be the real bill (my estimate, no vendor figure published)</td>
+</tr>
+<tr>
+<td>2 Capability</td>
+<td>3 and 4 of 13 inputs right, strictly scored</td>
+<td>UMC Utrecht found facts omitted in about 40% of GPT drafts and invented in under 30%</td>
+</tr>
+<tr>
+<td>3 Vendor claims</td>
+<td>Xometry: I tagged each claim by how easy it is to test</td>
+<td>icometrix: "some 200 hospitals" is checkable, "leading" is not, and I found no outcome data</td>
+</tr>
+<tr>
+<td>4 Value</td>
+<td>Year 1 cost €1,788, no saving proven</td>
+<td>No euro figure published, only "better adherence"</td>
+</tr>
+<tr>
+<td>5 Market</td>
+<td>Quote platforms, city queries</td>
+<td>Referring doctors and government health portals</td>
+</tr>
+<tr>
+<td>6 Scale</td>
+<td>3x volume: €2,296</td>
+<td>10x volume: tokens still small, so review hours decide</td>
+</tr>
+<tr>
+<td>7 Lock-in</td>
+<td>Google 6/15, one hour to exit</td>
+<td>A European university hospital runs an open model on its own servers</td>
+</tr>
+<tr>
+<td>8 Design</td>
+<td>A partner checks every row</td>
+<td>A physician must sign every letter</td>
+</tr>
+<tr>
+<td>9 Attack</td>
+<td>A fake "agreed price" in the form</td>
+<td>An instruction hidden in a clinical note</td>
+</tr>
+<tr>
+<td>10 Regulation</td>
+<td>Minimal risk under the AI Act</td>
+<td>Depends on intended purpose: possibly a medical device (MDR), always health data (GDPR Article 9)</td>
+</tr>
+</tbody>
+</table>
+<p>Rows 1, 2, 3 and 6 were the same questions with the same shape: tokens are cheap, people fixing failures are not, and the vendor's best claim is the one you cannot check. Row 7 surprised me. In Week 7 my local model scored 0 of 13, so I stayed on Google. The hospital runs its model on-site anyway, because there the data decides, not the score.</p>
+<h2 id="sector-specific-risks">Sector-Specific Risks</h2>
+<p>A generalist would miss three risks in digital manufacturing.</p>
+<p><strong>The error becomes an object.</strong> A wrong quantity or size is not a bad email. It is a wasted reprint: material, machine hours and a late order. My input 9 asked for a grid whose size contradicted its tile count.</p>
+<p><strong>The customer's file is their IP.</strong> Prototype designs are the product. Where the message goes, and whether Google's free tier lets reviewers read it, is a competitive question. In a hospital it is a legal one; in my shop it is a trust one, and a leak would cost us the customer.</p>
+<p><strong>A harmless request can hide a safety use.</strong> My input 8 asked for water collectors for vehicle sunroofs. The tool is not high-risk because it only reads the request, but it cannot judge whether the part is. It should flag, not decide, because a generalist would see only a text-reading tool and miss the safety use behind the words.</p>
+<h2 id="the-insight">The Insight</h2>
+<p>The framework transfers as a list of questions. What does not transfer is the weight of each answer: error cost, regulation and data sensitivity are sector-specific, and they decide the budget. In my shop, review time dominates. In a hospital, compliance would dominate, which fits the course's own range of €200,000 and up. I also found a gap: the course's healthcare matrix cites HIPAA, a US law; in Belgium the relevant ones are the MDR, GDPR Article 9 and the national medicines agency (FAMHP).</p>
+<p>What I would have to learn before advising a hospital: how its regulator decides whether a text tool is a medical device, and what a physician's signature means legally. Those two decide everything else.</p>
+<h2 id="the-question">The Question</h2>
+<p>Week 12 is synthesis, and my recommendation still rests on one number I never timed: two minutes to fix a failed row. Should my capstone say so in the first sentence?</p>
+<p><em>Sources: UMC Utrecht GPT pilot page; element61 and VRT on the ZAS app; Focus on Belgium on icometrix; Materialise and CMS Law on MDR software; Week 4 to 10 files.</em></p>
+<p><em>AI use: Claude helped draft and structure this post; the data and the tests are mine, and the sources were checked on 14 December 2026.</em></p>
+</article>
+</body>
+</html>
