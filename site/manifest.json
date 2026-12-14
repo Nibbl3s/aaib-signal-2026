@@ -2547,6 +2547,23 @@
  },
  {
   "week": 11,
+  "title": "Same AI, Different Sector: What Hospital Discharge Letters Taught Me About My Quote Tool",
+  "author": "Max",
+  "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+  "skill": "Cross-domain transfer",
+  "date": "2026-12-14",
+  "url": "posts/Max-Moor-week-11.html",
+  "meta": {
+   "week": "11",
+   "title": "Same AI, Different Sector: What Hospital Discharge Letters Taught Me About My Quote Tool",
+   "author": "Max",
+   "beat": "How can AI automation transform the workflow of a digital manufacturing company?",
+   "skill": "Cross-domain transfer",
+   "date": "2026-12-14"
+  }
+ },
+ {
+  "week": 11,
   "title": "Same Questions, Different Stakes: What a Hospital Taught Me About AI in M&A Valuation",
   "author": "Tim Lampe",
   "beat": "AI in M&A Valuation",

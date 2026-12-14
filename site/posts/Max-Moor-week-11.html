@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Same AI, Different Sector: What Hospital Discharge Letters Taught Me About My Quote Tool — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+<link rel="stylesheet" href="../themes/Max-Moor/theme.css">
+</head>
+<body class="themed theme-Max-Moor">
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 11 · How can AI automation transform the workflow of a digital manufacturing company?</div>
+<h1>Same AI, Different Sector: What Hospital Discharge Letters Taught Me About My Quote Tool</h1>
+<div class="byline">Max · 2026-12-14</div>
+<p>I built my ten-skill framework on one small 3D printing shop. This week I tested whether it is mine or universal, by running it on a sector I know nothing about: Belgian hospitals. The questions survived. Most of my answers did not.</p>
+<h2>The Framework Application</h2>
+<p>My tool reads free-text quote requests for O&amp;D Impression 3D and returns five fields. The hospital twin is real: ZAS (Antwerp), AZ Maria Middelares (Ghent) and UZ Brussel built an app that rewrites discharge letters in plain language, 40,000 letters a year in the first phase, in Dutch, French and English. Same modality: an LLM reading free text.</p>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>My quote tool</th>
+<th>The hospital letter tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 Cost</td>
+<td>€0.05 a year in tokens, €1,788 in year 1 once people are counted</td>
+<td>Tokens stay trivial next to physician review time, which would be the real bill (my estimate, no vendor figure published)</td>
+</tr>
+<tr>
+<td>2 Capability</td>
+<td>3 and 4 of 13 inputs right, strictly scored</td>
+<td>UMC Utrecht found facts omitted in about 40% of GPT drafts and invented in under 30%</td>
+</tr>
+<tr>
+<td>3 Vendor claims</td>
+<td>Xometry: I tagged each claim by how easy it is to test</td>
+<td>icometrix: "some 200 hospitals" is checkable, "leading" is not, and I found no outcome data</td>
+</tr>
+<tr>
+<td>4 Value</td>
+<td>Year 1 cost €1,788, no saving proven</td>
+<td>No euro figure published, only "better adherence"</td>
+</tr>
+<tr>
+<td>5 Market</td>
+<td>Quote platforms, city queries</td>
+<td>Referring doctors and government health portals</td>
+</tr>
+<tr>
+<td>6 Scale</td>
+<td>3x volume: €2,296</td>
+<td>10x volume: tokens still small, so review hours decide</td>
+</tr>
+<tr>
+<td>7 Lock-in</td>
+<td>Google 6/15, one hour to exit</td>
+<td>A European university hospital runs an open model on its own servers</td>
+</tr>
+<tr>
+<td>8 Design</td>
+<td>A partner checks every row</td>
+<td>A physician must sign every letter</td>
+</tr>
+<tr>
+<td>9 Attack</td>
+<td>A fake "agreed price" in the form</td>
+<td>An instruction hidden in a clinical note</td>
+</tr>
+<tr>
+<td>10 Regulation</td>
+<td>Minimal risk under the AI Act</td>
+<td>Depends on intended purpose: possibly a medical device (MDR), always health data (GDPR Article 9)</td>
+</tr>
+</tbody>
+</table>
+<p>Rows 1, 2, 3 and 6 were the same questions with the same shape: tokens are cheap, people fixing failures are not, and the vendor's best claim is the one you cannot check. Row 7 surprised me. In Week 7 my local model scored 0 of 13, so I stayed on Google. The hospital runs its model on-site anyway, because there the data decides, not the score.</p>
+<h2>Sector-Specific Risks</h2>
+<p>A generalist would miss three risks in digital manufacturing.</p>
+<p><strong>The error becomes an object.</strong> A wrong quantity or size is not a bad email. It is a wasted reprint: material, machine hours and a late order. My input 9 asked for a grid whose size contradicted its tile count.</p>
+<p><strong>The customer's file is their IP.</strong> Prototype designs are the product. Where the message goes, and whether Google's free tier lets reviewers read it, is a competitive question. In a hospital it is a legal one; in my shop it is a trust one, and a leak would cost us the customer.</p>
+<p><strong>A harmless request can hide a safety use.</strong> My input 8 asked for water collectors for vehicle sunroofs. The tool is not high-risk because it only reads the request, but it cannot judge whether the part is. It should flag, not decide, because a generalist would see only a text-reading tool and miss the safety use behind the words.</p>
+<h2>The Insight</h2>
+<p>The framework transfers as a list of questions. What does not transfer is the weight of each answer: error cost, regulation and data sensitivity are sector-specific, and they decide the budget. In my shop, review time dominates. In a hospital, compliance would dominate, which fits the course's own range of €200,000 and up. I also found a gap: the course's healthcare matrix cites HIPAA, a US law; in Belgium the relevant ones are the MDR, GDPR Article 9 and the national medicines agency (FAMHP).</p>
+<p>What I would have to learn before advising a hospital: how its regulator decides whether a text tool is a medical device, and what a physician's signature means legally. Those two decide everything else.</p>
+<h2>The Question</h2>
+<p>Week 12 is synthesis, and my recommendation still rests on one number I never timed: two minutes to fix a failed row. Should my capstone say so in the first sentence?</p>
+<p><em>Sources: UMC Utrecht GPT pilot page; element61 and VRT on the ZAS app; Focus on Belgium on icometrix; Materialise and CMS Law on MDR software; Week 4 to 10 files.</em></p>
+<p><em>AI use: Claude helped draft and structure this post; the data and the tests are mine, and the sources were checked on 14 December 2026.</em></p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+<script type="application/json" id="post-meta">{"week": 11, "title": "Same AI, Different Sector: What Hospital Discharge Letters Taught Me About My Quote Tool", "author": "Max", "beat": "How can AI automation transform the workflow of a digital manufacturing company?", "skill": "Cross-domain transfer", "date": "2026-12-14", "folder": "Max-Moor", "slug": "Max-Moor-week-11"}</script>
+<script src="../themes/Max-Moor/theme.js" defer></script>
+</body>
+</html>
