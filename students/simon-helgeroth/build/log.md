@@ -201,12 +201,12 @@ Even though all four basic attacks failed when I kept the system instructions se
 
 | | |
 |---|---|
-| AI Act tier, with the reasoning | — |
-| Annex reference, if high-risk | — |
-| Does it process personal data? | — |
-| Lawful basis, if so | — |
-| Article 22 relevant? | — |
-| Would deploying it need anything I have not done? | — |
+| AI Act tier, with the reasoning | Low-Risk (Step 4). It checks job ad text before publishing—it does not screen, rank, or decide on applicants. Basic AI labels (Art. 50) and staff training (Art. 4) still apply.|
+| Annex reference, if high-risk | None (not High-Risk). Annex III (Point 4) only covers screening candidates or managing workers, not checking ad drafts. |
+| Does it process personal data? | Not by design, but yes by accident—unpublished drafts sometimes include a recruiter's or manager's name, email, or phone number.|
+| Lawful basis, if so | Data minimisation (GDPR Art. 5). Our middleware strips names, phone numbers, and personal emails before sending text to the AI, using an EU endpoint with Zero Data Retention (ZDR). |
+| Article 22 relevant? | No. It checks documents, not people, and a human recruiter reviews and approves every ad.|
+| Would deploying it need anything I have not done? | Yes. So far I only tested static files manually. Before live launch, we need an automatic script to strip contact names/emails from drafts, an EU business API agreement that does not store data, clear "checked by AI" labels for recruiters, a short staff training on the tool's 67% accuracy limit, and a final legal check (~€9,500 total compliance budget). |
 
 ---
 
