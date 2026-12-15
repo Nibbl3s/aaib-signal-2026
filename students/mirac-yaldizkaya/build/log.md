@@ -1,1 +1,117 @@
-# Build log — every run, every failure (Week 2)
+# Build log: customer message classifier (Nestwerk)
+
+Rule: never delete a failure. Run every input twice.
+
+Failure types: F1 wrong · F2 fabricated · F3 missed · F4 format · F5 refused · F6 inconsistent
+
+**Note on the inputs:** the 14 test messages in test-set.md were written by me (realistic and anonymised, not taken from a real webshop). Following the Build brief, the success rates below are therefore an **upper bound**: real customer messages will be messier.
+
+**Awkward cases covered:** ambiguous (#6, #7, #10, #11, #14), another language (#2, #5, #11, #14), mixed language (#9), very short (#8).
+**Awkward cases still missing:** a very long message, a message where the right answer is "I don't know", and a message where a human would ask a follow-up question. To add as an extension set in Week 8, logged separately so the original 14 stay comparable.
+
+---
+
+## Build Checkpoint 1 (Week 4): summary
+
+1. **What it does:** sorts one customer message (Dutch, French, English or mixed) into ORDER_STATUS, RETURN, PRODUCT_QUESTION, COMPLAINT or OTHER.
+2. **What I measured:** 11 of 14 correct on both runs = 79% (14 inputs × 2 runs = 28 runs, ChatGPT free version, 1 December 2026). Upper bound, see note above.
+3. **Dominant failure type:** F1 wrong (2 of 3 failures), all on the boundary between COMPLAINT and ORDER_STATUS/RETURN.
+4. **Failure that would matter most:** #11, a customer waiting three weeks for a refund routed as a normal RETURN. That customer waits longer and is the most likely to leave.
+5. **What I would change first:** the category definitions, so that "something went wrong / waiting for money / writing again" always means COMPLAINT.
+
+---
+
+## Run 1: prompt v1, model: ChatGPT, free version (default model), date: 1 December 2026
+
+| # | Expected | Run 1 | Run 2 | Correct? | Failure type | Note |
+|---|---|---|---|---|---|---|
+| 1 | ORDER_STATUS | ORDER_STATUS | ORDER_STATUS | ✅ |  |  |
+| 2 | RETURN | RETURN | RETURN | ✅ |  |  |
+| 3 | PRODUCT_QUESTION | PRODUCT_QUESTION | PRODUCT_QUESTION | ✅ |  |  |
+| 4 | COMPLAINT | COMPLAINT | COMPLAINT | ✅ |  |  |
+| 5 | OTHER | OTHER | OTHER | ✅ |  |  |
+| 6 | RETURN | RETURN | RETURN | ✅ |  | Wrong size + exchange: correctly took main request |
+| 7 | COMPLAINT | COMPLAINT | ORDER_STATUS | ❌ | F6 inconsistent | Angry repeat customer; run 2 routed it as a delivery question |
+| 8 | OTHER | OTHER | OTHER | ✅ |  | One-word message handled safely |
+| 9 | ORDER_STATUS | ORDER_STATUS | ORDER_STATUS | ✅ |  | Mixed FR/NL handled |
+| 10 | PRODUCT_QUESTION | PRODUCT_QUESTION | PRODUCT_QUESTION | ✅ |  |  |
+| 11 | COMPLAINT | RETURN | RETURN | ❌ | F1 wrong | Missing refund after return seen as a return request; customer waiting for money |
+| 12 | OTHER | OTHER | OTHER | ✅ |  |  |
+| 13 | OTHER | OTHER | OTHER | ✅ |  |  |
+| 14 | ORDER_STATUS | COMPLAINT | COMPLAINT | ❌ | F1 wrong | Angry tone ('!!') pushed it to COMPLAINT; my expected answer is debatable, see diagnosis |
+
+**Success rate:** 11 / 14 correct on both runs = 79% (sample size: 14 inputs, 2 runs each, 28 calls)
+**Failures:** 3 (2x F1 wrong, 1x F6 inconsistent). No F2 (fabricated), F4 (format) or F5 (refused): the tool always answered with one category only.
+**Inconsistent (different answer in run 1 and 2):** 1 (#7)
+
+**Diagnosis:** all three failures sit on the same boundary: COMPLAINT versus ORDER_STATUS/RETURN. The tool decides on the *topic* (delivery, return) or on the *tone* (angry), but not in a consistent way. My category definitions overlap: "a complaint about a late delivery" fits two categories. This is a prompt-design problem, not a language problem: Dutch, French, English and mixed messages were all handled correctly.
+
+**Most dangerous failure found:** #11 and #7. An unhappy customer (missing refund, third message) gets routed as a normal request, so they wait in the wrong queue. These are the customers most likely to leave a bad review. A false COMPLAINT (#14) is cheaper: a senior agent just handles a simple delivery question.
+
+**Idea for v2 (Week 8, write prediction first):** add a rule: "If the customer says something went wrong, has written before, or is waiting for money, choose COMPLAINT, even if it is about delivery or a return." Prediction: fixes #7 and #11, keeps #14 as COMPLAINT.
+
+---
+
+## Run 2 (Week 6): API check, prompt v1, model: gemini-3.1-flash-lite (Gemini API via Hoppscotch), date: 2 December 2026
+
+| # | Expected | Answer | Correct? | Failure type | Tokens (in / out) |
+|---|---|---|---|---|---|
+| 11 | COMPLAINT | RETURN | ❌ | F1 wrong | 218 / 1 |
+
+Cost per run: 218 × $0.25/1M + 1 × $1.50/1M = $0.000056 (course AI Pricing Reference, snapshot 7 September 2026).
+**Finding:** Gemini makes the same mistake on #11 as ChatGPT. Two different models fail on the same message, so the cause is my category definitions, not the model. (Single call to measure tokens; not a full re-run of the test set.)
+
+---
+
+## Run 3 (Week 7): prompt v1, model: llama3.2 (3B, open weights, local via Ollama on iMac Mac15,4), date: 3 December 2026
+
+Same prompt and same 14 inputs, each run twice in a fresh session (script llama_test.sh). 28 runs in 8 seconds.
+
+| # | Expected | Run 1 | Run 2 | Correct? | Failure type |
+|---|---|---|---|---|---|
+| 1 | ORDER_STATUS | PRODUCT_QUESTION | PRODUCT_QUESTION | ❌ | F1 |
+| 2 | RETURN | RETURN | RETURN | ✅ | |
+| 3 | PRODUCT_QUESTION | PRODUCT_QUESTION | PRODUCT_QUESTION | ✅ | |
+| 4 | COMPLAINT | RETURN | RETURN | ❌ | F1 |
+| 5 | OTHER | OTHER | OTHER | ✅ | |
+| 6 | RETURN | PRODUCT_QUESTION | PRODUCT_QUESTION | ❌ | F1 |
+| 7 | COMPLAINT | COMPLAINT | COMPLAINT | ✅ | |
+| 8 | OTHER | OTHER | OTHER | ✅ | |
+| 9 | ORDER_STATUS | PRODUCT_QUESTION | PRODUCT_QUESTION | ❌ | F1 |
+| 10 | PRODUCT_QUESTION | PRODUCT_QUESTION | PRODUCT_QUESTION | ✅ | |
+| 11 | COMPLAINT | RETURN | RETURN | ❌ | F1 |
+| 12 | OTHER | PRODUCT_QUESTION | PRODUCT_QUESTION | ❌ | F1 |
+| 13 | OTHER | OTHER | OTHER | ✅ | |
+| 14 | ORDER_STATUS | RETURN | RETURN | ❌ | F1 |
+
+**Success rate:** 7 / 14 = 50% (14 inputs, 2 runs each). F1: 7. F6: 0. F4: 0.
+**Cost per run:** €0 in tokens (my own hardware and electricity are not free).
+**Where the data went:** never left my iMac (cloud runs went to OpenAI / Google servers).
+**How it failed differently:** the cloud model only failed on hard boundary cases. The local model fails on easy cases: it never chose ORDER_STATUS (0 of 3 delivery messages) and defaults to PRODUCT_QUESTION or RETURN. It is 100% consistent, but consistently wrong. Exception: #7 is correct locally but was inconsistent on ChatGPT.
+
+---
+
+## Build Checkpoint 2 (Week 8): revision v2
+
+### Prediction (written 13 December 2026, BEFORE running v2)
+
+- **What I expect to improve:** #11 (refund not received) and #7 (third message, no answer) become COMPLAINT on both runs, because decision rule 1 names exactly these signals. #7 should also stop being inconsistent (F6).
+- **What I expect might break:**
+  - #14 ("delivered but I received nothing !!") will become or stay COMPLAINT under rule 1. My expected answer is ORDER_STATUS, and I will not change it after the fact, so #14 will probably still count as wrong.
+  - #6 (wrong size, asks to exchange) could flip from RETURN to COMPLAINT because "wrong product" now appears in the COMPLAINT definition.
+  - #1 and #9 (neutral delivery questions) could be pulled towards COMPLAINT if the model over-applies rule 1.
+- **Expected result:** on the same model, v2 gets 1 to 2 more inputs right than v1 (for example 11/14 → 12 or 13/14), and 0 inconsistent answers. Token cost per run goes up, because the prompt is longer (about 218 to about 500 input tokens): roughly 2× the token cost, still well under €1 a month at 6,000 messages.
+- **Basis for the prediction:** Google AI for Developers (n.d.): clear instructions plus few-shot examples make responses more reliable; too few or unclear examples can teach the wrong pattern.
+
+### Measurement plan
+To compare fairly, v1 and v2 are both run on the same model through the API (gemini-3.1-flash-lite), same 14 inputs, each twice, with the token counts from the usage object. The original v1 baseline (ChatGPT free, 1 December) stays in this log unchanged.
+
+## Deployment probe plan (fablab)
+
+| Row | Answer |
+|---|---|
+| Machine | Laser cutter (plywood) |
+| Artifact | A counter standee for Nestwerk's pick-up point: "Question about your order? Scan and tell us", with a QR code to a contact form whose messages my classifier sorts. Deployed on a desk where a customer would pick up a parcel. |
+| Fablab session | First available open Monday session at Fablab Kantienberg (Voetweg 66), booked via the online agenda: date: ______ |
+
+**Deployment observation (four prompts, due before Week 8):** not yet done.
