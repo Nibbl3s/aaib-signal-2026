@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Is 79% Good Enough? What an AI Inbox Sorter Is Really Worth to a Belgian Webshop — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 4 · AI in Customer Service for Belgian and Dutch Webshops</div>
+<h1>Is 79% Good Enough? What an AI Inbox Sorter Is Really Worth to a Belgian Webshop</h1>
+<div class="byline">Miraç Yaldızkaya · 2026-12-01</div>
+<p>Every Belgian webshop hears the same pitch: let AI sort your customer emails. So I built that tool, tested it on 14 customer messages in Dutch, French and English, and it got 11 right. The real question is not whether 79% sounds good. It is what 79% is worth in euros.</p>
+<h2>The candidate</h2>
+<p>Customer service is where a webshop's value chain leaks time. Every message has to be read and forwarded to the right person before anyone actually helps the customer. My tool reads a message and returns one of five categories: order status, return, product question, complaint or other. It passes the five-criterion filter. It is repetitive (hundreds of messages a day), pattern-based (short texts), error-tolerant (an agent still reads every message) and verifiable (each message has exactly one correct category). The fifth criterion, cost-justifiable, is the one this post tests.</p>
+<h2>The numbers</h2>
+<p>Take a mid-sized shop with 200 messages a day, so 6,000 a month (est.). Sorting one by hand takes about a minute (est.). At the loaded cost of a Belgian support agent, €33 an hour, that is €0.55 per message, or €3,300 a month if the tool were perfect.</p>
+<p>It is not perfect, so I calculated with the measured 79%:</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Formula</th>
+<th>Per month</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time saved</td>
+<td>4,740 correct sorts × €0.55</td>
+<td>€2,607</td>
+</tr>
+<tr>
+<td>Revenue gained</td>
+<td>no measurable effect (conservative)</td>
+<td>€0</td>
+</tr>
+<tr>
+<td>Cost avoided</td>
+<td>already inside time saved</td>
+<td>€0</td>
+</tr>
+<tr>
+<td>Risk reduced</td>
+<td>the tool misroutes complaints, so risk rises</td>
+<td>€0</td>
+</tr>
+<tr>
+<td><strong>Gross benefit</strong></td>
+<td></td>
+<td><strong>€2,607</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Then the costs. The 21% that go wrong are 1,260 messages a month. If an agent needs two minutes (est.) to notice and re-route each one, that is 1,260 × €1.10 = <strong>€1,386</strong>. The AI itself is almost free: about 250 input and 5 output tokens per message at budget-tier pricing ($0.20 and $1.20 per million tokens) comes to <strong>€0.31 a month</strong>. Add a weekly one-hour spot check (€143) and maintenance (€50), and the running cost is €1,579.</p>
+<p><strong>Net benefit: €1,028 a month, about €12,300 a year.</strong> With an estimated €3,000 setup, the tool pays for itself in 2.9 months.</p>
+<p>That looks like a clear yes. But look at which line is biggest: the cost of errors is more than 4,000 times the cost of the tokens. That is the line I tested next.</p>
+<h2>The pressure test</h2>
+<p>What if my estimates are 50% off? If the shop gets half the messages (3,000 a month), the net benefit falls to €418 a month and payback stretches to 7 months. If fixing a wrong sort takes 3 minutes instead of 2, it falls to €335. If both happen at once, only €71 a month is left. The case survives, but only just.</p>
+<p>The accuracy is just as fragile. Every correct sort earns €0.55 and every wrong one costs €1.10, so one mistake cancels two successes. That puts break-even at <strong>69% accuracy</strong>, only 10 points below my 79%. At a 50% error rate the shop <em>loses</em> €1,843 a month.</p>
+<p>So my weakest number is not the 79%. It is the 2 minutes, which I estimated rather than measured: at 3.5 minutes the benefit is zero. And 14 messages that I wrote myself is a small sample, so 79% is an upper bound.</p>
+<h2>The insight</h2>
+<p>The failures were not random. All three sat on the same boundary: complaint versus delivery or return. A customer who had been waiting three weeks for a refund was filed as a normal return. Those are exactly the customers who leave bad reviews, so the real cost of those errors is higher than my €1.10 average.</p>
+<p>My conclusion is that this tool is worth a four-week pilot, not a purchase. The pilot should measure two things on real messages: the accuracy, and how long it really takes an agent to fix a wrong sort. It should also compare the tool against the free option, a simple "What is your question about?" dropdown in the contact form.</p>
+<h2>The question</h2>
+<p>If a webshop can get most of this value from a free dropdown menu, what exactly is the AI being paid for?</p>
+<hr />
+<p><em>AI disclosure: Claude (Anthropic) helped me structure the value calculation, check the arithmetic and draft this post. The test results come from my own Build runs.</em></p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>
