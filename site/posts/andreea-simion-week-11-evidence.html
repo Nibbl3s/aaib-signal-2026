@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 11 — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 11 · </div>
+<h1>Week 11</h1>
+<div class="byline">andreea-simion · </div>
+<h2>Week 11 — Cross-Domain Transfer (<code>The Advisor</code>)</h2>
+<p><strong>Student:</strong> Andreea Simion<br />
+<strong>Beat:</strong> The Psychology of AI Adoption in the Workplace (HR &amp; Change Management at TechCorp Belgium)<br />
+<strong>Skill:</strong> Cross-domain transfer<br />
+<strong>Date:</strong> December 15, 2026  </p>
+<hr />
+<h2>1. Field Sheet — Unfamiliar Sector (Activity 1)</h2>
+<p><strong>Chosen Sector:</strong> Healthcare — Hospital Clinical Documentation &amp; Triage Support (Belgium)<br />
+<strong>Scenario:</strong> Evaluating an AI clinical-intake and note-summarization assistant for a Belgian hospital network before hospital-wide clinical deployment.</p>
+<h3>10-Skill Field-Work Table</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">#</th>
+<th style="text-align: left;">Skill</th>
+<th style="text-align: left;">The Question</th>
+<th style="text-align: left;">Your Answer (for this sector)</th>
+<th style="text-align: left;">What's different from your beat?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;"><strong>Cost literacy</strong></td>
+<td style="text-align: left;">What does this AI cost per month at projected volume? Estimate tokens, calls, and total cost.</td>
+<td style="text-align: left;">Illustrative clinical estimate: a multi-department hospital processing 6,000 triage/intake notes per month at ~1,500 input tokens (patient history + intake note + clinical rubric) and ~300 output tokens per note equals 9,000,000 input tokens and 1,800,000 output tokens/month. Even if API token fees are low (tens to low hundreds of euros/month on lightweight commercial tiers), total monthly cost is dominated by EHR integration, clinical QA audit time, security/DPO overhead, and medical-device compliance rather than raw API tokens.</td>
+<td style="text-align: left;">My workplace feedback classifier processes short employee comments (~22–300 tokens/call) where token spend is tiny (~€0.01–€0.50/month) and error remediation is HR sorting time rather than clinical audit and medical-device governance.</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;"><strong>Capability skepticism</strong></td>
+<td style="text-align: left;">Can the AI actually do this? What are the hallucination risks? What's the modality match?</td>
+<td style="text-align: left;">Text-to-text summarization of structured intake notes is a plausible modality match <em>only</em> as a clinician-reviewed draft. Hallucinating a symptom, omitting an allergy, or misstating triage urgency creates direct patient-safety risk; deterministic clinical rules and physician judgment must govern care decisions.</td>
+<td style="text-align: left;">In workplace AI adoption, hallucinations distort HR barrier dashboards or trigger the wrong training module; in healthcare, a fabricated or omitted detail can directly alter patient treatment.</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;"><strong>Vendor claim detection</strong></td>
+<td style="text-align: left;">What would a vendor's proposal say? What claims would be Fact, Aspiration, or Avoidance?</td>
+<td style="text-align: left;">A typical clinical AI pitch claims: <em>"Supports Dutch, French, and English text input"</em> (<strong>Fact</strong> — checkable capability), <em>"Will cut clinician documentation time by up to 40%"</em> (<strong>Aspiration</strong> — future/conditional projection), and <em>"Validated across 50+ European hospitals with 96% clinical accuracy"</em> without public peer-reviewed trial links (<strong>Avoidance</strong> — uncheckable past performance claim).</td>
+<td style="text-align: left;">HR vendors make <strong>Avoidance</strong> claims around unverified "burnout prediction" or "93% sentiment accuracy"; clinical vendors make <strong>Avoidance</strong> claims around unverified diagnostic/triage accuracy and time-saved figures.</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;"><strong>Value quantification</strong></td>
+<td style="text-align: left;">What's the ROI? What does the AI replace or improve? Quantify in euros.</td>
+<td style="text-align: left;">Illustrative ROI model (assumptions labelled): if 6,000 monthly notes save 2 minutes of clinician charting per note at €75/hr loaded clinical time, gross time value is 200 hrs × €75 = <strong>€15,000/month (€180,000/year)</strong>. Subtracting clinical verification time (e.g., 1 minute/note on 20% flagged notes = 20 hrs × €75 = €1,500/month), integration/compliance maintenance (~€4,000/month), and API/hosting (~€300/month) leaves ~€9,200/month net—<em>provided</em> adverse clinical error costs remain near zero.</td>
+<td style="text-align: left;">My TechCorp HR classifier quantifies value via €44/hr recruiter sorting time saved (25 hrs down to 5 hrs/month = €10,710/year gross value minus €2,981 Year 1 cost = €7,729 net Year 1 value); hospital ROI is far more sensitive to clinical liability and mandatory verification time.</td>
+</tr>
+<tr>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;"><strong>Market mechanism thinking</strong></td>
+<td style="text-align: left;">Who controls access to this company's customers? Would an AI agent recommend them?</td>
+<td style="text-align: left;">Patients do not pick hospital triage tools via a consumer chatbot. Hospital medical boards, chief medical information officers (CMIOs), DPOs, procurement committees, referring GPs, and reimbursement rules (NIHDI / RIZIV-INAMI) control adoption. An AI agent would not bypass clinical procurement.</td>
+<td style="text-align: left;">In my Week 5 GEO audit (MindGym vs. ChangeLab), HR buyers and AI assistants surface consultancies via web presence and authority; in hospital care, institutional governance and clinical gatekeepers control access.</td>
+</tr>
+<tr>
+<td style="text-align: left;">6</td>
+<td style="text-align: left;"><strong>Cost projection</strong></td>
+<td style="text-align: left;">What does this cost at 10x scale? When do unit economics break?</td>
+<td style="text-align: left;">Scaling from 6,000 to 60,000 notes/month across a multi-hospital network increases token spend roughly 10x (~€3,000/month), which stays manageable—but unit economics break immediately if false-negative triage flags or clinician double-checking time exceeds ~3–4 minutes per note, erasing saved charting time.</td>
+<td style="text-align: left;">In my HR classifier, unit economics break when error rates exceed ~10% and HR remediation labor eats the €7,729 net gain; in healthcare, clinician review bottlenecks and safety incidents break the model before token cost ever does.</td>
+</tr>
+<tr>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;"><strong>Lock-in detection</strong></td>
+<td style="text-align: left;">Are you locked into a vendor? What's the migration path?</td>
+<td style="text-align: left;">High lock-in risk if clinical prompts, triage scoring, and structured templates are embedded inside a proprietary EHR module or certified medical-device wrapper; swapping models requires re-validating clinical safety, retraining clinicians, and updating MDR/compliance documentation.</td>
+<td style="text-align: left;">My HR sentiment classifier scores 3/15 (Low Lock-In) because prompts and logs live in plain <code>.md</code>/<code>.json</code> files behind a thin API wrapper that can switch to local Llama-3-8B in under 4 hours.</td>
+</tr>
+<tr>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;"><strong>Design defense</strong></td>
+<td style="text-align: left;">How would you architect this? Can you defend each choice?</td>
+<td style="text-align: left;">Keep patient records inside an EU/hospital-hosted boundary, strip/pseudonymize direct identifiers before model inference, require explicit clinician sign-off before anything enters the medical record, log every prompt/output for audit, and fall back to standard structured EHR intake templates if the AI service degrades.</td>
+<td style="text-align: left;">Northwind/TechCorp's five-layer Connect architecture pairs a lightweight commercial API with human review and a local/SQL fallback; healthcare requires stricter data boundaries, pseudonymization, and clinical audit trails.</td>
+</tr>
+<tr>
+<td style="text-align: left;">9</td>
+<td style="text-align: left;"><strong>Attack surface thinking</strong></td>
+<td style="text-align: left;">How could this be attacked? What's the worst case?</td>
+<td style="text-align: left;"><strong>Indirect prompt injection</strong> hidden in external referral letters or patient-submitted text manipulating a triage summary; <strong>special-category health data leakage</strong> via external logs/APIs; and <strong>confidently-wrong clinical summaries</strong> rubber-stamped by fatigued staff. Worst case: delayed urgent care, wrong clinical action, or breach of sensitive patient health records.</td>
+<td style="text-align: left;">In TechCorp/Northwind, worst cases involve employee privacy leaks, distorted HR sentiment reports, or inaccurate operational replies; in healthcare, direct physical patient harm is the ceiling.</td>
+</tr>
+<tr>
+<td style="text-align: left;">10</td>
+<td style="text-align: left;"><strong>Regulatory reasoning</strong></td>
+<td style="text-align: left;">What's the EU AI Act classification? GDPR implications? Sector-specific regulations?</td>
+<td style="text-align: left;"><strong>GDPR Article 9</strong> (explicit ban on processing special-category health data unless a strict Art. 9(2) clinical/public-health exemption applies, plus DPIA under Art. 35); <strong>EU AI Act</strong> (High-Risk if qualifying as a safety component/medical device under Annex I or high-risk health/triage decision system under Annex III, requiring risk management, data governance, transparency, and human oversight); <strong>EU Medical Device Regulation (MDR 2017/745)</strong>; and Belgian oversight by <strong>FAMHP / FAGG</strong> and the <strong>Belgian Data Protection Authority (APD/GBA)</strong>.</td>
+<td style="text-align: left;">My TechCorp HR classifier is scoped as Low-Risk under the EU AI Act (used only for aggregate trend spotting with human review, avoiding individual automated profiling under GDPR Art. 22); healthcare triggers GDPR Art. 9, MDR, and High-Risk AI Act obligations immediately.</td>
+</tr>
+</tbody>
+</table>
+<h3>Seven-Row Field Recording Table</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Yours</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Sector</strong></td>
+<td style="text-align: left;">Healthcare — Belgian Hospital Clinical Documentation &amp; Triage Support</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Two real companies found</strong></td>
+<td style="text-align: left;"><strong>UZ Leuven</strong> (University Hospitals Leuven — major Belgian academic hospital deploying structured EHR/clinical decision workflows) and <strong>AZ Delta</strong> (Roeselare/West Flanders hospital network active in clinical data science and hospital AI/analytics)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Real vendor + one claim they make</strong></td>
+<td style="text-align: left;"><strong>Bingli</strong> (Belgian clinical intake/pre-consultation interview software) / clinical documentation AI vendors in European hospitals — claiming structured patient intake saves consultation time and improves triage preparation (a claim requiring independent clinical trial evidence rather than vendor pilot summaries)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Regulator or standard that applies</strong></td>
+<td style="text-align: left;"><strong>EU AI Act</strong> (Regulation (EU) 2024/1689 — Annex I / Annex III), <strong>GDPR Article 9 &amp; Article 35</strong> (special-category health data &amp; DPIA), <strong>EU Medical Device Regulation (MDR 2017/745)</strong>, and Belgian authorities <strong>FAMHP / FAGG</strong> (Federal Agency for Medicines and Health Products) &amp; <strong>APD/GBA</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>The skill that was hardest to apply here, and why</strong></td>
+<td style="text-align: left;"><strong>Regulatory reasoning &amp; capability skepticism</strong>, because determining when an intake/summarization tool crosses from administrative note-taking into a regulated medical device under MDR / EU AI Act Annex I—and setting acceptable clinical false-negative thresholds—requires medical and health-law expertise I do not hold.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>One thing the brief got wrong, or left out</strong></td>
+<td style="text-align: left;">Treating "healthcare AI" as a single uniform risk bucket leaves out the sharp boundary between administrative back-office tools (scheduling/billing) and clinical triage/documentation tools that touch patient care and trigger MDR and GDPR Article 9.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>One thing an insider would immediately tell me I have wrong</strong></td>
+<td style="text-align: left;">Assuming a hospital can pilot a clinical AI tool in a few weeks using a commercial API key—hospital DPO sign-off, Medical Ethics Committee / clinical governance review, EHR integration, and MDR scoping take months before a single live patient note is processed.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. Transfer Reflection (Activity 1, Step 4)</h2>
+<ol>
+<li><strong>Which questions were identical to your beat? (At least three)</strong></li>
+</ol>
+<ul>
+<li><strong>Cost literacy:</strong> Estimating input/output token volume, per-call unit cost, and recognizing that human verification/remediation labor outweighs raw API token spend.</li>
+<li><strong>Capability skepticism:</strong> Testing whether the model actually handles messy, multilingual inputs reliably without hallucinating or omitting critical nuance, and enforcing human-in-the-loop review.</li>
+<li><strong>Vendor claim detection &amp; lock-in detection:</strong> Separating checkable <strong>Facts</strong> from <strong>Aspirations</strong> and uncheckable past <strong>Avoidances</strong>, and checking whether prompts, workflows, and data can be migrated without rebuilding the whole stack.</li>
+</ul>
+<ol start="2">
+<li><strong>Which answers changed completely? (At least three)</strong></li>
+</ol>
+<ul>
+<li><strong>Regulatory reasoning:</strong> Moving from a Low-Risk aggregate HR trend tool (GDPR Art. 6 transparency, avoiding Art. 22 automated profiling) to <strong>GDPR Article 9</strong> special-category health data, <strong>EU MDR</strong>, <strong>FAMHP/FAGG</strong> oversight, and <strong>EU AI Act</strong> High-Risk rules.</li>
+<li><strong>Error cost &amp; capability threshold:</strong> Moving from an HR classification mistake (€2.20 / 3 minutes of recruiter correction time) to a clinical omission or triage error where patient safety and medical liability are at stake.</li>
+<li><strong>Market mechanism thinking:</strong> Moving from HR buyers and AI-assisted search discovery (where GEO visibility matters) to institutional hospital procurement, medical boards, DPOs, and NIHDI/RIZIV reimbursement rules.</li>
+</ul>
+<ol start="3">
+<li><strong>Which skill was hardest to apply, and why?</strong></li>
+</ol>
+<ul>
+<li><strong>Regulatory reasoning</strong> (paired with <strong>capability skepticism</strong>), because I am not a clinician or health-law specialist: judging the exact legal line where clinical summarization becomes a medical device under MDR / EU AI Act Annex I—and knowing what false-negative rate is clinically tolerable—cannot be solved by general AI cost math alone.</li>
+</ul>
+<ol start="4">
+<li><strong>What did you need to look up, and what did you assume?</strong></li>
+</ol>
+<ul>
+<li><strong>Looked up:</strong> How GDPR Article 9 governs health data processing, how the EU AI Act interacts with EU MDR (2017/745) for clinical software, and which Belgian regulators oversee hospitals and medical devices (FAMHP/FAGG and APD/GBA), plus real Belgian hospital examples (UZ Leuven, AZ Delta).</li>
+<li><strong>Assumed:</strong> I initially assumed a hospital could run a lightweight human-in-the-loop API pilot with pseudonymized text on a timeline similar to an enterprise HR pilot, and used illustrative volume/clinician-rate assumptions (6,000 notes/month, €75/hr) because internal hospital triage timings are not publicly published.</li>
+</ul>
+<ol start="5">
+<li><strong>What is the one thing an insider would immediately tell you that you got wrong?</strong></li>
+</ol>
+<ul>
+<li>A hospital CMIO or DPO would immediately point out that <strong>clinical governance, MDR qualification, and EHR integration—not token pricing or model selection—are the real bottleneck</strong>, and that even "pseudonymized" free-text clinical notes often contain indirect patient identifiers that cannot leave hospital-approved infrastructure.</li>
+</ul>
+<hr />
+<h2>3. Transfer Brief — Back to My Own Beat (Activity 4)</h2>
+<p><strong>Beat:</strong> The Psychology of AI Adoption in the Workplace (HR &amp; Change Management at TechCorp Belgium)<br />
+<strong>Running System:</strong> Employee feedback barrier classifier (sorting multilingual employee comments into six psychological adoption barriers for the CHRO, using a modular Connect architecture with human-in-the-loop review).</p>
+<h3>10-Skill Transfer Brief Table</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">#</th>
+<th style="text-align: left;">Skill</th>
+<th style="text-align: left;">The Answer (for Workplace AI Adoption / HR)</th>
+<th style="text-align: left;">What's Universal</th>
+<th style="text-align: left;">What's Sector-Specific</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;"><strong>Cost literacy</strong></td>
+<td style="text-align: left;">On <code>gemini-3.1-flash-lite</code> (measured Week 6), API token cost is tiny (~$0.0000460/call on short inputs; still under €0.50/month for 300 full classifier prompts + comments), whereas human review and error correction drive real monthly cost.</td>
+<td style="text-align: left;">Modeling input/output tokens, call volume, and total cost—and never mistaking low token fees for total operating cost.</td>
+<td style="text-align: left;">In workplace HR adoption, low-unit-cost error-remediation labor (€2.20 per wrong label at €44/hr × 3 min) and employee onboarding friction dominate over token bills.</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;"><strong>Capability skepticism</strong></td>
+<td style="text-align: left;">In my Build log (10 multilingual inputs run twice = 20 runs), the baseline cloud prompt scored <strong>70% (7/10 consistent passes)</strong>, failing on mixed-sentiment nuance (<code>F6</code> inconsistency) and short ambiguous comments (<code>F2</code> fabricated context); mandatory HR review is required.</td>
+<td style="text-align: left;">Testing claims empirically with expected outputs written first, running twice for consistency, and matching modality to task.</td>
+<td style="text-align: left;">Workplace feedback relies on sarcasm, mixed emotions (e.g., excitement paired with job fear), and Dutch/French nuance that models misread or over-interpret.</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;"><strong>Vendor claim detection</strong></td>
+<td style="text-align: left;">HR tech vendors routinely claim <em>"93% sentiment accuracy"</em> or <em>"reduces change resistance by 35%"</em> without auditable methodology (<strong>Avoidance</strong>) or promise future engagement gains (<strong>Aspiration</strong>).</td>
+<td style="text-align: left;">Applying the checkability test: separating verifiable <strong>Facts</strong> from future <strong>Aspirations</strong> and uncheckable past <strong>Avoidances</strong>.</td>
+<td style="text-align: left;">Workplace psychology vendors often disguise employee monitoring/surveillance tools as "well-being" or "adoption coaching," triggering employee backlash.</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;"><strong>Value quantification</strong></td>
+<td style="text-align: left;">At TechCorp Belgium (300 comments/month; 25 hrs manual sorting reduced to 5 hrs/month at €44/hr loaded HR cost = €10,560 time saved + €150 turnover-risk buffer = <strong>€10,710/year gross value</strong>), subtracting <strong>€2,981 Year 1 cost</strong> (setup, maintenance, tokens, and €2,376 measured 30% error cost) yields <strong>€7,729/year net benefit</strong> and a <strong>0.8-month payback</strong>.</td>
+<td style="text-align: left;">Quantifying baseline effort vs. post-AI benefit across clear formulas, explicitly pricing measured error rates, and stress-testing key assumptions.</td>
+<td style="text-align: left;">Value in HR adoption depends on unlocked HR capacity and preventing change-fatigue/turnover friction—not direct product revenue—and collapses if error rates exceed ~10% without prompt improvement.</td>
+</tr>
+<tr>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;"><strong>Market mechanism thinking</strong></td>
+<td style="text-align: left;">In my Week 5 GEO audit, global generalist firms (e.g., MindGym at 14/18) appear far more often in AI-assisted discovery than niche workplace-psychology consultancies (e.g., ChangeLab at 4/18).</td>
+<td style="text-align: left;">Understanding who controls buyer discovery and selection, and testing how AI intermediaries surface or omit providers.</td>
+<td style="text-align: left;">Enterprise HR buyers select adoption partners through CHRO networks, works-council trust, and proven change-management credibility—not search visibility alone.</td>
+</tr>
+<tr>
+<td style="text-align: left;">6</td>
+<td style="text-align: left;"><strong>Cost projection</strong></td>
+<td style="text-align: left;">Scaling from 300 to 30,000+ comments/month keeps token spend low (under ~€50/month on Flash-Lite), but unit economics break as soon as error-remediation hours exceed ~10% error rate (and in my Week 4 50% error-rate stress test, net Year 1 value drops from €7,729 to €2,449).</td>
+<td style="text-align: left;">Projecting costs across scale stages and solving explicitly for the break-even threshold where unit economics fail.</td>
+<td style="text-align: left;">In employee feedback triage, human HR review capacity and error-correction labor—not API compute—create the real scaling ceiling.</td>
+</tr>
+<tr>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;"><strong>Lock-in detection</strong></td>
+<td style="text-align: left;">Storing prompts, categories, and logs in open <code>.md</code>/<code>.json</code> files behind a thin API wrapper scores <strong>3/15 (Low Lock-In)</strong> with a &lt;4-hour migration path and a tested local fallback (<strong>Llama-3-8B via Ollama</strong>, scoring <strong>60% (6/10)</strong> with Dutch nuance and JSON format drift trade-offs).</td>
+<td style="text-align: left;">Auditing portability, pricing exposure, and exit effort before committing, and testing a fallback model on identical inputs.</td>
+<td style="text-align: left;">Workplace HR tools risk trapping sensitive employee feedback inside proprietary HR suites or breaking employee trust if a tool changes abruptly without notice.</td>
+</tr>
+<tr>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;"><strong>Design defense</strong></td>
+<td style="text-align: left;">A modular <strong>Connect</strong> design: strip employee names/IDs before API calls, classify into six adoption barriers, route low-confidence or high-stakes flags (such as <em>Job Security Fear</em>) to HR review, log decisions, and retain a local/manual fallback.</td>
+<td style="text-align: left;">Defending every architectural layer against real failure modes, cost constraints, and fallback needs.</td>
+<td style="text-align: left;">In workplace AI adoption, architecture must visibly protect employee anonymity and keep humans in charge so staff do not feel surveilled or judged by an algorithm.</td>
+</tr>
+<tr>
+<td style="text-align: left;">9</td>
+<td style="text-align: left;"><strong>Attack surface thinking</strong></td>
+<td style="text-align: left;">Four core risks: <strong>indirect prompt injection</strong> (<code>[PI]</code>) hidden inside employee free-text comments, <strong>PII/employee data leakage</strong> (<code>[DL]</code>), <strong>shadow AI</strong> (<code>[SA]</code>) when staff paste internal feedback into public chatbots, and <strong>confidently-wrong labels</strong> (<code>[CW]</code>) rubber-stamped by busy HR reviewers.</td>
+<td style="text-align: left;">Mapping input entry points, data flows, abuse paths, and both worst-case and most-likely operational failures.</td>
+<td style="text-align: left;">In workplace AI, employee distrust and rollout friction directly fuel <strong>shadow AI</strong> (<code>[SA]</code>), while rubber-stamping wrong labels damages psychological safety.</td>
+</tr>
+<tr>
+<td style="text-align: left;">10</td>
+<td style="text-align: left;"><strong>Regulatory reasoning</strong></td>
+<td style="text-align: left;">Scoped as <strong>Low-Risk under the EU AI Act</strong> (Regulation (EU) 2024/1689) because it summarizes aggregate adoption barriers with mandatory human review rather than scoring, profiling, or making employment decisions about individuals (avoiding <strong>EU AI Act Annex III</strong> high-risk employment triggers and <strong>GDPR Article 22</strong> automated decision-making, while honoring <strong>GDPR Art. 6/13</strong> transparency and data minimization).</td>
+<td style="text-align: left;">Checking AI Act risk tiers, GDPR data rules, human oversight requirements, and governance boundaries before rollout.</td>
+<td style="text-align: left;">Workplace HR tools sit inches away from <strong>EU AI Act Annex III</strong> (employment/worker management) and Belgian works-council / employee-privacy rules if used to evaluate individuals instead of aggregate trends.</td>
+</tr>
+</tbody>
+</table>
+<h3>Two Summary Lists</h3>
+<h4>Three Universal Principles (True Here and in Every Sector)</h4>
+<ol>
+<li><strong>Error-remediation labor beats raw token cost:</strong> Cheap API tokens never make an AI business case viable on their own; unmeasured error rates and human verification time decide real unit economics.</li>
+<li><strong>Vendor claims require independent verification on your own inputs:</strong> Separating checkable <strong>Facts</strong> from future <strong>Aspirations</strong> and uncheckable past <strong>Avoidances</strong>—and testing models twice on your own edge cases—is mandatory in every domain.</li>
+<li><strong>Architecture and regulatory boundaries determine deployability:</strong> Portability, human-in-the-loop checkpoints, attack-surface controls, and legal fit decide whether a prototype survives real-world use.</li>
+</ol>
+<h4>Three Sector-Specific Risks (What a Generalist Would Miss in Workplace AI Adoption)</h4>
+<ol>
+<li><strong>Surveillance Backlash &amp; Trust Collapse ("Big Brother" Effect):</strong> A generalist treating employee comments like generic customer support tickets misses that employees fear management surveillance; if staff suspect feedback analysis is used to monitor or penalize individuals, psychological safety collapses and adoption stalls.</li>
+<li><strong>Misclassifying Psychological Barriers into the Wrong Intervention:</strong> Confusing <em>Job Security Fear</em> or <em>Change Fatigue</em> with <em>Usability/Complexity</em> (as seen when models misread mixed or short comments) leads HR to offer software tutorials when employees actually need workload relief, role clarity, or leadership reassurance.</li>
+<li><strong>Shadow AI Driven by Rollout Friction (<code>[SA]</code>):</strong> When an official AI workflow feels clunky, slow, or overly restrictive during high-workload periods, employees and HR staff bypass governance and paste sensitive internal text into unapproved public tools—creating silent GDPR leaks and unmonitored decisions.</li>
+</ol>
+<hr />
+<p><strong>AI use:</strong> Drafted and structured with Gemini based on my Week 11 field work and Weeks 1–10 course artifacts; I verified all calculations, regulatory references, sector examples, and beat-specific figures myself.</p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>
