@@ -68,4 +68,4 @@ So my question is: if the coach forgets the label and a student learns something
 
 ---
 
-*AI use: Gemini asked me questions, found and checked sources, helped score my tests and wrote a first draft from my answers. I ran the 48 tests myself. The opinions and decisions are mine, and I read the text and added my own words before publishing. Test results: `build/rerun-sheet.md`.*
+*AI use: Claude asked me questions, found and checked sources, helped score my tests and wrote a first draft from my answers. The study coach I tested runs on Gemini, and I ran the 48 tests myself. The opinions and decisions are mine, and I read the text and added my own words before publishing. Test results: `build/rerun-sheet.md`.*
