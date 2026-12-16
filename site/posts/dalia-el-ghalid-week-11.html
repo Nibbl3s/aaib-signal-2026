@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Car Factory Taught Me Where to Put the Human — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 11 · AI as a Personal Study Coach</div>
+<h1>A Car Factory Taught Me Where to Put the Human</h1>
+<div class="byline">Dalia El-Ghalid · 2026-12-16</div>
+<p>I thought AI in companies started with ChatGPT. Then I looked at car factories. Volvo Cars already used an AI camera system in its Torslanda plant in Sweden in <a href="https://www.assemblymag.com/articles/96075-ai-based-vision-technology-aids-vehicle-inspection">February 2020</a>, almost three years before ChatGPT. It looks for scratches and dents as small as 0.5 mm.</p>
+<h2>Ten skills, two worlds</h2>
+<p>I compared my study coach with our class scenario: a factory that checks 12,000 car parts a day, with less than 0.4 seconds per part.</p>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Car factory</th>
+<th>My study coach</th>
+<th>Same?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cost literacy</td>
+<td>Cost per part checked</td>
+<td>Cost per slide deck</td>
+<td>Question same, unit different</td>
+</tr>
+<tr>
+<td>Capability</td>
+<td>Looks at photos</td>
+<td>Reads and explains text</td>
+<td>Different</td>
+</tr>
+<tr>
+<td>Vendor claims</td>
+<td>Cognex: <a href="https://www.automate.org/vision/news/cognex-introduces-world-s-first-industrial-smart-camera-powered-by-deep-learning/anc">"human-like"</a> decisions</td>
+<td>"No hallucinations"</td>
+<td>Same trick</td>
+</tr>
+<tr>
+<td>Value</td>
+<td>Less waste, fewer recalls</td>
+<td>Less study time lost</td>
+<td>Different</td>
+</tr>
+<tr>
+<td>Market</td>
+<td>Big car brands decide</td>
+<td>Students can just open ChatGPT</td>
+<td>Different</td>
+</tr>
+<tr>
+<td>Cost at scale</td>
+<td>New cameras for every line</td>
+<td>More use, more tokens</td>
+<td>Different</td>
+</tr>
+<tr>
+<td>Lock-in</td>
+<td>Cameras and machines</td>
+<td>AI provider</td>
+<td>Question same</td>
+</tr>
+<tr>
+<td>Design</td>
+<td>Check rejected parts afterwards</td>
+<td>Label the answer for the student</td>
+<td>Different</td>
+</tr>
+<tr>
+<td>Attacks</td>
+<td>Someone changes the camera settings</td>
+<td>Hidden instructions in a PDF</td>
+<td>Different</td>
+</tr>
+<tr>
+<td>Rules</td>
+<td>Product safety</td>
+<td>Student data, AI label</td>
+<td>Different</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Three things are the same everywhere.</strong> You need to know what one unit costs. You can't trust a vendor's best number, because real data is messy. And a human check only works if it fits the speed of the work.</p>
+<h2>Which mistake is worse?</h2>
+<p>In the scenario, throwing away a good part costs about €40. Letting a bad part through can mean a recall of more than €100,000. So the factory would rather reject too much.</p>
+<p>I think the same is true for students. Being too careful just gives you too much information. Teaching something wrong spreads, and it can cause problems later.</p>
+<p>I tested this with 12 short slide texts that I wrote myself, two prompts and two runs each (48 runs):</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Simple prompt</th>
+<th>Strict prompt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Slides passed</td>
+<td>7 of 12</td>
+<td>2 of 12</td>
+</tr>
+<tr>
+<td>Added something that is not on the slide</td>
+<td>5</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Warned too much</td>
+<td>0</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<p>If you only look at the score, the simple prompt wins. But it never told the student clearly which parts it had added. The strict prompt failed ten times, but only by being too careful. I had predicted 10 and 9, so I was wrong about both.</p>
+<p>You can compare AI to a child. If you say "set the table", everyone does it differently, because they don't know what you expect. The fewer instructions you give, the more room there is to do things you didn't ask for.</p>
+<h2>Three risks only my sector has</h2>
+<ol>
+<li><strong>A wrong answer is hard to see.</strong> A scratch is visible. A wrong formula looks just as professional as a right one.</li>
+<li><strong>Students can leave in one click.</strong> If my coach only says "verify in class", they open ChatGPT, where nobody checks anything.</li>
+<li><strong>One extra feature can change the law.</strong> My coach explains, but it doesn't grade. If it started scoring students, it could become high-risk under the EU AI Act. The factory has a line like that too: since this year, quality control that has <a href="https://www.bsigroup.com/en-GB/insights-and-media/insights/blogs/high-risk-ai-clarifying-the-safety-component-test/">nothing to do with safety</a> is not a "safety component". Checking paint is different from checking brakes.</li>
+</ol>
+<h2>What I decided</h2>
+<p>In posts 8 to 10, staff checked every cheat sheet before students got it. I'm changing that. The night before an exam nobody can wait for a teacher, just like a factory line can't stop for every part.</p>
+<p>So the label does the first check. My coach works from what the student uploads. If something extra helps, it explains it under "not from your slides", and you take that part with a grain of salt. Checking it is the student's responsibility. It's their study coach, not the teacher's, and teachers have other work to do. They only look at what students report.</p>
+<p>To a student who trusts everything, I would ask: how do you know it's right? If the coach warns you, why do you still believe it? Some students are lazy, fair point. But I think a lack of critical thinking is the bigger problem. It's like believing everything on the internet.</p>
+<h2>The part I'm least sure about</h2>
+<p>This only works if the label is there. In my test, the simple prompt added things without a clear warning. My new prompt should fix that, but I haven't tested it yet.</p>
+<p>So my question is: if the coach forgets the label and a student learns something wrong, is it still the student's responsibility? I want to answer that in my capstone memo.</p>
+<hr />
+<p><em>AI use: Gemini asked me questions, found and checked sources, helped score my tests and wrote a first draft from my answers. I ran the 48 tests myself. The opinions and decisions are mine, and I read the text and added my own words before publishing. Test results: <code>build/rerun-sheet.md</code>.</em></p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>
