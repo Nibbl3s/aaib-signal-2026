@@ -2707,5 +2707,14 @@
    "kpis": "77.8% | right on invoices the AI had never seen (28/36) ; \u20ac0.002 | tokens per check ; 47% \u2192 80% | planted AI errors caught, quick vs deliberate check",
    "takeaways": "Buy the no-regret step first ; Rules and a person decide, not the model ; Measure the human check before you argue about it"
   }
+ },
+ {
+  "week": 12,
+  "title": "Week 12",
+  "author": "lander-rutten",
+  "beat": "",
+  "skill": "",
+  "date": "",
+  "url": "posts/lander-rutten-week-12.html"
  }
 ]
