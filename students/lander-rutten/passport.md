@@ -23,11 +23,11 @@ with a post. In Week 12 you will open this file's history and see three versions
 | 6 | Cost projection | 🟢 | Built multi-month scale projections proving human error costs outweigh token bills. |
 | 7 | Lock-in detection | 🟡 | Scored vendor lock-in and tested a local model, but haven't coded a live swap yet. |
 | 8 | Integration & architecture design | 🟡 | Designed my first 5-layer architecture for Northwind, still practicing complex legacy setups. |
-| 9 | Attack surface thinking | — | |
+| 9 | Attack surface | 9 | 🟢 | Mapped [PI]/[DL]/[SA]/[CW] in Signal Post 9 and ran 4 live attacks. |
 
 ## Checkpoint 3 — end of Week 12
 
-| 10 | Regulatory reasoning | — | |
-| 11 | Cross-domain transfer | — | |
-| 12 | Synthesis | — | |
-| 13 | Defence | — | |
+| 10 | Regulatory reasoning | 10 | 🟢 | Annex III high risk (own tool limited), GDPR Art. 9/22, €110k-€235k runway. |
+| 11 | Cross-domain transfer | 11 | 🟡 | Applied all 10 skills to healthcare (UZ Leuven/Gent, Aidoc, FAGG/AFMPS, MDR). |
+| 12 | Synthesis | 12 | 🟡 | Merged Wks 1-11 into Colruyt memo; ROI and GEO gaps still open. |
+| 13 | Defense | 13 | 🔴 | Not yet demonstrated; assessed after Week 13 defense. |
