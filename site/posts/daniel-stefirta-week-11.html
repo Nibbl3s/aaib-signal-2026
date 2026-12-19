@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Real Ticket Quote Can Still Make a False Blocker — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 11 · AI in Game Production</div>
+<h1>A Real Ticket Quote Can Still Make a False Blocker</h1>
+<div class="byline">Daniel Stefirta · 2026-12-19</div>
+<h2>A Real Ticket Quote Can Still Make a False Blocker</h2>
+<p>In my Belgian customs lab, I learned that a tariff code can exist in <a href="https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-customs/eu-customs-tariff-taric_en">TARIC</a> and still be wrong for the goods. A game-production brief can make the same kind of mistake: it can quote a real ticket and still invent a blocker. The same framework catches both errors, but only if you know what would make the answer right in each sector.</p>
+<h3>Ten skills, one production handoff</h3>
+<p>My case is a proposed gameplay-to-animation handoff at Kojima Productions. A <a href="https://www.kojimaproductions.jp/en/Staff-interview-05">studio interview</a> confirms that project managers coordinate across teams, not that Kojima uses Jira or plans to pilot my design.</p>
+<ol>
+<li><strong>Cost literacy.</strong> Price a usable brief, not a model call. At 20 briefs a day, my <a href="week-08.md">handoff model</a> estimates about US$15 a year for inference and US$2,279 for review. Review time comes from my Classifier exercise, not this workflow.</li>
+<li><strong>Capability skepticism.</strong> Unlike scanned customs forms, the tracker already contains structured links. Use those first. Test AI only on dependencies stated in notes but missing from those links.</li>
+<li><strong>Vendor claim detection.</strong> <a href="https://www.customaite.ai/blog/the-invisible-paper-chain-in-todays-customs-document-flow">Customaite’s reported 50–75% time reduction</a> describes selected flows. A tracker assistant’s demo is similarly weak evidence: ask whether it catches verified blockers on approved tickets and count the time spent fixing it.</li>
+<li><strong>Value quantification.</strong> Compare both approaches on the same tickets. Measure minutes through producer sign-off and record missed and false blockers separately. A faster draft is not a saving if it sends an animator onto the wrong task.</li>
+<li><strong>Market mechanism thinking.</strong> My <a href="week-05.md">Room 8 Studio audit</a> found it in four completed AI answers to unbranded queries. That shows one route onto an outsourcing shortlist, not sales. A studio buyer needs relevant credits and pipeline fit, not a broker’s customs expertise.</li>
+<li><strong>Cost projection.</strong> Doubling volume from 20 to 40 briefs a day lifts my estimate from US$8,395 to US$10,690 before compliance. The people who can verify blockers are also busy shipping the milestone.</li>
+<li><strong>Lock-in detection.</strong> Export issue IDs, links and review history. My unchanged <a href="week-07.md">Classifier prompt</a> produced zero parser-accepted exact matches in 30 local runs. That is a portability warning, not a handoff result.</li>
+<li><strong>Design defense.</strong> Draft from approved notes, show the source ticket, and require lead confirmation and producer sign-off. If validation fails, show existing links instead. Never let the draft edit the schedule.</li>
+<li><strong>Attack surface thinking.</strong> Treat ticket text as untrusted. Check what leaves the tracker and verify what the quote actually proves. Read-only access cannot prevent a misleading brief from changing priorities.</li>
+<li><strong>Regulatory reasoning.</strong> Customs has a statutory accuracy obligation under <a href="https://eur-lex.europa.eu/eli/reg/2013/952/oj/eng">Article 15 of the Union Customs Code</a>. For EU use, I assessed the <a href="week-10.md">ticket-only handoff</a> as low-risk under the AI Act. Check GDPR scope separately and minimise personal data in the brief.</li>
+</ol>
+<h3>Three risks a generalist could miss</h3>
+<p><strong>False critical-path signals.</strong> “Animation needs a first pass” does not mean gameplay engineering is blocked. A producer who acts on the stronger claim could pull a specialist off work that really is on the critical path. The reviewer needs to confirm both the dependency and when it matters, not just check that the source quote exists.</p>
+<p><strong>Pre-release disclosure.</strong> A plain-text ticket can reveal an unannounced mechanic or a reveal date even if no attachments leave the tracker. Removing names is not enough. I would review which fields leave the project and who can open the resulting brief.</p>
+<p><strong>Worker assessment by scope creep.</strong> A summary of which tickets are waiting on animation is different from a scoreboard of who is supposedly holding up the team. If managers start using it to evaluate workers or allocate work based on individual behaviour, the <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng">EU AI Act’s Annex III</a> analysis may change. I would stop and reassess before adding either feature.</p>
+<h3>What transfers</h3>
+<p>Three rules survived the sector change: price review and exceptions, compare against the simplest viable baseline, and keep source evidence, approval and fallback outside the model. What did not transfer was the authority to say something was correct. In customs, classification can depend on details such as material composition that the invoice does not establish. In game production, a dependency can hinge on whether a rough animation pass is enough for engineering to proceed. Before advising either team, I would ask the reviewer for real borderline examples and find out when they escalate rather than decide. That is the part the framework tells me to investigate but cannot answer for me.</p>
+<p>For my capstone, what kinds of mistakes would make a producer reject an AI-assisted workflow even if it saves time on average?</p>
+<p><em>AI assistance: Runable helped with source research, arithmetic and drafting. The handoff and cost estimates are proposals, not results from a Kojima pilot.</em></p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>

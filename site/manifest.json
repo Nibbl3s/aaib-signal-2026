@@ -2589,6 +2589,15 @@
  },
  {
   "week": 11,
+  "title": "A Real Ticket Quote Can Still Make a False Blocker",
+  "author": "Daniel Stefirta",
+  "beat": "AI in Game Production",
+  "skill": "Cross-domain transfer",
+  "date": "2026-12-19",
+  "url": "posts/daniel-stefirta-week-11.html"
+ },
+ {
+  "week": 11,
   "title": "I Tested My Scouting Framework on a Hospital. Three Answers Survived.",
   "author": "Gaetan Werbrouck",
   "beat": "How Football Clubs Use Data to Find Undervalued Players",
