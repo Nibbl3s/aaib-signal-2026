@@ -2589,6 +2589,15 @@
  },
  {
   "week": 11,
+  "title": "I Tested My Scouting Framework on a Hospital. Three Answers Survived.",
+  "author": "Gaetan Werbrouck",
+  "beat": "How Football Clubs Use Data to Find Undervalued Players",
+  "skill": "Cross-domain transfer",
+  "date": "2026-12-19",
+  "url": "posts/gaetanwerbrouck-week-11.html"
+ },
+ {
+  "week": 11,
   "title": "A Third of Insurance Escalations Skip the Complaints Desk. A Car-Parts Factory Showed Me Why That Matters",
   "author": "Guillaume Vandenweghe",
   "beat": "What AI really costs in the insurance sector, with a focus on claims handling and customer service",
