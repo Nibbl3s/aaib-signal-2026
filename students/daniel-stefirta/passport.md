@@ -69,7 +69,7 @@ Evidence: [Build Checkpoint 2](https://github.com/Nibbl3s/aaib-signal-2026/commi
 |---|-------|--------|----------|
 | 9 | Attack surface thinking | 🟡 | I mapped four risks in the proposed Kojima handoff and prioritised lead confirmation after an AI-assisted mock check showed the Classifier could accept a missing evidence quote without flagging it. |
 | 10 | Regulatory reasoning | 🟡 | I assessed the proposed Kojima handoff as low-risk assuming EU use of its output, explained why ticket summaries do not trigger Annex III 4(b), and estimated US$1,850 for compliance work, putting the pilot US$245 over budget. |
-| 11 | Cross-domain transfer | - | |
+| 11 | Cross-domain transfer | 🟡 | I applied all ten evaluation skills to Belgian customs paperwork and a proposed game-production handoff, showing that the same source-checking principle applies in both sectors but that a valid tariff code still needs customs judgement and a real ticket quote still needs a production lead to confirm the blocker. |
 | 12 | Synthesis | - | |
 | 13 | Defence | - | |
 
