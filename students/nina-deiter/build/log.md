@@ -208,7 +208,7 @@ logged before Week 8 so it can feed your CP2 revision delta.
 
 ## Second model — from Week 7
 
-*Second provider, measured on 7 November 2026 (Week 6 extension) through the Gemini API and GroqCloud, called with Hoppscotch. Simplified version of my prompt, three identical scenarios (T1 standard, T2 ambiguous German, T3 long and complex), one run each. Not the full 15-input test set. The run on a model I own (Ollama) is still missing and will be added as a third column.*
+*Second provider, measured on 7 November 2026 (Week 6 extension) through the Gemini API and GroqCloud, called with Hoppscotch. Simplified version of my prompt, three identical scenarios (T1 standard, T2 ambiguous German, T3 long and complex), one run each. Not the full 15-input test set. 
 
 | | Model A | Model B (second provider, Week 6) |
 |---|---|---|
