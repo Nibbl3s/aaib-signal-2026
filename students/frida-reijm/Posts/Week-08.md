@@ -28,7 +28,7 @@ The main lock-in risk is dependence on Google’s model and platform. Prompts, p
 
 For a transparent scale estimate, I use the measured 432 input and 71 output tokens per description, the course prices above and an illustrative exchange rate of $1 = €0.92. At 100, 1,000 and 10,000 calls per business day (22 days per month), monthly API costs are approximately **€0.43, €4.34 and €43.41**. The larger cost is human review: at two minutes per description and €25 per hour, review costs are **€1,833, €18,333 and €183,333 per month**. This shows that token costs are not the scaling problem; manual review capacity is. At 60 calls per day, review costs about €1,100 per month.
 
-The first-year budget at 60 calls per day is estimated at €31,604: €12,000 integration and developer time, €1,200 infrastructure, €1,000 workflow tools, €800 training, €1,000 governance and testing, about €3 API costs, €2,400 contingency (15% of setup and operating costs), and €13,200 for human review. This leaves approximately €8,396 below the hypothetical €40,000 cap. All figures are estimates to validate in a pilot, not measured LOAVIES operating costs.
+The first-year budget at 60 calls per day is estimated at approximately €31,603: €12,000 integration and developer time, €1,200 infrastructure, €1,000 workflow tools, €800 training, €1,000 governance and testing, about €3 API costs, €2,400 contingency (15% of setup and operating costs), and €13,200 for human review. This leaves approximately €8,396 below the hypothetical €40,000 cap. All figures are estimates to validate in a pilot, not measured LOAVIES operating costs.
 
 ## The Question
 
