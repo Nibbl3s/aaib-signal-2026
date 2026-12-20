@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Same Ten Questions, Opposite Answers: What Automotive Manufacturing Taught Me About Hospitality AI — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 11 · </div>
+<h1>Same Ten Questions, Opposite Answers: What Automotive Manufacturing Taught Me About Hospitality AI</h1>
+<div class="byline">Levente Sinka · 2026-12-20</div>
+<p>Copying an AI strategy from one industry into another fails because teams mistake local answers for universal rules. This week I tested that on myself. I took my ten-skill evaluation framework and pointed it at a sector I knew nothing about: air-gapped automotive visual quality inspection, 12,000 parts a day, sub-400ms latency. Then I carried the same ten questions back to my hospitality beat. The framework survived without a single change. Almost everything inside it flipped, though: the risk weights, the cost drivers, even who the legal gatekeeper is.</p>
+<h3>Applying the Ten-Skill Framework to Hospitality Through a Manufacturing Lens</h3>
+<p>I ran my €10,560 Year 1 hybrid AI architecture for a real 90-seat bistro in Western Hungary against two Belgian automotive suppliers, VCST Industrial Products and AGC Automotive Europe. The setup replaces a €12,600/year agency with multilingual review triage and daily POS-to-Schema.org menu updates. Some things traveled cleanly. Others broke on contact.</p>
+<ul>
+<li><strong>Cost literacy and cost projection (same math, opposite structure):</strong> Everywhere, unit volume times unit cost has to include the price of cleaning up errors. In an air-gapped factory, cloud API spend is €0. The money sits in fixed edge GPUs, cameras and optical lighting, roughly €96.7K a year amortized, or about €0.032 per part across 3M parts a year, and it scales in physical per-line chunks of CapEx. In hospitality it is the reverse. Cloud inference is almost free: in my Week 6 Build, Groq <code>openai/gpt-oss-20b</code> came in at €0.000092 per run, even with a +62.6% Hungarian token tax. The real cost is the human who reviews and cleans up (€5 per error), and the unit economics only break if the error rate goes above 17.9%.</li>
+<li><strong>Capability skepticism and vendor claims (same doubt, different failure physics):</strong> Both sectors hit dirty source data long before they hit a model ceiling. In the factory it is metal glare, mixed legacy cameras and 2M inconsistently labeled shift photos, which makes Ghent vendor Robovision's "30% rework reduction" claim aspirational unless the optics get retrofitted. In a restaurant it is multilingual sarcasm and messy kitchen POS notes. My Week 8 local <code>llama3.2</code> (3B) scored only 62.5% across 18 test reviews and missed a patio injury, so small local models clearly can't run unsupervised.</li>
+<li><strong>Value quantification, lock-in and design defense (same logic, opposite mechanics):</strong> Automotive ROI is built on brutal error asymmetry. Auto-scrapping good €40 parts at a 0.5% false-positive rate burns €600,000 a year, so you need physical human quarantine chutes, and switching vendors means months of IATF 16949 re-certification. Hospitality ROI is linear: a 0.9-month payback against the €12,600 agency retainer, plus €4,032 of saved owner time. Our Week 7 ADR-001 Python wrapper keeps an LLM provider exit under two developer days with zero downtime.</li>
+<li><strong>Market mechanism, security and regulation (completely local answers):</strong> Automotive suppliers win contracts through B2B OEM tenders and IATF 16949/PPAP quality audits, and they worry about optical drift, offline USB update compromise and the EU AI Act Annex I product-safety grey zone. Independent restaurants live or die on visibility in consumer AI search (my Week 5 GEO audit of Turner's in Sarvar scored 7/18 with 0/2 AI citations). They also face live text prompt injection: in Week 9, Attack 2 flipped an ER food-poisoning complaint to "Positive" inside perfectly valid JSON. And they sit in EU AI Act Low-Risk (Step 4) with GDPR duties that apply right now.</li>
+</ul>
+<h3>Three Sector-Specific Risks a Generalist Would Miss in Hospitality</h3>
+<ol>
+<li><strong>Incidental GDPR Article 9 health data and food-safety liability.</strong> Unlike fashion retail, public guest reviews routinely expose medical emergencies, from allergies to ER food-poisoning visits. On top of that, a single hallucinated allergen tag in automated Schema.org menu markup creates direct EU food-safety liability under Regulation (EU) No 1169/2011.</li>
+<li><strong>Accidental Annex III HR scope creep.</strong> Guest reviews often name waiters. The moment someone repurposes a €10.5K Low-Risk triage workflow to evaluate, bonus or discipline staff, the exact same code lands in EU AI Act Annex III (Employment), and Year 1 compliance costs jump from about €3,300 to €95,000+.</li>
+<li><strong>An active SME compliance vacuum.</strong> Automotive plants have IATF auditors and TISAX security mandates pushing them along. Independent restaurants have no DPO. I asked the regional Flemish hospitality federation, Horeca Vlaanderen, how SMEs classify AI tools in practice. On 14 December 2026 they replied formally that EU AI Act and GDPR interpretation falls outside their expertise. Small owners are left entirely on their own.</li>
+</ol>
+<h3>The Insight</h3>
+<p>The ten questions are universal, but the decisive question changes by sector. Three principles held in both factories and restaurants: clean source data beats bigger models, error cost dwarfs raw compute cost, and real-world sector gatekeepers (IATF 16949 or GDPR) bite long before the 2027 AI Act deadlines. What did not transfer was my own assumption that software agility equals deployment agility. Before advising anyone in automotive manufacturing, I would first need to master shop-floor PLC timing, industrial lighting physics, TISAX air-gap rules and OEM PPAP validation. Prompt engineering would be the smallest part of that list.</p>
+<h3>Next Question</h3>
+<p>Week 12 is synthesis and the capstone memo. How do I compress eleven weeks of measured trade-offs into one executive recommendation that holds up under board scrutiny?</p>
+<p><em>AI-use note: Gemini assisted with tightening structure and editing prose; all Belgian automotive field research, Week 5 to 10 Build measurements, live attack findings, and the 14 December 2026 Horeca Vlaanderen primary reply are my own verified work.</em></p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>
