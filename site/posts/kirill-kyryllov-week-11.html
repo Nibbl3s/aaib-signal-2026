@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Hotel Chatbot and My Fact-Checker Fail the Same Way. Only One of Them Has a Partner Who Signs — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 11 · The Fake Analyst: When AI-Generated Business Reports Get It Wrong</div>
+<h1>A Hotel Chatbot and My Fact-Checker Fail the Same Way. Only One of Them Has a Partner Who Signs</h1>
+<div class="byline">Kirill Kyryllov · 2026-12-20</div>
+<p>Ask a hotel chatbot whether you can bring your dog to the Bruges property, and the honest answer<br />
+is often "nobody wrote that down", which is my beat's problem in another building. I ran my ten<br />
+evaluation questions on the course's hotel scenario (40 properties, 6,000 guest messages a day),<br />
+then turned them back on the accounting firm I have studied for ten weeks. The questions<br />
+travelled; half the answers did not.</p>
+<h2>The Framework Application</h2>
+<p><strong>What stayed the same.</strong> Tokens are a rounding error in both places. My claim check costs<br />
+€0.000142 per claim (measured, Week 8); the hotel's replies would cost about €1,460 a year,<br />
+roughly 1.6% of a €90,000 budget (my estimate). In both, the error rate decides the case: my<br />
+mistakes cost about 3,900 times my token bill (Week 6).</p>
+<p>Vendors also behave the same. HiJiffy, a guest-messaging platform, advertises that its AI<br />
+handles "up to 90%" of conversations, and in a later article calls 90% the "average". Its case studies give KING's Hotels 88.4% automation and<br />
+GHT Hotels 89%. Competitors sell "80% of requests" (Quicktext) and "23x ROI" (Asksuite). None says how<br />
+many automated answers were wrong. Dataiku did the same with<br />
+"up to 99%" in Week 3. The number a buyer needs is the one left out.</p>
+<p>The design transferred almost one to one. My checker has three labels: Needs verification, Safe<br />
+to trust, Insufficient context. A sensible hotel bot has three routes: answer from the<br />
+property's policies, hand anything about money, allergies or accessibility to staff, and say "I'll<br />
+check with the front desk" when nothing is written down. HiJiffy claims its AI "does not guess"<br />
+outside verified knowledge. That is my third label, sold as a feature. The regulatory tier<br />
+matched too: both are low-risk with transparency duties under the AI Act.</p>
+<p><strong>What changed.</strong> Who reads the output first. My tool's misses, risky claims marked "Safe to<br />
+trust", still pass a consultant and a partner. The hotel bot writes straight to the guest, and<br />
+in <em>Moffatt v. Air Canada</em> (2024) a Canadian tribunal held the airline liable for its chatbot's<br />
+wrong answer. Who controls customers<br />
+changed as well: in Week 5 an AI assistant invented a Ghent firm's rating, while hotels are gated<br />
+by booking platforms that rank on response time. Lock-in reversed: my tool scores 5/15 and can<br />
+switch models in one line (Week 7); a hotel's knowledge base and five channel integrations sit<br />
+with the vendor (10/15, my estimate). The law also adds load: an allergy request is health data<br />
+under GDPR Article 9, and allergen and consumer rules apply on top of the AI Act.</p>
+<h2>Sector-Specific Risks</h2>
+<p>What would a hotel expert miss in my beat? Each of these sits in the transfer brief, and none<br />
+of them showed up in the hotel at all.</p>
+<ol>
+<li><strong>The signature.</strong> A partner signs the report, so an AI error becomes the firm's professional<br />
+   advice. A hotel pays a refund; an accounting firm can pay with a client's fine and its<br />
+   insurance terms. The course's accounting scenario notes that the insurer already asks how<br />
+   advice is generated.</li>
+<li><strong>Claims without numbers.</strong> My checker flags figures, names and citations. "The client<br />
+   qualifies for the reduced regime" has none, so it passes as "Safe to trust" (Week 9). In<br />
+   accounting the conclusion sentence is often the riskiest line in the report.</li>
+<li><strong>Deadline peaks.</strong> Hotels peak every evening and can staff for it. Accounting firms peak<br />
+   before filing deadlines: the course's accounting scenario goes from 1,200 to 4,000 emails a<br />
+   day. That is exactly when tired consultants initial flags without reading them.</li>
+</ol>
+<h2>The Insight</h2>
+<p>The universal part is the shape of the problem: price the error, distrust the automation rate,<br />
+and give the AI a way to say "I don't know". The sector-specific part is everything that decides<br />
+the answer: who reads the output, who pays for a mistake, and when people are too busy to check.<br />
+To advise a hotel chain I would have to learn how local policies are captured and kept current,<br />
+and what a front-office manager decides case by case. I suspect many "missing" policies are<br />
+judgement calls, not facts, which no knowledge base fixes. The framework told me what to ask. It<br />
+did not give me a single answer for free.</p>
+<h2>The Question</h2>
+<p>My capstone asks whether Vandermeer should require an automated check before sign-off, but the<br />
+hotel made me ask what that check should do at 4,000 emails a day. How do I size a control for the<br />
+busiest week of the year rather than the average one?</p>
+<hr />
+<p><strong>Sources</strong> (all vendor pages are vendor-published, not independently audited):<br />
+HiJiffy <a href="https://www.hijiffy.com/">homepage</a> (27 Jan 2026) and<br />
+<a href="https://www.hijiffy.com/resources/articles/10-ways-hijiffy-ai-supports-hotel-teams">article</a> (3 Sep 2026) ·<br />
+<a href="https://www.hospitalitynet.org/casestudy/4129511/kings-hotels-improve-guest-communications-with-hijiffy-reaching-91-whatsapp-automation">KING's Hotels case study</a><br />
+(Hospitality Net, 30 Oct 2025, data Jan–May 2025) ·<br />
+<a href="https://www.hijiffy.com/success-stories/ght-hotels">GHT Hotels success story</a> (HiJiffy, 3 Jul 2025, data 2024) ·<br />
+<a href="https://www.asksuite.com">Asksuite</a> · <a href="https://www.mews.com/en/blog/quicktext">Quicktext via Mews</a> ·<br />
+Moffatt v. Air Canada, 2024 BCCRT 149 (<a href="https://www.cbc.ca/news/canada/british-columbia/air-canada-chatbot-lawsuit-1.7116416">CBC, Feb 2024</a>)</p>
+<p><em>Evidence: <a href="../evidence/week-11-sector-lab.md">sector lab</a> ·<br />
+<a href="../evidence/week-11-transfer-brief.md">transfer brief</a> ·<br />
+<a href="../evidence/week-11-evidence.md">Week 11 evidence</a></em></p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>
