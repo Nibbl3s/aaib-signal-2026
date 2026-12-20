@@ -6,7 +6,7 @@
 
 ## The Hook
 
-An AI strategy that works in fashion retail cannot simply be copied into healthcare. The evaluation questions stay the same, but error costs, data and regulations change. Advisors must transfer the framework, not the assumptions.
+An AI strategy that works in fashion retail cannot simply be copied into healthcare. The questions stay the same, but error costs, data and regulations change. Advisors must transfer the framework, not the assumptions.
 
 ## Applying the Ten-Skill Framework to Fashion Retail
 
