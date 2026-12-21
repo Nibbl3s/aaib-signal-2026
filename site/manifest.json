@@ -2345,6 +2345,23 @@
  },
  {
   "week": 10,
+  "title": "Sorting a ticket is not deciding a refund",
+  "author": "Bentil Benoah Boakye",
+  "beat": "AI in ERP and Business Process Automation",
+  "skill": "Regulatory reasoning",
+  "date": "2026-12-21",
+  "url": "posts/bentil-benoah-week-10.html",
+  "meta": {
+   "week": "10",
+   "title": "Sorting a ticket is not deciding a refund",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Regulatory reasoning",
+   "date": "2026-12-21"
+  }
+ },
+ {
+  "week": 10,
   "title": "Kojima Productions: When Does an AI Handoff Become a Worker-Management Tool?",
   "author": "Daniel Stefirta",
   "beat": "AI in Game Production",
@@ -2577,6 +2594,23 @@
   "skill": "Regulatory reasoning",
   "date": "2026-12-08",
   "url": "posts/andreea-simion-week-11.html"
+ },
+ {
+  "week": 11,
+  "title": "Hotel AI still needs someone who knows the rules",
+  "author": "Bentil Benoah Boakye",
+  "beat": "AI in ERP and Business Process Automation",
+  "skill": "Cross-domain transfer",
+  "date": "2026-12-21",
+  "url": "posts/bentil-benoah-week-11.html",
+  "meta": {
+   "week": "11",
+   "title": "Hotel AI still needs someone who knows the rules",
+   "author": "Bentil Benoah Boakye",
+   "beat": "AI in ERP and Business Process Automation",
+   "skill": "Cross-domain transfer",
+   "date": "2026-12-21"
+  }
  },
  {
   "week": 11,
