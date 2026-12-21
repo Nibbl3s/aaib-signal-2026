@@ -17,7 +17,7 @@ For eight weeks I tested whether my Risk Detector gets the answer right. This we
 
 **Published text → `classify()` → Gemini → main and secondary risk with reasons → consultant decides → log.** Fallback: the consultant classifies by hand.
 
-The Gemini API was down, so I ran all four attacks in ChatGPT with the same Prompt v2.
+This is the Meridian design from post 8. Consultants paste published text only. A second reviewer checks 20% of items plus every "No Major Risk", and every call is logged in SharePoint. The Gemini API was down, so I ran all four attacks in ChatGPT with the same Prompt v2.
 
 ## The Attack Surfaces
 
