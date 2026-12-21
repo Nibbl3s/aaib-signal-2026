@@ -25,7 +25,7 @@ Yes. The prompt defines five categories, and expected categories were establishe
 **Where the inputs came from:**
 
 - **Set A (Week 2):** 18 realistic international market-entry scenarios (15 standard and 3 challenge cases), written by me with the help of AI.
-- **Set B (Week 4):** 15 real snippets (R01–R15) copied from published sources: Credendo country-risk and sector notes, a CNN article, a Government of the Netherlands page, and a press release on Scoop. The source, date and link for each snippet are in `test-set.md`.
+- **Set B (Week 4, done 29 Nov 2026 after feedback):** 15 real snippets (R01–R15) copied from published sources: Credendo country-risk and sector notes, a CNN article, a Government of the Netherlands page, and a press release on Scoop. The source, date and link for each snippet are in `test-set.md`.
 
 **Real, or written by me?**
 
@@ -109,7 +109,7 @@ C1 included both a 20% tax increase, representing Legal/Regulatory Risk, and a s
 
 The results demonstrate consistency on this test set, not guaranteed accuracy on real-world market information.
 
-### Run 2 — prompt v1 — Week 4 — real inputs (Set B)
+### Run 2 — prompt v1 — Week 4 (done 29 Nov 2026 after feedback) — real inputs (Set B)
 
 **Brief:** Test whether the unchanged Prompt v1 classifies real market-risk text from published sources, and whether it keeps a second risk when one is present.
 
@@ -156,7 +156,7 @@ I expected that on real articles the tool would sometimes choose a different cat
 
 A second risk silently dropped while the answer looks correct. In 4 of the 8 snippets where I expected a second risk (R01, R02, R05, R12), the tool dropped it in both runs, and in R14 it dropped it in one run. The category still matched my expected main risk, so a consultant would see a correct-looking answer and have no reason to check it. The cause is my own prompt, which tells the tool to choose exactly one category. A wrong main category like R04 is easier to catch, because the explanation reads oddly. A missing second risk gives no sign that anything is missing, so a client recommendation could leave out a risk without anyone noticing.
 
-### Run 3 — prompt v2 — Week 4 — real inputs (Set B)
+### Run 3 — prompt v2 — Week 4 (done 29 Nov 2026 after feedback) — real inputs (Set B)
 
 **Brief:** Test whether Prompt v2 (main risk plus secondary risk, each with a reason, and a line on why one is main) recovers the second risks that Prompt v1 dropped in Run 2, on the same 15 real snippets.
 
@@ -398,7 +398,7 @@ The recorded results showed 18 correct classifications out of 18 cases, with eac
 
 Partly. The tool handled the tested cases consistently, but the challenge cases demonstrated that the output design can simplify situations involving multiple risks. No prompt change was made during this testing phase.
 
-### Change 2 — Prompt v2 — Week 4
+### Change 2 — Prompt v2 — Week 4 (done 29 Nov 2026 after feedback)
 
 **What I changed:**
 
