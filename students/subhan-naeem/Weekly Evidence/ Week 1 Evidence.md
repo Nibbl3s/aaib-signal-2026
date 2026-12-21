@@ -235,7 +235,7 @@ Premium cost per email is approximately **€0.31**.
 
 `€9,000 ÷ €0.31 ≈ 29,032 emails/month`
 
-So at around **29,000–29,500 emails per month**, Premium becomes cheaper than three human agents.
+So at around 29,000 emails per month, Premium costs the same as three human agents; above that volume, Premium becomes more expensive.
 
 ---
 
