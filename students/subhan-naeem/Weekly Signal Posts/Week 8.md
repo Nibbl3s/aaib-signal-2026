@@ -15,7 +15,7 @@ Consulting firms add AI the way they add any subscription: one licence, one logi
 
 ## The Company
 
-Meridian Market Advisory is a 25-person consultancy in Ghent (a composite firm I use for my capstone). It helps Belgian manufacturers with 50 to 500 employees enter export markets in Europe, MENA and Asia. Each consultant screens about 40 pieces of market-risk information a month: country-risk notes, news and government pages. Meridian works in Microsoft 365, has no developers, and its Managing Partner approves every tool. The constraints: a pilot budget of about €785, client information protected under GDPR, and the knowledge that one wrong risk call can feed a failed market entry for a client.
+Meridian Market Advisory is a 25-person consultancy in Ghent (a composite firm I use for my capstone). It helps Belgian manufacturers with 50 to 500 employees enter export markets in Europe, MENA and Asia. Each consultant screens about 40 pieces of market-risk information a month: country-risk notes, news and government pages. Meridian works in Microsoft 365, has no developers, and its Managing Partner approves every tool. The constraints: a pilot budget of about €785, client information protected under GDPR, and the knowledge that one wrong risk call can feed a failed market entry for a client. Meridian is a composite, but the design question is real: ML6, the Ghent AI engineering firm I audited in Week 5, builds custom AI tools for businesses, and any tool like this one would need the same human check and fallback.
 
 ## The Architecture
 
