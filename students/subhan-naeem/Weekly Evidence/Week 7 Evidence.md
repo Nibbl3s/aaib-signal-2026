@@ -163,4 +163,5 @@ GhentAccounting is structurally different from the other two scenarios:
 
 ---
 
-**AI Use:** Claude was used only to assist with organising, counting, and formatting the comments into Markdown. All other work, analysis, conclusions, and judgements are entirely my own and were completed independently.
+**AI use:** I used Claude as a helper. It wrote the Python code in Google Colab that sent my test snippets to Gemini for Run 4, used my F-codes to mark the Gemini answers, calculated the rates and token averages, and helped draft Part 1 from my results. I defined the F-codes, wrote the expected answers before any run, ran the tests and chose the F3 rule. All the decisions and judgements in this document are my own.
+
