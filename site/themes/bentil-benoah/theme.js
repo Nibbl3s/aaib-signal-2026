@@ -8,7 +8,30 @@
   } catch {
     return;
   }
-  if (metadata.folder !== "bentil-benoah" || metadata.week !== 9) return;
+  if (metadata.folder !== "bentil-benoah") return;
+  if ([10, 11].includes(Number(metadata.week))) {
+    const article = document.querySelector("article");
+    if (!article) return;
+    document.body.classList.add("bb-notebook");
+    const hero = document.createElement("header");
+    hero.className = "bb-notebook-hero";
+    for (const selector of [".meta", "h1", ".byline"]) {
+      const node = article.querySelector(selector);
+      if (node) hero.append(node);
+    }
+    article.prepend(hero);
+    for (const table of article.querySelectorAll("table")) {
+      const scroll = document.createElement("div");
+      scroll.className = "bb-table-scroll";
+      scroll.setAttribute("role", "region");
+      scroll.setAttribute("aria-label", "Evaluation framework table");
+      scroll.tabIndex = 0;
+      table.before(scroll);
+      scroll.append(table);
+    }
+    return;
+  }
+  if (metadata.week !== 9) return;
   const article = document.querySelector("article");
   if (!article || article.querySelector(".bb-hero")) return;
   const paragraphs = Array.from(article.children).filter(node => node.tagName === "P");
