@@ -67,3 +67,23 @@ body.bb-week9 {
   .bb-week9 .bb-result .bb-output { font-size: 18px; }
   .bb-week9 .bb-first-fix { padding: 20px; }
 }
+
+/* Weeks 10–11: typography and table layout, scoped to this student. */
+body.bb-notebook { --bg:#f5f3ee; --ink:#29242e; --muted:#6b6470; --rule:#ded9df; --accent:#62475d; background:var(--bg); color:var(--ink); font-family:"DM Sans",sans-serif; }
+.bb-notebook article { max-width:900px; padding:32px 24px 60px; }
+.bb-notebook .top,.bb-notebook footer { max-width:900px; }
+.bb-notebook .bb-notebook-hero { padding:38px; margin-bottom:30px; background:#392e40; color:#faf8f1; border-radius:4px; }
+.bb-notebook .meta { font-size:11px; color:#d5ef91; letter-spacing:.09em; text-transform:uppercase; }
+.bb-notebook h1 { font:400 clamp(36px,5vw,58px)/1.07 "Instrument Serif",Georgia,serif; margin:18px 0; letter-spacing:-.02em; }
+.bb-notebook .byline { color:#d0c4d2; font-size:12px; border:0; margin:0; padding:0; }
+.bb-notebook article p { font:400 16px/1.75 "DM Sans",sans-serif; margin:0 0 20px; }
+.bb-notebook article h2 { font:400 30px/1.2 "Instrument Serif",Georgia,serif; margin:34px 0 16px; }
+.bb-notebook .bb-table-scroll { overflow-x:auto; margin:24px 0 30px; border:1px solid var(--rule); border-radius:4px; }
+.bb-notebook table { width:100%; min-width:540px; margin:0; border-collapse:collapse; font:400 14px/1.6 "DM Sans",sans-serif; }
+.bb-notebook th { text-align:left; background:#e9e3eb; color:#392e40; padding:14px 18px; }
+.bb-notebook td { padding:14px 18px; border-bottom:1px solid var(--rule); vertical-align:top; }
+.bb-notebook td:first-child { width:28%; font-weight:600; color:var(--accent); }
+.bb-notebook tbody tr:last-child td { border-bottom:0; }
+:root[data-theme="dark"] .bb-notebook { --bg:#221e26; --ink:#eee8f0; --muted:#bdb1c3; --rule:#504553; --accent:#d5b9d1; }
+:root[data-theme="dark"] .bb-notebook th { background:#43364a; color:#eee8f0; }
+@media (max-width:540px) { .bb-notebook article { padding:18px 16px 38px; } .bb-notebook .bb-notebook-hero { padding:26px 22px; } .bb-notebook article p { font-size:15px; } }
