@@ -48,7 +48,7 @@ Decision tree: **Step 1** prohibited practice (Art. 5)? → **Step 2** Annex III
 
 **What I found:** Set A has none. Set B names some public figures, because the original articles do; it contains nothing about private individuals. Nothing in any test input is client data.
 
-**What I did about it:** I kept Set B unchanged, because changing the inputs now would break the comparison between my six runs, and the names come from published reporting about public roles. For Meridian I added two rules: (1) published text only, never client documents, checked by the instruction-phrase flag and the second reviewer from my Week 9 fixes; (2) the free tiers I tested on are not used for real work. The pilot runs on ChatGPT Business, and the API only on the paid tier with a signed data-processing agreement.
+**What I did about it:** I kept Set B unchanged, because changing the inputs now would break the comparison between my six runs, and the names come from published reporting about public roles. For Meridian I added two rules: (1) published text only, never client documents, written into the AI-use rule (Lab B) and checked in the second reviewer's sample; (2) the free tiers I tested on are not used for real work. The pilot runs on ChatGPT Business, and the API only on the paid tier with a signed data-processing agreement.
 
 ### D. Pair stress-test
 
