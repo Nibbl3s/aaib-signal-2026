@@ -205,10 +205,10 @@ Prompt v2 (Build log, Run 3) gave a wrong main category in 4 of 30 runs (13.3%, 
 
 ### 3.4 Conclusion
 
-On real inputs, the token cost of the Build is tiny (about €0.0047 a month at 40 analyses), while correction time is thousands of times larger, even with the milder error definition. The error rate is the variable that decides whether the tool pays for itself. Measured on 15 real snippets, it is well above the 1.15% break-even, so as it stands, Prompt v1 does not pay for itself unless corrections are much cheaper than 10 minutes or the error rate falls. Prompt v2 reduces the missed second risks, but it introduces new mistakes, so human verification stays necessary.
+On real inputs, the token cost of the Build is tiny (about €0.0047 a month at 40 analyses), while correction time is thousands of times larger, even with the milder error definition. The error rate is the variable that decides whether the tool pays for itself. Measured on 15 real snippets, the error rate is well above the 1.15% break-even point, meaning correction costs exceed the €9.99 subscription price. However, this does not automatically mean the tool has negative overall value, compared with the 11.5 minutes saved per item in my Week 4 memo, it may still free up time for the consultant.
 
 This is a small sample: 15 snippets I chose, with my own expected answers. The rates could change with more real inputs, and a 50-input test would give firmer numbers. That matches the pilot condition in my Week 4 memo.
 
 ## AI use disclosure
 
-I used ChatGPT and Claude to help structure this document, check the calculations and improve the wording. The use case, assumptions, Week 2 test results and conclusions are my own.
+I used ChatGPT and Claude to help structure this document, check the calculations and improve the wording. The use case, assumptions, test results and conclusions are my own.
