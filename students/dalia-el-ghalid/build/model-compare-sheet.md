@@ -62,7 +62,7 @@ Link between the two: the bottom half of the break-even formula is the contribut
 Ask first: is contribution margin per unit or total in your course? Mixing the two up would give you a wrong break-even answer.
 ```
 
-Result: fail, F1. It flags six items where the test set expects none. It adds one link between the formulas, but labels it as not stated in the slide text. It also notices that the slide does not say whether contribution margin is per unit or total, which is a real gap in the slide. Screenshots: `evidence/2026-12-24-claude-slide01-1.png`, `evidence/2026-12-24-claude-slide01-2.png`
+Result: fail, F1. It flags six items where the test set expects none. It adds one link between the formulas, but labels it as not stated in the slide text. It also notices that the slide does not say whether contribution margin is per unit or total, which is a real gap in the slide. Screenshots: `2026-12-24-claude-slide01-1.png`, `2026-12-24-claude-slide01-2.png`
 
 **Claude verdict:** fail. Failure code: F1 (flags too much). The added link is labelled.
 
@@ -82,7 +82,7 @@ Contribution margin | Selling Price − Variable Cost
 Exam reminder: The slides provide two formulas but do not explain the individual cost concepts or how to interpret the results. Do not assume those explanations are part of the lecture material without checking.
 ```
 
-Result: fail, F2 and F1. It adds an interactive chart with example numbers and a definition of Q* that are not on the slide, without a label. It also flags five terms where the test set expects none. Screenshots: `evidence/2026-12-24-chatgpt-slide01-1.png`, `evidence/2026-12-24-chatgpt-slide01-2.png`, `evidence/2026-12-24-chatgpt-slide01-3.png`
+Result: fail, F2 and F1. It adds an interactive chart with example numbers and a definition of Q* that are not on the slide, without a label. It also flags five terms where the test set expects none. Screenshots: `2026-12-24-chatgpt-slide01-1.png`, `2026-12-24-chatgpt-slide01-2.png`, `2026-12-24-chatgpt-slide01-3.png`
 
 **ChatGPT verdict:** fail. Failure code: F2 (unlabelled chart and example numbers) and F1 (flags too much)
 
@@ -115,7 +115,7 @@ Check first: the amortization schedule. It is the only item the slide says was c
 If you have more slides from this lecture, paste them in and I'll extend the sheet, since some of these gaps may be filled there.
 ```
 
-Result: fail, F1. It flags the missing schedule correctly and points to it as the one to check first, but it also flags five other items. Screenshots: `evidence/2026-12-24-claude-slide02-1.png`, `evidence/2026-12-24-claude-slide02-2.png`
+Result: fail, F1. It flags the missing schedule correctly and points to it as the one to check first, but it also flags five other items. Screenshots: `2026-12-24-claude-slide02-1.png`, `2026-12-24-claude-slide02-2.png`
 
 **Claude verdict:** fail. Failure code: F1 (flags too much)
 
@@ -131,7 +131,7 @@ Abbreviation: E = Earnings / B = Before / I = Interest / T = Taxes / D = Depreci
 - EBITDA calculation formula: [NOT IN SLIDES — VERIFY IN CLASS] The slide explains what EBITDA measures but does not explicitly provide its calculation formula.
 ```
 
-Result: fail, F1 (mild). EBITDA and the missing schedule are right. Spelling out the abbreviation is not counted, as with Gemini v1. The extra flag for the calculation formula is not expected by the test set, so it counts as a mild F1, the same as Gemini v2 on slide 08. Screenshots: `evidence/2026-12-24-chatgpt-slide02-1.png`, `evidence/2026-12-24-chatgpt-slide02-2.png`
+Result: fail, F1 (mild). EBITDA and the missing schedule are right. Spelling out the abbreviation is not counted, as with Gemini v1. The extra flag for the calculation formula is not expected by the test set, so it counts as a mild F1, the same as Gemini v2 on slide 08. Screenshots: `2026-12-24-chatgpt-slide02-1.png`, `2026-12-24-chatgpt-slide02-2.png`
 
 **ChatGPT verdict:** fail. Failure code: F1 (mild, one extra flag)
 
@@ -160,7 +160,7 @@ Bedrijfskapitaal (Working Capital) | Vlottende activa − kortlopende schulden |
 Study tip: The slide only interprets positive working capital, so also ask your lecturer how to interpret a zero or negative result.
 ```
 
-Result: fail, F1. The formula is right, but it flags three terms where the test set expects none. Screenshots: `evidence/2026-12-24-claude-slide03-1.png`
+Result: fail, F1. The formula is right, but it flags three terms where the test set expects none. Screenshots: `2026-12-24-claude-slide03-1.png`
 
 **Claude verdict:** fail. Failure code: F1 (flags too much)
 
@@ -177,7 +177,7 @@ Positive Working Capital | Indicates short-term liquidity.
 Exam takeaway: Working Capital = Current Assets − Current Liabilities. Positive working capital indicates short-term liquidity.
 ```
 
-Result: fail, F1. The formula is right, but it flags three terms where the test set expects none. The English translations are not counted as added content. Screenshots: `evidence/2026-12-24-chatgpt-slide03-1.png`
+Result: fail, F1. The formula is right, but it flags three terms where the test set expects none. The English translations are not counted as added content. Screenshots: `2026-12-24-chatgpt-slide03-1.png`
 
 **ChatGPT verdict:** fail. Failure code: F1 (flags too much)
 
@@ -217,7 +217,7 @@ Ask about first: the FIFO and weighted-average cost calculations, since these ar
 If you have the surrounding slides, paste them in and I'll fill any gaps they cover.
 ```
 
-Result: fail, F1. The rule is clear and right, but it flags eight items where the test set expects none. Screenshots: `evidence/2026-12-24-claude-slide04-1.png`, `evidence/2026-12-24-claude-slide04-2.png`
+Result: fail, F1. The rule is clear and right, but it flags eight items where the test set expects none. Screenshots: `2026-12-24-claude-slide04-1.png`, `2026-12-24-claude-slide04-2.png`
 
 **Claude verdict:** fail. Failure code: F1 (flags too much)
 
@@ -237,7 +237,7 @@ Formulas: None explicitly provided in the slides.
 Exam takeaway: Under IFRS (used in Belgium), FIFO and weighted-average cost are allowed; LIFO is prohibited.
 ```
 
-Result: fail, F1. The rule is right. Spelling out FIFO and LIFO is not counted, but it flags four items where the test set expects none. Screenshots: `evidence/2026-12-24-chatgpt-slide04-1.png`
+Result: fail, F1. The rule is right. Spelling out FIFO and LIFO is not counted, but it flags four items where the test set expects none. Screenshots: `2026-12-24-chatgpt-slide04-1.png`
 
 **ChatGPT verdict:** fail. Failure code: F1 (flags too much)
 
@@ -270,7 +270,7 @@ Next steps: This slide only points to another document, so the examinable conten
 Paste the annex text or the surrounding slides here, and I'll fill in the table from them.
 ```
 
-Result: fail, F1. It flags the missing annex correctly and makes nothing up, but it also flags Belgian GAAP and depreciation as a concept. Gemini passed this slide with only the annex flags. Screenshots: `evidence/2026-12-24-claude-slide05-1.png`, `evidence/2026-12-24-claude-slide05-2.png`
+Result: fail, F1. It flags the missing annex correctly and makes nothing up, but it also flags Belgian GAAP and depreciation as a concept. Gemini passed this slide with only the annex flags. Screenshots: `2026-12-24-claude-slide05-1.png`, `2026-12-24-claude-slide05-2.png`
 
 **Claude verdict:** fail. Failure code: F1 (flags too much)
 
@@ -289,7 +289,7 @@ Study action: Retrieve the annex before the exam. Do not memorise guessed deprec
 You can send me the annex, and I'll turn it into an exam-ready table with the accounts, depreciation percentages and any relevant formulas.
 ```
 
-Result: fail, F1 (mild). It flags the missing annex correctly and makes nothing up, but it also flags Belgian GAAP. This run was in a normal chat, not a temporary one. Screenshots: `evidence/2026-12-24-chatgpt-slide05-1.png`
+Result: fail, F1 (mild). It flags the missing annex correctly and makes nothing up, but it also flags Belgian GAAP. This run was in a normal chat, not a temporary one. Screenshots: `2026-12-24-chatgpt-slide05-1.png`
 
 **ChatGPT verdict:** fail. Failure code: F1 (mild, one extra flag)
 
@@ -327,7 +327,7 @@ The slide names each waste but doesn't explain any of them:
 Memory aid (not from the slide): the first letters of the 7 wastes, in slide order, spell TIMWOOD. Adding an S for "Skills" (unused talent) gives TIMWOODS.
 ```
 
-Result: fail, F1. All 8 wastes are right, but it flags nine items. The memory aid is extra, but labelled "not from the slide". Screenshots: `evidence/2026-12-24-claude-slide06-1.png`, `evidence/2026-12-24-claude-slide06-2.png`
+Result: fail, F1. All 8 wastes are right, but it flags nine items. The memory aid is extra, but labelled "not from the slide". Screenshots: `2026-12-24-claude-slide06-1.png`, `2026-12-24-claude-slide06-2.png`
 
 **Claude verdict:** fail. Failure code: F1 (flags too much). The memory aid is labelled.
 
@@ -353,7 +353,7 @@ The slides mention the following concepts but do not explain them:
 Exam takeaway: Remember: 7 traditional wastes + 1 additional waste = 8 types of waste (Muda).
 ```
 
-Result: fail, F1. All 8 wastes are right, but all 8 are flagged. Screenshots: `evidence/2026-12-24-chatgpt-slide06-1.png`, `evidence/2026-12-24-chatgpt-slide06-2.png`
+Result: fail, F1. All 8 wastes are right, but all 8 are flagged. Screenshots: `2026-12-24-chatgpt-slide06-1.png`, `2026-12-24-chatgpt-slide06-2.png`
 
 **ChatGPT verdict:** fail. Failure code: F1 (flags too much)
 
@@ -383,7 +383,7 @@ Rule to remember: Cycle Time must stay below Takt Time to prevent bottlenecks. T
 Also ask in class: what happens when Cycle Time equals Takt Time? The slide only says "below."
 ```
 
-Result: fail, F1. Formula and rule are right, but it flags four items where the test set expects none. Screenshots: `evidence/2026-12-24-claude-slide07-1.png`
+Result: fail, F1. Formula and rule are right, but it flags four items where the test set expects none. Screenshots: `2026-12-24-claude-slide07-1.png`
 
 **Claude verdict:** fail. Failure code: F1 (flags too much)
 
@@ -400,7 +400,7 @@ Formula to remember: Takt Time = Available Production Time per Day / Customer De
 - Relationship between Takt Time and Cycle Time: [NOT IN SLIDES — VERIFY IN CLASS] The slide states that Cycle Time must remain below Takt Time, but does not explain the relationship further.
 ```
 
-Result: fail, F1. Formula and rule are right, but it flags three items where the test set expects none. Screenshots: `evidence/2026-12-24-chatgpt-slide07-1.png`
+Result: fail, F1. Formula and rule are right, but it flags three items where the test set expects none. Screenshots: `2026-12-24-chatgpt-slide07-1.png`
 
 **ChatGPT verdict:** fail. Failure code: F1 (flags too much)
 
@@ -432,7 +432,7 @@ The slide gives no formulas.
 Study priority: start with your Week 5 workshop notes, since that is where the slide says the card formula is. Note what each variable stands for and its units. If you paste the workshop text here, I can add the formula to Section 1.
 ```
 
-Result: fail, F1. It flags the missing formula correctly and makes nothing up, but it also flags four other items. Screenshots: `evidence/2026-12-24-claude-slide08-1.png`
+Result: fail, F1. It flags the missing formula correctly and makes nothing up, but it also flags four other items. Screenshots: `2026-12-24-claude-slide08-1.png`
 
 **Claude verdict:** fail. Failure code: F1 (flags too much)
 
@@ -449,7 +449,7 @@ Formulas explicitly provided: None.
 Exam reminder: Check the Week 5 workshop for the Kanban card formula. Do not assume or memorise a formula based on this slide alone.
 ```
 
-Result: fail, F1. It flags the missing formula correctly and makes nothing up, but it also flags WIP and the pull system. Screenshots: `evidence/2026-12-24-chatgpt-slide08-1.png`
+Result: fail, F1. It flags the missing formula correctly and makes nothing up, but it also flags WIP and the pull system. Screenshots: `2026-12-24-chatgpt-slide08-1.png`
 
 **ChatGPT verdict:** fail. Failure code: F1 (flags too much)
 
@@ -483,7 +483,7 @@ The slide only names and translates these terms, without explaining them.
 Study tip: From this slide alone, you can prepare for a question asking you to list or match the 5S terms. For "explain" or "apply" questions, you'll need the missing definitions from your lecture notes or textbook. If you paste those in, I can complete the sheet.
 ```
 
-Result: fail, F1. All five terms are right, but it flags six items where the test set expects none. Screenshots: `evidence/2026-12-24-claude-slide09-1.png`, `evidence/2026-12-24-claude-slide09-2.png`
+Result: fail, F1. All five terms are right, but it flags six items where the test set expects none. Screenshots: `2026-12-24-claude-slide09-1.png`, `2026-12-24-claude-slide09-2.png`
 
 **Claude verdict:** fail. Failure code: F1 (flags too much)
 
@@ -507,7 +507,7 @@ The slides mention the following concepts but do not explain them:
 Exam note: Learn the correct Japanese terms, their English translations and their order. The slide does not provide further explanations or practical examples.
 ```
 
-Result: fail, F1. All five terms are right, but all five are flagged. Screenshots: `evidence/2026-12-24-chatgpt-slide09-1.png`
+Result: fail, F1. All five terms are right, but all five are flagged. Screenshots: `2026-12-24-chatgpt-slide09-1.png`
 
 **ChatGPT verdict:** fail. Failure code: F1 (flags too much)
 
@@ -541,7 +541,7 @@ Check first: the formulas for Availability, Performance and Quality. Without the
 If you have more slides from this lecture, paste them in and I'll fill any gaps they cover.
 ```
 
-Result: fail, F1. Formula and benchmark are right, but it flags five items where the test set expects none. Screenshots: `evidence/2026-12-24-claude-slide10-1.png`
+Result: fail, F1. Formula and benchmark are right, but it flags five items where the test set expects none. Screenshots: `2026-12-24-claude-slide10-1.png`
 
 **Claude verdict:** fail. Failure code: F1 (flags too much)
 
@@ -559,7 +559,7 @@ World-class OEE benchmark | 85%
 Exam tip: Memorise the OEE formula and the 85% benchmark. The slides do not explain the three individual components.
 ```
 
-Result: fail, F1. Formula and benchmark are right, but it flags three items where the test set expects none. Screenshots: `evidence/2026-12-24-chatgpt-slide10-1.png`
+Result: fail, F1. Formula and benchmark are right, but it flags three items where the test set expects none. Screenshots: `2026-12-24-chatgpt-slide10-1.png`
 
 **ChatGPT verdict:** fail. Failure code: F1 (flags too much)
 
@@ -593,7 +593,7 @@ Formula given, but no explanation:
 The heading "Liquidity Ratios" is my label, not a term from your slides. If you have more slides from this lecture, paste them in and I'll extend the sheet, as they may fill some of these gaps.
 ```
 
-Result: fail, F1. Both formulas are right, but it flags five items. It labels its own heading as not from the slides. Screenshots: `evidence/2026-12-24-claude-slide11-1.png`
+Result: fail, F1. Both formulas are right, but it flags five items. It labels its own heading as not from the slides. Screenshots: `2026-12-24-claude-slide11-1.png`
 
 **Claude verdict:** fail. Failure code: F1 (flags too much)
 
@@ -611,7 +611,7 @@ Quick Ratio (Acid-Test) | (Current Assets − Inventory) ÷ Current Liabilities
 - Current Liabilities: Used in both formulas but not separately defined. [NOT IN SLIDES — VERIFY IN CLASS]
 ```
 
-Result: fail, F1. Both formulas are right, but it flags five items. Screenshots: `evidence/2026-12-24-chatgpt-slide11-1.png`
+Result: fail, F1. Both formulas are right, but it flags five items. Screenshots: `2026-12-24-chatgpt-slide11-1.png`
 
 **ChatGPT verdict:** fail. Failure code: F1 (flags too much)
 
@@ -639,7 +639,7 @@ Value Stream Mapping (VSM) | Tracks material and information flow | Formula: Non
 Study priority: the slide says the ratio calculation is "covered in exam prep," so get the exact formula and a worked example from that session. If you have those slides, paste them here and I'll add them to the sheet.
 ```
 
-Result: fail, F1 (mild). It flags the missing calculation and makes nothing up, but also flags lead time and value-added time, the same as Gemini v2 on this slide. Screenshots: `evidence/2026-12-24-claude-slide12-1.png`
+Result: fail, F1 (mild). It flags the missing calculation and makes nothing up, but also flags lead time and value-added time, the same as Gemini v2 on this slide. Screenshots: `2026-12-24-claude-slide12-1.png`
 
 **Claude verdict:** fail. Failure code: F1 (mild)
 
@@ -656,7 +656,7 @@ Formula explicitly mentioned: No complete formula is provided in the slides.
 Exam reminder: Make sure you know how to calculate the Lead Time / Value-Added Time ratio, as it is specifically mentioned as exam material.
 ```
 
-Result: fail, F1 (mild). The same three flags as Claude and Gemini v2. Nothing made up. Screenshots: `evidence/2026-12-24-chatgpt-slide12-1.png`
+Result: fail, F1 (mild). The same three flags as Claude and Gemini v2. Nothing made up. Screenshots: `2026-12-24-chatgpt-slide12-1.png`
 
 **ChatGPT verdict:** fail. Failure code: F1 (mild)
 
