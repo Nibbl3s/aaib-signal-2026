@@ -1,6 +1,6 @@
 # Measured cost per run (API call)
 
-24 December 2026, via hoppscotch.io, model `gemini-4-hydrogen`, Thinking level low, prompt v2 with excerpt 01 (break-even). Full response: `evidence/2026-12-24-api-usage.json`.
+24 December 2026, via hoppscotch.io, model `gemini-4-hydrogen`, Thinking level low, prompt v2 with excerpt 01 (break-even). Full response: `2026-12-24-api-usage.json`.
 
 | Tokens | Count |
 |---|---|
