@@ -1,6 +1,6 @@
 # Project progress
 
-Last updated: 16 December 2026
+Last updated: 29 December 2026
 
 ## My Build now
 
@@ -17,34 +17,35 @@ A study coach that adapts to what the student asks. The student uploads slides, 
 
 - v1, simple prompt: 7 of 12 slides passed. It added things without saying they were not on the slide.
 - v2, strict prompt: 2 of 12 passed. It made nothing up, but flagged too much on 10 slides.
+- v3, labels extra information: 12 of 12 passed, and 3 of 3 on real course slides I did not write. No unnecessary warnings and no unlabelled additions in 30 runs. My prediction was about 3 of 12 (`v3-sheet.md`, 28 December 2026).
 - Only the cheat sheet was tested. Summaries and explanations are not tested yet.
 
-## Prompt v3: draft, not tested
+## Prompt v3: final
 
-```text
-You are a study coach for International Business Management students. Use the lecture slide text and do what the student asks: a cheat sheet, a summary or an explanation. Adapt your style to the request, for example simpler words or an example.
+v3 is now the final prompt. The full text is in `prompt.md`.
 
-Rules:
-1. Put everything that comes from the slides under "FROM YOUR SLIDES". Do not change formulas.
-2. If something outside the slides helps the student understand, explain it briefly under "EXTRA: NOT FROM YOUR SLIDES, CHECK WITH YOUR TEACHER". Never mix the two.
-3. If the slides say that something is covered somewhere else, say what is missing and where to find it. Do not present your own version as the teacher's version.
-4. Do not flag ordinary words that are only part of a formula, unless the student asks about them.
-5. Do not grade or judge the student.
+## Week 8 team pack (Northwind): note added 29 December 2026
 
-Student's request: [request]
-Slide text: [slides]
-```
+- **Team:** Jasper Derieuw, Dalia El-Ghalid and a third teammate (I no longer remember his name).
+- **How the pack was made:** we talked through the case together, mostly in conversation. Jasper then made the pack with Claude, which is why his name, his Build figures and his to-do list are on every page. The work was not divided per page.
+- **Critique round:** we compared our pack with another group's AI answers, and as a team we chose Jasper's version. As far as I know, we did not fill in the two critique forms, so I cannot hand them in.
+- **My part:** the discussion and the comparison, not the writing of the pack. My own Week 8 work is post 8. My memo uses only my own work, nothing from the team pack.
 
 ## Still to do
 
 - [x] Run v2 on slide 12, twice
 - [x] Finish the rerun sheet and update log.md and prompt.md
-- [ ] Upload the build files to GitHub
-- [ ] Write a prediction for v3, then test it
-- [ ] Screenshot of the API usage block, without the API key
+- [x] Upload the build files to GitHub
+- [x] Write a prediction for v3, then test it (28 December)
+- [x] Save the API usage numbers, without the API key (24 December)
 - [ ] Correct the cost figures in post 8 and the "real slides" wording in post 9
-- [ ] Correct the Week 11 file: old test results, deck cost, sources, AI law, AI note
-- [ ] Signal post 11, due Sunday 20 December, 23:59
-- [ ] Recorded Pitch 2, due Sunday 20 December, 23:59
-- [ ] Capstone memo draft, due 10 January, 23:59
-- [ ] Capstone memo final, due 11 January, 08:00
+- [x] Correct the Week 11 file: old test results, deck cost, sources, AI law, AI note
+- [x] Signal post 11
+- [x] Recorded Pitch 2
+- [ ] Ask two lecturers whether they make summary sheets, and how long one takes
+- [ ] Same numbers everywhere: one-pager, post 8, post 10 (€1,445), Skills Passport
+- [ ] Run the four Week 9 attacks again on v3
+- [ ] Bring the memo draft to class, Monday 4 January
+- [ ] Choose a live defence slot or video, Thursday 7 January, 23:59
+- [ ] Week 12 work, post 12, Build and Passport Checkpoint 3, Sunday 10 January, 23:59
+- [ ] Final memo and reflection, Monday 11 January, 08:00
