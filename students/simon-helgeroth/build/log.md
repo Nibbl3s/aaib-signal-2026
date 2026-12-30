@@ -229,6 +229,6 @@ Even though all four basic attacks failed when I kept the system instructions se
 ### Checkpoint 3 — Week 12
 > **Final measured performance:** — % on — inputs  
 > **The three numbers going into my memo:** —  
-> **The limitation I have to state in the memo:** —  
+> **The limitation I have to state in the memo:** The original design and cost estimate used Flash-Lite, but that model was no longer available when the second test was run (replaced by Gemini Hydrogen/Helium). Because I did not re-run the earlier prompt on Hydrogen, the 67% result (six of nine ads) should not be treated as a direct apples-to-apples comparison with the earlier 30% run.
 > **What I would do differently if I started again:** —  
 > **What this taught me that no reading would have:** —
