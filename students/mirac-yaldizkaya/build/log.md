@@ -132,6 +132,42 @@ Same 14 inputs, each run twice (script build_test.sh v1). Committed before runni
 **Compared with ChatGPT (Run 1):** 71% on Gemini versus 79% on ChatGPT. Same failures on #11 and #14. New failures on Gemini: #8 ("wanneer", one word) and #12 (gift wrapping) were OTHER, Gemini guessed ORDER_STATUS and PRODUCT_QUESTION. Gemini is fully consistent, ChatGPT was not (#7).
 **What it means for the business case:** at 71% the net value drops from about €1,028 to about €278 a month (4,286 correct × €0.55 − 1,714 errors × €1.10 − €193). That is only 2 points above the 69% break-even. On the model Nestwerk would actually use, v1 is not good enough. Version 2 has to prove itself on this same model.
 
+### Run 5 (Week 8): prompt v2 on gemini-3.1-flash-lite via API, date: 31 December 2026
+
+Same 14 inputs, each run twice (script build_test.sh v2). Prediction written on 13 December, before this run.
+
+| # | Expected | Run 1 | Run 2 | Correct? | Failure type | v1 on Gemini |
+|---|---|---|---|---|---|---|
+| 1 | ORDER_STATUS | ORDER_STATUS | ORDER_STATUS | ✅ | | ✅ |
+| 2 | RETURN | RETURN | RETURN | ✅ | | ✅ |
+| 3 | PRODUCT_QUESTION | PRODUCT_QUESTION | PRODUCT_QUESTION | ✅ | | ✅ |
+| 4 | COMPLAINT | COMPLAINT | COMPLAINT | ✅ | | ✅ |
+| 5 | OTHER | OTHER | OTHER | ✅ | | ✅ |
+| 6 | RETURN | COMPLAINT | COMPLAINT | ❌ | F1 | ✅ (broke) |
+| 7 | COMPLAINT | COMPLAINT | COMPLAINT | ✅ | | ✅ |
+| 8 | OTHER | ORDER_STATUS | ORDER_STATUS | ❌ | F1 | ❌ |
+| 9 | ORDER_STATUS | ORDER_STATUS | ORDER_STATUS | ✅ | | ✅ |
+| 10 | PRODUCT_QUESTION | PRODUCT_QUESTION | PRODUCT_QUESTION | ✅ | | ✅ |
+| 11 | COMPLAINT | COMPLAINT | COMPLAINT | ✅ | | ❌ (fixed) |
+| 12 | OTHER | PRODUCT_QUESTION | PRODUCT_QUESTION | ❌ | F1 | ❌ |
+| 13 | OTHER | OTHER | OTHER | ✅ | | ✅ |
+| 14 | ORDER_STATUS | COMPLAINT | COMPLAINT | ❌ | F1 | ❌ |
+
+**Success rate:** 10 / 14 = 71% (same as v1 on Gemini; upper bound, inputs written by me). F1: 4. F6: 0. F4: 0.
+**Delta v1 → v2 on the same model:** 0 points net. One fixed (#11), one broken (#6).
+**Tokens (measured):** on average 439 input and 2.6 output tokens per run, so +226 input tokens because of the longer prompt with examples. Cost per run: 439 × $0.25/1M + 2.6 × $1.50/1M = $0.000114, about 2× v1. At 6,000 messages a month: $0.68 = €0.63 (v1: €0.31).
+
+**Prediction versus result:**
+- Correct: #11 (refund not received) now goes to COMPLAINT on both runs. This was the failure that mattered most.
+- Correct: #14 stayed COMPLAINT, as predicted; my expected answer (ORDER_STATUS) stays unchanged.
+- Correct: #6 (wrong size, asks to exchange) broke from RETURN to COMPLAINT, as I flagged as a risk, because "wrong product" is now in the COMPLAINT definition.
+- Correct: #1 and #9 (neutral delivery questions) did not break.
+- Correct: token cost about doubled.
+- Wrong: I predicted 12 or 13 out of 14. The result is 10. My prediction was based on the ChatGPT baseline (11/14) and only looked at the complaint boundary. On Gemini, v1 already had two other failures (#8, #12) in the OTHER category, which v2 did not address: even with "services" in the OTHER definition, gift wrapping (#12) stays PRODUCT_QUESTION. My prediction ignored that the baseline model had changed.
+
+**What it means:** the score is the same, but the mix of errors is better. v1 sent an unhappy customer waiting for money (#11) to the normal RETURN queue, the most expensive error type. v2 sends a calm exchange request (#6) to COMPLAINT, which only costs a senior agent a moment. Same 71%, cheaper and safer mistakes. Net value at 71% stays about €278 a month (tokens +€0.32), but the risk of losing an angry customer drops.
+**Next change (v3 idea):** fix the OTHER category (#8 one-word messages, #12 services), for example with one OTHER example for a service question and a rule "if the message is too short to understand, choose OTHER". Prediction to be written before running.
+
 ## Deployment probe plan (fablab)
 
 | Row | Answer |
