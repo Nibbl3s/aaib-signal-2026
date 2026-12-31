@@ -1,5 +1,7 @@
 # Build log: customer message classifier (Nestwerk)
 
+> **AI use in this log.** I wrote the 14 test messages and their expected answers, ran every test myself (in the Terminal on my own iMac) and did the timing tests myself. Claude (Anthropic) helped me write the test scripts, draft prompt v2, calculate the costs and break points, and format and word these log entries. Claude Code (Anthropic) committed and pushed the files to this repository on my instructions. All results come from my own runs.
+
 Rule: never delete a failure. Run every input twice.
 
 Failure types: F1 wrong · F2 fabricated · F3 missed · F4 format · F5 refused · F6 inconsistent
