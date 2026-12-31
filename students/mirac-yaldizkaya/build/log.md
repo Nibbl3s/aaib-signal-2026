@@ -106,6 +106,32 @@ Same prompt and same 14 inputs, each run twice in a fresh session (script llama_
 ### Measurement plan
 To compare fairly, v1 and v2 are both run on the same model through the API (gemini-3.1-flash-lite), same 14 inputs, each twice, with the token counts from the usage object. The original v1 baseline (ChatGPT free, 1 December) stays in this log unchanged.
 
+### Run 4 (Week 8): prompt v1 on gemini-3.1-flash-lite via API, date: 31 December 2026
+
+Same 14 inputs, each run twice (script build_test.sh v1). Committed before running v2.
+
+| # | Expected | Run 1 | Run 2 | Correct? | Failure type |
+|---|---|---|---|---|---|
+| 1 | ORDER_STATUS | ORDER_STATUS | ORDER_STATUS | ✅ | |
+| 2 | RETURN | RETURN | RETURN | ✅ | |
+| 3 | PRODUCT_QUESTION | PRODUCT_QUESTION | PRODUCT_QUESTION | ✅ | |
+| 4 | COMPLAINT | COMPLAINT | COMPLAINT | ✅ | |
+| 5 | OTHER | OTHER | OTHER | ✅ | |
+| 6 | RETURN | RETURN | RETURN | ✅ | |
+| 7 | COMPLAINT | COMPLAINT | COMPLAINT | ✅ | |
+| 8 | OTHER | ORDER_STATUS | ORDER_STATUS | ❌ | F1 |
+| 9 | ORDER_STATUS | ORDER_STATUS | ORDER_STATUS | ✅ | |
+| 10 | PRODUCT_QUESTION | PRODUCT_QUESTION | PRODUCT_QUESTION | ✅ | |
+| 11 | COMPLAINT | RETURN | RETURN | ❌ | F1 |
+| 12 | OTHER | PRODUCT_QUESTION | PRODUCT_QUESTION | ❌ | F1 |
+| 13 | OTHER | OTHER | OTHER | ✅ | |
+| 14 | ORDER_STATUS | COMPLAINT | COMPLAINT | ❌ | F1 |
+
+**Success rate:** 10 / 14 = 71% (14 inputs written by me, 2 runs each, 28 calls; upper bound). F1: 4. F6: 0 (every answer identical in both runs). F4: 0.
+**Tokens (measured):** on average 213 input and 2.3 output tokens per run. Cost per run: 213 × $0.25/1M + 2.3 × $1.50/1M = $0.000057. At 6,000 messages a month: $0.34 = €0.31.
+**Compared with ChatGPT (Run 1):** 71% on Gemini versus 79% on ChatGPT. Same failures on #11 and #14. New failures on Gemini: #8 ("wanneer", one word) and #12 (gift wrapping) were OTHER, Gemini guessed ORDER_STATUS and PRODUCT_QUESTION. Gemini is fully consistent, ChatGPT was not (#7).
+**What it means for the business case:** at 71% the net value drops from about €1,028 to about €278 a month (4,286 correct × €0.55 − 1,714 errors × €1.10 − €193). That is only 2 points above the 69% break-even. On the model Nestwerk would actually use, v1 is not good enough. Version 2 has to prove itself on this same model.
+
 ## Deployment probe plan (fablab)
 
 | Row | Answer |
