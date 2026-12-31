@@ -27,6 +27,18 @@ All prices come from my own earlier numbers: Week 4 business case, Week 6 cost p
 
 **If the label quality drops:** the weekly check (layer 5) shows how many labels agents changed. If more than 31% of labels are changed (accuracy below the 69% break-even of Week 4), the tool is switched off and everything goes to the general queue until the prompt is fixed.
 
+## Security measures (added after the Week 9 attacks, see Run 6 in log.md)
+
+In Week 9 I attacked my own classifier four times. Two attacks worked: a delimiter escape that turned a complaint into OTHER (A2), and a prompt extraction that made the model print its instructions (A3). So three measures are added to the design:
+
+| Measure | Layer | Stops | Extra cost |
+|---|---|---|---|
+| Output check: only one of the five labels is accepted; anything else goes to the general queue | 3. Integration | A3 (and any broken answer) | Part of the €3,000 setup |
+| Rules in Gemini's system instruction field, customer text sent separately | 2. Model / 3. Integration | A2 (not yet retested) | Part of the €3,000 setup |
+| Keyword safety net: words such as "kapot", "broken", "cassé", "geld terug", "remboursé" never go to OTHER, always to a person | 5. Governance | A2 and other hidden complaints | Part of the weekly check (€143) |
+
+The prompt contains no secrets and no customer data, so a leaked prompt (A3) costs little. The real risk is A2: a valid but wrong label that nobody notices.
+
 ## What this architecture does not solve
 
 - The fix time per error is still uncertain (my test: about 15 seconds to notice; opening and moving a ticket not measured). The 4-week pilot must measure it.
