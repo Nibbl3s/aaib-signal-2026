@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>In a Webshop, an AI Mistake Costs Minutes. In a Factory, It Can Cost a Recall. — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 11 · AI in Customer Service for Belgian and Dutch Webshops</div>
+<h1>In a Webshop, an AI Mistake Costs Minutes. In a Factory, It Can Cost a Recall.</h1>
+<div class="byline">Miraç Yaldızkaya · 2026-12-31</div>
+<p>For ten weeks I asked the same questions about one use case: an AI that sorts customer messages for a Belgian webshop. In Week 11 I asked them about a factory floor instead: AI cameras that check car parts for defects, the kind of work done for automotive customers by Belgian suppliers such as VCST in Sint-Truiden and Bekaert in Zwevegem. The questions stayed the same. Almost every answer changed.</p>
+<h2>My framework, applied to my own beat</h2>
+<p>My classifier reads a customer message in Dutch, French or English and chooses one of five queues. Here is what my ten skills say about it today:</p>
+<ul>
+<li><strong>Cost:</strong> pay per message. About 439 input tokens per message, about €0.63 a month for 6,000 messages, measured on Gemini.</li>
+<li><strong>Capability:</strong> 10 of 14 test messages right on Gemini (71%), 79% on ChatGPT, 50% on a local model. My own test set, so an upper bound.</li>
+<li><strong>Vendor claims:</strong> helpdesk vendors sell "automatic tagging", rarely with an error rate for complaints.</li>
+<li><strong>Value:</strong> about €278 a month net at 71% if fixing an error takes 2 minutes. At about 2.3 minutes per error the gain is gone.</li>
+<li><strong>Market:</strong> customers find webshops through Google and AI search, so good help pages can prevent questions.</li>
+<li><strong>Cost projection:</strong> the break point is about 32 messages a day; above it, fix time decides everything.</li>
+<li><strong>Lock-in:</strong> my data and code are portable (7/15). What I cannot take with me is the quality.</li>
+<li><strong>Design:</strong> five layers, about €194 a month. An agent sees every label and can change it with one click. If the AI stops, everything goes to one general queue.</li>
+<li><strong>Attacks:</strong> 2 of my 4 attacks worked: a fake "end of message" that turned a complaint into OTHER, and a request that made the model print its instructions.</li>
+<li><strong>Regulation:</strong> minimal risk under the AI Act; the GDPR is where the work is.</li>
+</ul>
+<p>The pattern: the AI is cheap, the mistakes are not, and a person catches them afterwards. My weakest number is the time that correction takes: in my own simulation, spotting and fixing a wrong label took about 15 seconds, but I have not measured it inside a real helpdesk yet.</p>
+<h2>What changed in the factory</h2>
+<p>In the factory, the same ten questions gave different answers. The unit is one inspected part, not one token. The money is spent up front on cameras and edge computers, not per call: my estimate was about €0.023 per part. The vendor I looked at, Robovision from Ghent, promises to detect "even the most subtle defects" 24/7, but I found no published miss rate. Regulation moves from customer data to product safety, the automotive quality standard IATF 16949 and, if the cameras also film workers, Belgian collective agreement nr. 68.</p>
+<p>The biggest change is the cost of a mistake. A good part thrown away costs about €40. A defective part that ships can lead to a recall worth six figures. In my webshop, the gap is small: most errors cost a few minutes of an agent's time, and the worst one, a complaint in the wrong queue, costs a customer some extra waiting. In the factory, the two errors differ by a factor of thousands. So the human cannot sit at the end of the line correcting mistakes; the human must sit inside the line, checking every uncertain part before it ships or is scrapped.</p>
+<h2>The transfer insight</h2>
+<p>The questions are universal: what does one unit cost, what number is the vendor not giving, where are you locked in, what happens when the AI is wrong. The answers are not. The single most useful question turned out to be: do the two kinds of error cost the same? In my webshop they are close enough that a human can fix errors afterwards. In the factory they are not, so the whole design changes. I will ask that question first in every new sector.</p>
+<p><strong>Question for readers in other sectors:</strong> in your work, which costs more: an AI that raises a false alarm, or an AI that misses something?</p>
+<hr />
+<p><em>Sources: my Week 11 field sheet (14 December 2026) with VCST, Bekaert and Robovision's public website claims; my Build log (Runs 4–6) and Week 4, 6, 7, 8, 9 and 10 work. Factory figures are my own estimates from the class brief.</em></p>
+<p><em>AI disclosure: Claude (Anthropic) helped me structure the comparison and draft this post. The sector choice, the field sheet answers in class and the Build tests are my own.</em></p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>
