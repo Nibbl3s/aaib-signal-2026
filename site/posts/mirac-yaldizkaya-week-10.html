@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The AI Act Barely Notices My Classifier. The GDPR Does. — AAIB Signal</title>
+<script>try { var t = localStorage.getItem('signal-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#faf7f2; --ink:#1d1b18; --muted:#5b554c; --faint:#8a8378; --rule:#d9d2c6; --accent:#b3261e; --panel:#f1ece3; color-scheme:light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+  }
+  :root[data-theme="dark"] { --bg:#16140f; --ink:#ede6da; --muted:#b5ab9b; --faint:#8a8174; --rule:#3a352d; --accent:#ef6b5f; --panel:#221f19; color-scheme:dark; }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font-family:Inter,system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:1rem 1.5rem; border-bottom:1px solid var(--ink); font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; }
+  .top a { color:var(--ink); text-decoration:none; }
+  .top .brand { font:700 1.15rem Fraunces,serif; letter-spacing:-.01em; text-transform:none; }
+  .theme { background:none; border:1px solid var(--rule); color:var(--ink); border-radius:999px; padding:.3rem .75rem; font:500 .75rem Inter,sans-serif; cursor:pointer; }
+  .theme:hover { border-color:var(--ink); }
+
+  article { max-width:700px; margin:0 auto; padding:3rem 1.5rem 4rem; }
+  .meta { color:var(--accent); font:600 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.12em; }
+  h1 { font:700 clamp(2rem,5vw,2.8rem)/1.08 Fraunces,serif; letter-spacing:-.02em; margin:.7rem 0 1rem; }
+  .byline { color:var(--faint); font-size:.85rem; padding-bottom:1.5rem; margin-bottom:2rem; border-bottom:1px solid var(--rule); }
+
+  article p, article li { font:400 1.12rem/1.75 "Source Serif 4",Georgia,serif; }
+  p { margin-bottom:1.2rem; }
+  h2 { font:700 1.5rem/1.25 Fraunces,serif; margin:2.4rem 0 .8rem; }
+  h3 { font:600 1.15rem/1.3 Fraunces,serif; margin:1.8rem 0 .6rem; }
+  strong { font-weight:600; }
+  a { color:var(--accent); text-underline-offset:3px; }
+  ul, ol { margin:0 0 1.2rem 1.4rem; }
+  li { margin-bottom:.35rem; }
+  li::marker { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--rule); margin:2.5rem 0; }
+  blockquote { border-left:3px solid var(--accent); padding:.2rem 0 .2rem 1.2rem; margin:1.8rem 0; }
+  blockquote p { font:500 1.3rem/1.45 Fraunces,serif; margin:0; }
+  code { background:var(--panel); padding:.1rem .35rem; border-radius:4px; font:.88em ui-monospace,Consolas,monospace; }
+  pre { background:var(--panel); border:1px solid var(--rule); border-radius:8px; padding:1rem 1.2rem; overflow-x:auto; margin:0 0 1.4rem; }
+  pre code { background:none; padding:0; }
+  table { display:block; overflow-x:auto; border-collapse:collapse; margin:0 0 1.6rem; font:400 .92rem/1.45 Inter,sans-serif; }
+  th, td { padding:.55rem .8rem; text-align:left; vertical-align:top; border-bottom:1px solid var(--rule); }
+  th { border-bottom:2px solid var(--ink); font-weight:600; }
+  img { max-width:100%; height:auto; }
+
+  .back { display:inline-block; margin-top:3rem; color:var(--muted); font-size:.85rem; text-decoration:none; }
+  .back:hover { color:var(--accent); }
+  footer { max-width:1080px; margin:0 auto; padding:1.5rem; border-top:1px solid var(--rule); color:var(--faint); font-size:.8rem; }
+  @media (max-width:640px) { .top, article, footer { padding-left:1rem; padding-right:1rem; } article { padding-top:2rem; } }
+</style>
+</head>
+<body>
+<nav class="top"><a class="brand" href="/">The Signal</a><button class="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button></nav>
+<article>
+<div class="meta">Week 10 · AI in Customer Service for Belgian and Dutch Webshops</div>
+<h1>The AI Act Barely Notices My Classifier. The GDPR Does.</h1>
+<div class="byline">Miraç Yaldızkaya · 2026-12-31</div>
+<p>It is easy to assume that the EU AI Act is a wall of rules for any AI in customer service. I walked my own classifier through the course decision tree to see how much of the AI Act actually applies to it. The answer surprised me: almost nothing. The real work sits in an older law: the GDPR.</p>
+<h2>Walking the decision tree</h2>
+<p>My tool reads a customer message and picks one of five queues: order status, return, product question, complaint or other. An agent handles every ticket.</p>
+<ul>
+<li><strong>Prohibited?</strong> No. My tool does label some messages as complaints, which sounds like "emotion recognition". But in the AI Act, an emotion recognition system infers emotions from biometric data, such as a face or a voice. My tool only reads text.</li>
+<li><strong>High-risk?</strong> No. Annex III lists areas such as employment, education, credit and law enforcement. Sorting webshop messages is not one of them. And even for systems that are on the list, the Digital Omnibus moved the high-risk rules to 2 December 2027.</li>
+<li><strong>Transparency?</strong> Not yet. Article 50 requires that people are told when they talk directly to an AI, like a chatbot. My tool never talks to the customer. If a shop later lets AI write the replies, this changes immediately.</li>
+<li><strong>Every AI system:</strong> AI literacy. Since 2 February 2025, any company using AI must make sure its staff understand it. For a shop with four agents, that is a one-hour session: what the tool does, how often it is wrong, and how to correct it.</li>
+</ul>
+<p>So my classifier is minimal risk.</p>
+<h2>Where the real work is: the GDPR</h2>
+<p>Customer messages are full of personal data: names, e-mail addresses, order numbers, sometimes a home address. Every message my tool sorts goes to Google's servers. That brings five concrete steps:</p>
+<ol>
+<li><strong>A lawful basis.</strong> Handling order questions is part of the contract with the customer; sorting them faster is a legitimate interest. Write it down.</li>
+<li><strong>The right contract with Google.</strong> Use the paid API, where prompts are not used to improve Google's products and a data processing addendum applies. The free tier may not even be used for customers in the EEA.</li>
+<li><strong>Check where the data goes.</strong> Gemini may process data outside the EU, so the transfer rules must be checked before going live.</li>
+<li><strong>Tell customers.</strong> One sentence in the privacy notice: an AI tool sorts your message, a person always handles it.</li>
+<li><strong>Send less.</strong> Strip signatures and phone numbers before the text goes to the model. The label does not need them.</li>
+</ol>
+<p>There is one GDPR rule I expected to matter but does not: the ban on purely automated decisions. Choosing a queue has no legal effect on the customer, and a person always takes over.</p>
+<h2>The insight</h2>
+<p>The AI Act regulates what the AI does to people. My classifier does very little to people: it only decides who reads the message first. The GDPR regulates what happens to people's data, and my classifier touches the data of every single customer who writes in. For most webshops starting with AI in customer service, the GDPR is the law to get right first.</p>
+<p><strong>Question for webshop owners:</strong> does your privacy notice already say that customer messages may be processed by an AI tool?</p>
+<hr />
+<p><em>Sources: AI Act Service Desk (European Commission), Recital 18 and Article 50, https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50 ; European Commission FAQ on Article 50, https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act ; Future of Privacy Forum on the AI Omnibus timeline, https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus ; CMS on AI literacy (Art. 4), https://cms.law/en/cze/legal-updates/compulsory-or-optional-ai-literacy-a-central-component-of-compliance-with-ai-act ; Google Gemini API terms (my Week 7 analysis). I am not a lawyer; this is my own first check.</em></p>
+<p><em>AI disclosure: Claude (Anthropic) helped me find and check the legal sources, walk the decision tree and draft this post.</em></p>
+<a class="back" href="/">← All posts</a>
+</article>
+<footer>AAIB Signal · Arteveldehogeschool · Fall 2026</footer>
+<script>
+document.querySelector('.theme').onclick = () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('signal-theme', root.dataset.theme); } catch (e) {}
+};
+</script>
+</body>
+</html>
