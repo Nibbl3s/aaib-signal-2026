@@ -182,6 +182,29 @@ My business case assumed 2 minutes per wrong label. I tested this myself, acting
 **Limitation:** this was a text file, not a helpdesk. Opening the ticket and moving it to another queue were not measured, and I knew there were errors in the set. The real fix time lies between about 15 seconds and 2 minutes.
 **Correction to my break point:** the 3.5-minute limit was calculated at 79% accuracy (ChatGPT). On Gemini (71%) the limit is about 2.3 minutes per error. Net value per month at 71%: about €1,930 at 15 s, €1,220 at 1 min, €280 at 2 min, €0 at 2.3 min. The case now depends even more on fix time, which a pilot in a real helpdesk must measure.
 
+### Comparison: AI classifier vs category dropdown (31 December 2026)
+
+**What the dropdown costs:** almost nothing. A few hours of developer work to add it to the contact form (my estimate: 2–4 h × €63/h = about €130–250, one time), then no monthly cost. The AI costs €193/month in fixed costs plus €3,000 setup (estimate).
+
+**What the dropdown misses:**
+1. It only works for messages sent through the contact form. E-mails, chat and social media messages arrive without a category. The classifier can sort all of them.
+2. It depends on the customer choosing correctly. Sources say customers sometimes pick the wrong option even when the options are clear (Intercom Community, n.d.; GitLab, n.d.), and that self-selected categories are only as accurate as the customer's understanding (Kustomer, n.d.). An angry customer can pick "product question".
+
+**What I do not know:** I found no figure for how often customers pick the wrong category. My classifier was wrong on 4 of 14 messages (29%) on Gemini. So the dropdown could be more accurate than my AI. The pilot must measure both.
+
+**Why routing errors matter:** misrouted tickets mainly cost customer waiting time, not agent time. One benchmark reports that 15–25% of manually sorted tickets are reassigned at least once, adding about 47 minutes to resolution time each time (Mizo, 2024, cited by DevRev, 2026). In IT tickets, the estimated resolution time rose to 3 h 36 min after one reassignment (Freshworks, 2026). These figures come from IT helpdesks and from vendors that sell AI, so they are an indication, not proof for a webshop.
+
+**Option for the memo:** combine both. The customer chooses in the dropdown, the classifier checks the choice and sorts the e-mails that have no category.
+
+**Interview:** I did not manage to interview a customer service agent. The real fix time and the error rate of the dropdown remain open questions for the pilot.
+
+Sources:
+- DevRev (2026). AI support ticket triaging strategies. https://devrev.ai/blog/ai-support-ticket-triaging
+- Freshworks (2026). Is AI slowing down the human handoff? https://www.freshworks.com/theworks/employee-experience/fixing-botched-ai-human-handoff/
+- GitLab (n.d.). Triaging tickets. https://handbook.gitlab.com/handbook/support/workflows/ticket_triage
+- Intercom Community (n.d.). Why can't we change a ticket's type after creation? https://community.intercom.com/ideas/why-can-t-we-change-a-ticket-s-type-after-creation-6732
+- Kustomer (n.d.). Support ticket categorization. https://www.kustomer.com/glossary/support-ticket-categorization/
+
 ## Deployment probe plan (fablab)
 
 | Row | Answer |
