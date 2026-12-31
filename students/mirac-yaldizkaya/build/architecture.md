@@ -31,4 +31,4 @@ All prices come from my own earlier numbers: Week 4 business case, Week 6 cost p
 
 - The fix time per error is still uncertain (my test: about 15 seconds to notice; opening and moving a ticket not measured). The 4-week pilot must measure it.
 - At 71% on Gemini, the case breaks at about 2.3 minutes per error (see `log.md`).
-- In Week 7 I set an exit trigger of 75% accuracy on the monthly test run, when my baseline was 79% (ChatGPT). My Gemini measurement (71%) is already below that trigger. So before the pilot starts, a prompt v3 must reach at least 75% on the same model, or I must explain why a lower trigger is acceptable.
+- In my Week 7 exit plan (Week7_Lock-in_Detection, submitted on Canvas) I set an exit trigger of 75% accuracy on the monthly test run, when my baseline was 79% (ChatGPT). My Gemini measurement (71%) is already below that trigger. So before the pilot starts, a prompt v3 must reach at least 75% on the same model, or I must explain why a lower trigger is acceptable.

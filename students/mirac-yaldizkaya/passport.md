@@ -50,7 +50,7 @@ track: "4 ECTS"
 | Value quantification | 4 | 🟢 | I measured my weakest number (about 15 seconds to spot and fix a wrong label) and recalculated the break-even at 71%: about 2.3 minutes per error instead of 3.5. |
 | Market mechanism thinking | 5 | 🟡 | In my GEO audit of Thoughtlabs, ChatGPT named the company in only one of two runs, but I scored one company on one question. |
 | Cost projection | 6 | 🟡 | I found the break point (about 32 messages a day per webshop), but it rests on estimates of volume and fix time. |
-| Lock-in detection | 7 | 🟡 | I scored lock-in at 7/15 and wrote an exit plan, but my 75% exit trigger was set on the ChatGPT score and my Gemini result (71%) is already below it. |
+| Lock-in detection | 7 | 🟡 | I scored lock-in at 7/15 and wrote an exit plan, but my 75% exit trigger (Week 7 exit plan, on Canvas) was set on the ChatGPT score and my Gemini result (71%) is already below it. |
 | Design defense | 8 | 🟡 | I priced all five layers for Nestwerk (about €194 a month) with a plan for when the AI stops, but no classmate has critiqued my design yet. |
 
 **Your click:** I expected a better prompt to raise my score; on Gemini both prompts scored 10 of 14, so the model I measure on matters as much as the prompt I write.
