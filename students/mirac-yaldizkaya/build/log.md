@@ -168,6 +168,20 @@ Same 14 inputs, each run twice (script build_test.sh v2). Prediction written on 
 **What it means:** the score is the same, but the mix of errors is better. v1 sent an unhappy customer waiting for money (#11) to the normal RETURN queue, the most expensive error type. v2 sends a calm exchange request (#6) to COMPLAINT, which only costs a senior agent a moment. Same 71%, cheaper and safer mistakes. Net value at 71% stays about €278 a month (tokens +€0.32), but the risk of losing an angry customer drops.
 **Next change (v3 idea):** fix the OTHER category (#8 one-word messages, #12 services), for example with one OTHER example for a service question and a rule "if the message is too short to understand, choose OTHER". Prediction to be written before running.
 
+### Weakest-number test: how long does it take to fix a wrong label? (31 December 2026)
+
+My business case assumed 2 minutes per wrong label. I tested this myself, acting as a customer service agent: 10 messages with AI labels, some of them wrong, timed with a stopwatch. I did not know which labels were wrong.
+
+| Test | Messages | Wrong labels in the set | Total time | Per message |
+|---|---|---|---|---|
+| 1 | 10 (new messages) | 5 | 1:58 | about 12 s (wrong labels: about 14 s, measured per message) |
+| 2 | 10 (other new messages) | 4 | 2:25 | about 15 s (total only) |
+
+**Detection (test 2):** I found all 4 real errors and gave the right label each time. I also changed one correct label (#7, an exchange request, RETURN) into OTHER. So the human check is not perfect either: 1 false correction in 10 messages.
+**What it shows:** noticing a wrong label and choosing the right one takes about 15 seconds, far less than my 2-minute estimate.
+**Limitation:** this was a text file, not a helpdesk. Opening the ticket and moving it to another queue were not measured, and I knew there were errors in the set. The real fix time lies between about 15 seconds and 2 minutes.
+**Correction to my break point:** the 3.5-minute limit was calculated at 79% accuracy (ChatGPT). On Gemini (71%) the limit is about 2.3 minutes per error. Net value per month at 71%: about €1,930 at 15 s, €1,220 at 1 min, €280 at 2 min, €0 at 2.3 min. The case now depends even more on fix time, which a pilot in a real helpdesk must measure.
+
 ## Deployment probe plan (fablab)
 
 | Row | Answer |
