@@ -2247,6 +2247,15 @@
  },
  {
   "week": 9,
+  "title": "My Classifier Survived the Hacker Trick. Normal Customers Are the Bigger Risk.",
+  "author": "Mira\u00e7 Yald\u0131zkaya",
+  "beat": "AI in Customer Service for Belgian and Dutch Webshops",
+  "skill": "Attack surface",
+  "date": "2026-12-31",
+  "url": "posts/mirac-yaldizkaya-week-09.html"
+ },
+ {
+  "week": 9,
   "title": "The Client Writes Part of My Prompt: Attacking a Feedback-to-Task Assistant",
   "author": "Nina Deiter",
   "beat": "When does AI actually help project managers in creative agencies \u2014 and when does it get in the way?",
