@@ -6,12 +6,9 @@ beat: The Psychology of AI Adoption in the Workplace.
 skill: "Cost literacy"
 date: 2026-09-26
 ---
-
 # Week: 1: Token Economics & Cost Frameworks — Lab Results & Submission
 ## 2. EuroShop Cost Model Calculations
-
 *Note: As assumed in the notes, currency conversion is simplified as $1 = €1.*
-
 ### Step 1: Monthly Token Volume
 * **Emails per month:** 30,000 (1,000 emails/day × 30 business days)
 * **Input tokens per email:** 200 tokens
@@ -82,18 +79,14 @@ date: 2026-09-26
 ---
 ### Step 6: Recommendation
 I would recommend the **Premium tier** because its 95% success rate means fewer mistakes and less work for human agents. Although the AI costs $1,800 per month, the total monthly cost is only **€9,300**, compared to **€23,400** for Standard and **€45,300** for Budget (assuming $\$1 = €1$). For the CFO, I would focus on the **€0.33 cost per successfully handled email**, as it gives a clearer picture of the overall cost.
-
 ---
-
 ## 3. Analysis & Scale Questions
 
 ### Part 3: Analysis Answers
 * **Question 1 (The Paradox):** The Budget tier has the lowest token cost ($300/month), but its 30% error rate leads to €45,000 in human correction costs, making it the most expensive overall at €45,300/month.
 * **Question 2 (Business Insight):** A company might choose Budget if it has a very tight budget, handles simple queries, or has enough in-house staff to fix errors cheaply, but in EuroShop's case, the €45,300 monthly total makes it much more expensive than Premium.
 * **Question 3 (The Reality Check):** I would lead with the total cost, because the CFO needs to see the full business impact, not just the AI token price; Premium costs €9,300/month overall compared to Budget's €45,300.
-
 ---
-
 ### Part 4: Scale Questions (111,000 Emails/Month)
 1. **What happens to the cost per email as volume grows?**  
    The cost per email stays roughly the same because token and error costs increase proportionally with volume. Premium remains **€0.31/email**, Standard **€0.78/email**, and Budget **€1.51/email**.
