@@ -2615,11 +2615,11 @@
  },
  {
   "week": 11,
-  "title": "When Workplace AI Support Touches HR: A Regulatory Reality Check",
+  "title": "Cross-Domain Transfer: Can an HR Sentiment Classifier Survive Outside Its Sandbox?",
   "author": "Andreea Simion",
   "beat": "The Psychology of AI Adoption in the Workplace",
-  "skill": "Regulatory reasoning",
-  "date": "2026-12-08",
+  "skill": "Cross-domain transfer",
+  "date": "2026-12-15",
   "url": "posts/andreea-simion-week-11.html"
  },
  {
